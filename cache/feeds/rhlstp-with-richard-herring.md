@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- etag: `"djEuMi4wOjE3OTU3NTE4NTkyNjE="`
+- fetched_at: `2026-11-28T17:31:34+00:00`
+- checked_at: `2026-11-28T17:31:34+00:00`
+- etag: `"djEuMi4wOjE3OTU4NzQ0Mzk4ODI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-11-28T17:31:34+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "6a136720eca423106506c65e971d58f6bcab9943",
+      "title": "Rich and Ally's Craven Newsround Compilation - \"Our Soul\"",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "25th November 2026 - Our Soul - Rich and Ally are back at the coalface of news and they’ve come up with a huge story, missed by the lamestream media, Pope Francis from off of the Vatican saw the devil three times. But why is the devil appearing to him and where was Jesus and why is the devil helping out with God’s penal system? You don’t get this on Channel 5 news. But you could. 26th November 2026 - Cufflinks and Clocks - Richard is having some tummy issues that he doesn’t want you to know about, which may be prompting some righteous indignation towards the royal family and support for the two modern day Robin Hoods who have stolen from them. Plus a report from a former royal as to why crime is wrong and Royals deserve all their cufflinks and stuff 27th November 2026 - Robin Dead Breast - Rich and Ally bring you the last newsround of the week and they’re bang on the pulse as usual, talking about Victorian Christmas Cards and the ever turning wheel of time where humanity learns nothing at all, but are all eventually punished for their arrogance and it will be good when they are all dead. You don’t get this in the lamestream media. Support this with a badge - https://gofasterstripe.com/badges Titles by Andy Bobbin Music by Mike Cosgrave Directed by Chris Evans. Any similarity to John Craven’s Newsround is entirely coincidental Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1795790038338-af496dbf-dedd-4fb3-b02f-ba06e58fea2d.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b0995ed079ab0810c291fde/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27726144",
+      "itunes_duration": "57:45",
+      "speakers": [
+        "Craven Newsround Compilation",
+        "Richard Herring"
+      ],
+      "topics": [
+        "ally",
+        "craven",
+        "newsround",
+        "compilation",
+        "soul"
+      ]
+    },
     {
       "key": "7e72b6a20d1db191801f4d26c5cd4ce145f31c31",
       "title": "Laurence Marks and Maurice Gran on Goodnight Sweetheart - Many Happy Returns - Book Club",
@@ -24831,6 +24854,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-28 — Rich and Ally's Craven Newsround Compilation - "Our Soul" — speakers: Craven Newsround Compilation, Richard Herring
 - 2026-11-27 — Laurence Marks and Maurice Gran on Goodnight Sweetheart - Many Happy Returns - Book Club — speakers: Laurence Marks, Maurice Gran, Goodnight Sweetheart Many Happy, Goodnight Sweetheart, Richard Herring
 - 2026-11-25 — James Acaster - "Unlikely Sex Symbol" — speakers: James Acaster, Leicester Square, Richard Herring
 - 2026-11-23 — Ben Willbond and Larry Rickard (Retro) - "Missing Mr Tod" — speakers: Ben Willbond, Larry Rickard, Richard Herring

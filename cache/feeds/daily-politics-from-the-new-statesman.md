@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-11-27T21:18:59+00:00`
-- checked_at: `2026-11-27T21:18:59+00:00`
-- etag: `"djEuMi4wOjE3OTU3ODQ5NDE1MjE="`
+- fetched_at: `2026-11-28T17:31:34+00:00`
+- checked_at: `2026-11-28T17:31:34+00:00`
+- etag: `"djEuMi4wOjE3OTU4ODM0Mzk0MDY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-11-27T21:18:59+00:00",
+  "fetched_at": "2026-11-28T17:31:34+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,30 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "0e1f10971dbd6f14688c1fa6e4c9a8a74989b73e",
+      "title": "Andy Burnham’s influencer backlash",
+      "published_at": "2026-11-28T16:30:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/andy-burnhams-influencer-backlash",
+      "description": "Andy Burnham’s controversial collaboration with influencers, Jensen Huang’s return as Nvidia’s CEO and Britain’s sex recession. Anoosh Chakelian and Will Dunn discuss the stories of the week. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1795781126274-5482c7f9-d156-474e-986d-1268185a12a0.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b0971edb377ed25e903b12c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "63362649",
+      "itunes_duration": "32:54",
+      "speakers": [
+        "Andy Burnham",
+        "Jensen Huang",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "andy",
+        "burnham",
+        "influencer",
+        "backlash"
+      ]
+    },
     {
       "key": "1a54c41c5bf0448d97167f5bb66ebebd1666236f",
       "title": "When will Burnham’s honeymoon end?",
@@ -33105,6 +33129,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-28 — Andy Burnham’s influencer backlash — speakers: Andy Burnham, Jensen Huang, Anoosh Chakelian, Oli Dugmore
 - 2026-11-26 — When will Burnham’s honeymoon end? — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
 - 2026-11-23 — Andy Burnham's rejoin dilemma — speakers: Andy Burnham, Clement Attlee, Anoosh Chakelian, Oli Dugmore
 - 2026-11-21 — The wreckage of cut-price Britain — speakers: Anoosh Chakelian, Oli Dugmore
