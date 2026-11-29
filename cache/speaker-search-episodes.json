@@ -34627,6 +34627,28 @@
         "feed_slug": "external:apple:5b707c818a78",
         "feed_title": "Top Stories!",
         "source_rss_url": "https://rss.pdrl.fm/4128f0/feeds.acast.com/public/shows/6310d4dfae5d1300124c4e12",
+        "dedupe_key": "e3b0b4bfd987908a8684068cdaa52a7ff6298f05",
+        "episode_key": "e3b0b4bfd987908a8684068cdaa52a7ff6298f05",
+        "title": "In a bit of a Pickle",
+        "published_at": "2026-11-24T00:07:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Welcome back to Top Stories! The show where we go back in time to a previous Top Story of The Bugle. We’re heading back to issue 4188 where Andy was joined by Nish Kumar and Alice Fraser as they discussed the breaking news of global trade grinding to a halt following the Ever Given container ship managing to wedge itse",
+        "audio_url": "https://sphinx.acast.com/p/open/s/6310d4dfae5d1300124c4e12/e/6b04cf193847bdf6c714e699/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/in-a-bit-of-a-pickle/id1647976369?i=1000803685881&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:5b707c818a78",
+        "feed_title": "Top Stories!",
+        "source_rss_url": "https://rss.pdrl.fm/4128f0/feeds.acast.com/public/shows/6310d4dfae5d1300124c4e12",
         "dedupe_key": "23645bb4de978227be208ee59943b439db05002e",
         "episode_key": "23645bb4de978227be208ee59943b439db05002e",
         "title": "Up, up, and then Shot Away",

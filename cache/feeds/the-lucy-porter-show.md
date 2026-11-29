@@ -2,8 +2,8 @@
 
 - slug: `the-lucy-porter-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/`
-- fetched_at: `2026-11-22T11:20:57+00:00`
-- checked_at: `2026-11-22T11:20:57+00:00`
+- fetched_at: `2026-11-29T07:24:12+00:00`
+- checked_at: `2026-11-29T07:24:12+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "image_url": "",
-  "fetched_at": "2026-11-22T11:20:57+00:00",
+  "fetched_at": "2026-11-29T07:24:12+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "e3edd88ec58d069e8fe6cdf8e32c714b522bfb99",
+      "guid": "ffa62164-6533-4674-9985-35f7b29be808",
+      "title": "The Lucy Porter Show (29th November)",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-lucy-porter-show-29th-november/",
+      "description": "Ever wondered what 'Woman's Hour' would be like if it were uncensored?",
+      "image_url": "https://mm.aiircdn.com/177/420888.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1795928491-the_lucy_porter_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=ffa62164-6533-4674-9985-35f7b29be808&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "01459dc6b0e9b2df3b6eb908efa6af908e27f247",
       "guid": "ee11dbbc-08c4-4574-bd0d-fa95a0021405",
@@ -1773,6 +1786,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-29 — The Lucy Porter Show (29th November)
 - 2026-11-22 — The Lucy Porter Show (22nd November)
 - 2026-11-15 — The Lucy Porter Show (15th November)
 - 2026-11-08 — The Lucy Porter Show (8th November)
