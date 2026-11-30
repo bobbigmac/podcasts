@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-11-23T12:34:33+00:00`
-- checked_at: `2026-11-23T12:34:33+00:00`
-- etag: `"f7433cbf3f3e71359ef579c929637e58"`
-- last_modified: `Mon, 23 Nov 2026 06:00:04 GMT`
+- fetched_at: `2026-11-30T08:17:16+00:00`
+- checked_at: `2026-11-30T08:17:16+00:00`
+- etag: `"97c1e08e5a6b6ad80248c9606782e0b6"`
+- last_modified: `Mon, 30 Nov 2026 06:00:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-11-23T12:34:33+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,25 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "ea701fdaa66b1d842b133f449e1891d6b2bcd6c9",
+      "title": "BBC New Comedy Awards Grand Final",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0ppwy75",
+      "description": "From the Town Hall in Birmingham, Guz Khan hosts highlights of the BBC New Comedy Awards 2026 Grand Final. Head judge Amy Gledhill, along with judges Kiell Smith-Bynoe and Dan Tiernan, will crown this year’s winner from six rising stars of comedy. Host - Guz Khan Judges - Amy Gledhill, Kiell Smith-Bynoe and Dan Tiernan. Performers -Tabish Akbar, Jen Nolan, Patrick Conlan, Alana Jackson, Cormac Sinnott, and Abbie Hale. Producers - Lindsay Jex and Kurt Brookes A Phil McIntyre Television production for BBC Radio 4",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ppwvfx.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27168000",
+      "itunes_duration": "1698",
+      "speakers": [],
+      "topics": [
+        "comedy",
+        "awards",
+        "grand",
+        "final"
+      ]
+    },
     {
       "key": "fb65a5df36ef25ca2ff2e51c64ed0b1818ebba61",
       "title": "The Naked Week",
@@ -984,27 +1003,6 @@
       ]
     },
     {
-      "key": "4ebe4311e2bae98c31dcf6e378a978673f7e0b93",
-      "title": "It's a Fair Cop: Scam Special",
-      "published_at": "2025-11-24T05:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0mjfcps",
-      "description": "Ever had a text from a non-existent offspring? A call from someone claiming to be from your bank? Or an email from a Nigerian prince….? Cop turned comic Alfie Moore is here to guide you through the modern world of scams. With him, as always, are his audience of sworn in deputies, who’ll help him pick his way through some true crime conundrums, as part of the BBC’s Scam Safe Week. Written and presented by Alfie Moore Script Editor: Will Ing Production Co-ordinator: Giulia Lopes Mazzu Producers: James Robinson and Carl Cooper A BBC Studios Production for Radio 4",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0mjfc3l.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26448000",
-      "itunes_duration": "1653",
-      "speakers": [
-        "Fair Cop",
-        "Scam Special Ever"
-      ],
-      "topics": [
-        "fair",
-        "scam",
-        "special"
-      ]
-    },
-    {
       "key": "686f4b61a41fc0f4c64d509d2ad4e447407a0d7b",
       "title": "John Finnemore's Souvenir Programme: 2025 Special",
       "published_at": "2025-09-15T04:00:00+00:00",
@@ -1033,6 +1031,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — BBC New Comedy Awards Grand Final
 - 2026-11-23 — The Naked Week — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-11-16 — Live from the UK — speakers: Angela Barnes
 - 2026-11-09 — The Matt Forde Focus Group — speakers: Group Give
@@ -1083,5 +1082,4 @@
 - 2025-12-15 — David Eagle: See No Eagle — speakers: David Eagle
 - 2025-12-08 — One Person Found This Helpful — speakers: Dee Allum, Hasan Al-Habib
 - 2025-12-01 — Rum Punch — speakers: Rum Punch
-- 2025-11-24 — It's a Fair Cop: Scam Special — speakers: Fair Cop, Scam Special Ever
 - 2025-09-15 — John Finnemore's Souvenir Programme: 2025 Special — speakers: John Finnemore

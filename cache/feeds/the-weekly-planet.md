@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- etag: `"djEuMi4wOjE3OTU5OTY5MzMxNjQ="`
+- fetched_at: `2026-11-30T08:17:16+00:00`
+- checked_at: `2026-11-30T08:17:16+00:00`
+- etag: `"djEuMi4wOjE3OTYwMDk0Mzk0Njc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,29 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "0e996a936ff30110d53d8b87d56d5ab11640f63b",
+      "title": "651 Avengers: Doomsday Trailer, Cliff Booth Returns & You Can See Everything",
+      "published_at": "2026-11-30T03:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/651-avengers-doomsday-trailer-cliff-booth-returns-you-can-se",
+      "description": "This week there’s a heck of a lot going on. We’ve got the final trailer for Avengers: Doomsday, which reveals a heck of a lot more about the movie, details on why Dune: Part III didn’t move its release date away from Avengers, some more rumoured James Bond casting, Bob Iger’s dismissal of George Lucas’ Star Wars sequel ideas, some release dates for Avatar 3 and 4, plus we review The Further Misadventures of Cliff Booth and You Can See Everything. Thanks for listening! New episode of our bonus Booque Clubbe podcast out now and it's The Books of Doom! The exclusive extra show with James & Maso available to watch and listen on bigsandwich.co, patreon.com/mrsundaymovies and via 'YouTube Memberships' on youtube.com/mrsundaymovies PLEASE be aware time-codes below may shift due to any inserted ads. 00:00 The Start 05:45 Avengers: Doomsday Final Trailer & Teasers 18:46 Denis Villeneuve on Dune vs Doomsday Release 20:44 David Mitchell Q in James Bond Rumour 21:58 George Lucas' Other Star Wars Trilogy 25:50 Avatar Sequels Get Release Dates 27:26 The Further Mis-Adventures of Cliff Booth Review 27:50 The Further Mis-Adventures of Cliff Booth Spoilers 55:02 You Can See Everything Spoiler Review (What We Reading) 01:08:22 Letters, It's Time For Letters SUBSCRIBE HERE ►► http://goo.gl/pQ39jN James' Twitter ► http://twitter.com/mrsundaymovies Maso's Twitter ► http://twitter.com/wikipediabrown Patreon ► https://patreon.com/mrsundaymovies T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b0c2bdc5f6c1ebda296b6fb/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "126906858",
+      "itunes_duration": "1:28:07",
+      "speakers": [
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "avenger",
+        "doomsday",
+        "cliff",
+        "booth",
+        "returns"
+      ]
+    },
     {
       "key": "486f4a9c7fc62e2ca5f3da3d95aa686d7ba01491",
       "title": "Bicentennial Man - Caravan Of Garbage",
@@ -23573,6 +23596,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — 651 Avengers: Doomsday Trailer, Cliff Booth Returns & You Can See Everything — speakers: James Clement, Nick Mason
 - 2026-11-26 — Bicentennial Man - Caravan Of Garbage — speakers: Bicentennial Man, James Clement, Nick Mason
 - 2026-11-23 — 650 GTA6, Robert Pattinson is Bond & Another Hunger Games Prequel — speakers: Robert Pattinson, James Clement, Nick Mason
 - 2026-11-19 — Virtuosity - Caravan Of Garbage — speakers: James Clement, Nick Mason

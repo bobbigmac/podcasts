@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- etag: `W/"6f1f8-8a6Go/aNVVoOYdAkGUq1Ek0laX0"`
+- fetched_at: `2026-11-30T08:17:16+00:00`
+- checked_at: `2026-11-30T08:17:16+00:00`
+- etag: `W/"6f22d-AAVjPji3RhXzl6EzFj/OIDyYOBE"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,25 +25,26 @@
   ],
   "episodes": [
     {
-      "key": "413a3847cac553c766019c94fb6f7b7c99fe995c",
-      "title": "Karl Pilkington's Funniest Theories Compilation",
-      "published_at": "2026-11-27T19:57:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Karl-Pilkingtons-Funniest-Theories-Compilation-e3t4meo",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/5r5JQIrfaRe7Oal3aLQYqq?si=sf0fwObJTXK8ku-ZOJ7wfw",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795802589491-1f4b22debc619.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO7427298064.mp3",
+      "key": "e4b2abb7e55191bb1ea69020a42a780a15ae6ec2",
+      "title": "Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais",
+      "published_at": "2026-11-29T19:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Fall-Asleep-to-All-of-Karl-Pilkingtons-Educating-Ricky-with-Ricky-Gervais-e3t7j4a",
+      "description": "NEW RSK FEED: https://open.spotify.com/episode/5gQkuPD7EugUw9G0Lf8RcO?si=PtxlheS9TJ2skm5w_9ztbA",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795974259893-7a5abef813ee8.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO2212569808.mp3",
       "enclosure_type": "audio/mpeg",
-      "enclosure_length": "69873828",
-      "itunes_duration": "01:12:00",
+      "enclosure_length": "160664131",
+      "itunes_duration": "02:45:34",
       "speakers": [
-        "Karl Pilkington"
+        "Ricky Gervais"
       ],
       "topics": [
+        "asleep",
         "karl",
-        "pilkington",
-        "funniest",
-        "theories",
-        "compilation"
+        "pilkingtons",
+        "educating",
+        "ricky",
+        "gervais"
       ]
     },
     {
@@ -6686,7 +6687,7 @@
 
 ## Episodes (newest first)
 
-- 2026-11-27 — Karl Pilkington's Funniest Theories Compilation — speakers: Karl Pilkington
+- 2026-11-29 — Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais — speakers: Ricky Gervais
 - 2026-11-26 — 24 Adam and Joe - XFM - 2005.03.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-11-26 — 23 Adam and Joe - XFM - 2005.03.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-25 — Fall Asleep to Karl Pilkington, Ricky Gervais & Stephen Merchant - Level Audio — speakers: Karl Pilkington, Stephen Merchant Level Audio

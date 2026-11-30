@@ -1,12 +1,25 @@
 {
   "url": "https://www.fubarradio.com/player/on-demand/the-richard-herring-show/",
   "resolved_url": "https://www.fubarradio.com/player/on-demand/the-richard-herring-show/",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "etag": null,
   "last_modified": null,
   "page_title": "",
   "next_page_url": "https://www.fubarradio.com/player/on-demand/the-richard-herring-show/?page=2",
   "episodes": [
+    {
+      "key": "cea0fa1e2143f800684115824ce04cca3d298450",
+      "guid": "4e455dac-76e1-4c1a-8692-380ac40ef76b",
+      "title": "The Richard Herring Show (30th November)",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-richard-herring-show-30th-november/",
+      "description": "Master of British comedy Richard Herring unleashes his ribald humour with off-beat co-host Lou Sanders.",
+      "image_url": "https://mm.aiircdn.com/177/865364.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1796011221-the_richard_herring_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=4e455dac-76e1-4c1a-8692-380ac40ef76b&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "07576c7770d75199509918397018e194eed7eab4",
       "guid": "6f2825da-e5f5-414c-96c5-a219a8274534",
@@ -380,19 +393,6 @@
       "description": "Master of British comedy Richard Herring unleashes his ribald humour with off-beat co-host Lou Sanders.",
       "image_url": "https://mm.aiircdn.com/177/865364.png",
       "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1778468476-the_richard_herring_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=31d12898-682b-4151-9032-c05c3d6d3731&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": 0,
-      "itunes_duration": null
-    },
-    {
-      "key": "058191902dd88887c8281d55be41c0d5536051a8",
-      "guid": "d05f0fff-3a51-4f63-b9ef-521baddfe2e3",
-      "title": "The Richard Herring Show (4th May)",
-      "published_at": "2026-05-04T00:00:00+00:00",
-      "link": "https://www.fubarradio.com/player/on-demand/items/the-richard-herring-show-4th-may/",
-      "description": "Master of British comedy Richard Herring unleashes his ribald humour with off-beat co-host Lou Sanders.",
-      "image_url": "https://mm.aiircdn.com/177/865364.png",
-      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1777863677-the_richard_herring_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=d05f0fff-3a51-4f63-b9ef-521baddfe2e3&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": 0,
       "itunes_duration": null

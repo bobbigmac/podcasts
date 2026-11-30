@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- etag: `"djEuMi4wOjE3OTU3NjU3Mjg0MDY="`
+- fetched_at: `2026-11-30T08:17:16+00:00`
+- checked_at: `2026-11-30T08:17:16+00:00`
+- etag: `"djEuMi4wOjE3OTYwMDc2Mzk1NjE="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,28 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "92304e2c98e7f68ae3b4967e0d3e3d2ab12d9e75",
+      "title": "S17 Ep 932 Vault Mondays: Canal Thursdays #9",
+      "published_at": "2026-11-30T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-392-vault-mondays-canal-thursdays-9",
+      "description": "For this week’s archive show it’s a Canal Thursdays classic. And in this one, Joe and David go search of the man who has promised to clean their narrowboat. First posted on 20th October 1022 FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b092ca45f6c1ebda26857c7/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "34529697",
+      "itunes_duration": "35:58",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "vault",
+        "mondays",
+        "canal",
+        "thursdays"
+      ]
+    },
     {
       "key": "722adb1d61dc52dde6bdd495e8338b2b365fb71c",
       "title": "S17 Ep 931 Listener’s Mailbag: A Japanese Chatabiscuit & Dog Crate Advice",
@@ -16922,6 +16944,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — S17 Ep 932 Vault Mondays: Canal Thursdays #9 — speakers: Joe Wilkinson, David Earl
 - 2026-11-27 — S17 Ep 931 Listener’s Mailbag: A Japanese Chatabiscuit & Dog Crate Advice — speakers: James Brophy, Joe Wilkinson, David Earl
 - 2026-11-26 — S17 Ep 930: Small Dogs and Short Films — speakers: Small Dogs, Joe Wilkinson, David Earl
 - 2026-11-25 — S17 Ep 929: Two Good Moods - Part 2 — speakers: Joe Wilkinson, David Earl

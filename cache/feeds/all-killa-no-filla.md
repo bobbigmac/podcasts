@@ -2,10 +2,10 @@
 
 - slug: `all-killa-no-filla`
 - source: `https://allkillanofilla.libsyn.com/rss`
-- fetched_at: `2026-11-27T21:18:59+00:00`
-- checked_at: `2026-11-27T21:18:59+00:00`
-- etag: `"bf4ed632603afe944ae892554bb689f8"`
-- last_modified: `Fri, 27 Nov 2026 19:19:01 GMT`
+- fetched_at: `2026-11-30T08:17:16+00:00`
+- checked_at: `2026-11-30T08:17:16+00:00`
+- etag: `"4f919a4eb7ad6de9f4a9292b2a3f09bf"`
+- last_modified: `Mon, 30 Nov 2026 06:37:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://allkillanofilla.podomatic.com",
   "description": "Join comedians Rachel Fairburn and Kiri Pritchard - McLean as they explore a shared passion, serial killers. Each episode the pair will talk all things murder and macabre and have a right laugh doing it.",
   "image_url": "https://static.libsyn.com/p/assets/f/7/f/0/f7f0f9cb9da4b5bb16c3140a3186d450/All_Killa_logo_copy.png",
-  "fetched_at": "2026-11-27T21:18:59+00:00",
+  "fetched_at": "2026-11-30T08:17:16+00:00",
   "owners": [
     "Kiri Pritchard-McLean",
     "Rachel Fairburn"
@@ -29,6 +29,28 @@
     "true-crime"
   ],
   "episodes": [
+    {
+      "key": "788b7fc93e487d2dd9e22e6defc2754df5e26943",
+      "title": "All Killa No Filla - Episode 135 - Jack the Stripper",
+      "published_at": "2026-11-30T06:30:00+00:00",
+      "link": "https://allkillanofilla.libsyn.com/all-killa-no-filla-episode-135-jack-the-stripper",
+      "description": "Join comedians Rachel Fairburn and Kiri Pritchard-McLean as they explore a shared passion, serial killers. Each episode the pair will talk all things murder and macabre and have a right laugh doing it. It's time for the final case, and we've come full circle. We started with Jack the Ripper, and we're ending with his tawdry tribute act Jack the Stripper. What better way to celebrate 13 years of death, depravity and disappointment in men? There's also details on the last ever All Killa episode, the final few live shows, and a debrief on Kiri's 40th. What was that we were saying about death, depravity and disappointment?",
+      "image_url": "https://static.libsyn.com/p/assets/a/b/2/a/ab2a6e0ca1f39fa2a04421dee9605cbd/All_Killa_title_card-20261127-kvtctk739y.jpg",
+      "enclosure_url": "https://traffic.libsyn.com/secure/allkillanofilla/All_Killa_No_Filla_-_Episode_135_-_Jack_the_Stripper.mp3?dest-id=459476",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "104255411",
+      "itunes_duration": "01:11:58",
+      "speakers": [
+        "Rachel Fairburn",
+        "Kiri Pritchard-McLean"
+      ],
+      "topics": [
+        "killa",
+        "filla",
+        "jack",
+        "stripper"
+      ]
+    },
     {
       "key": "52dbd1b93cd634c5aa4c633e4410254e233c31d6",
       "title": "All Killa No Filla - Episode 134 - Halloween Special Part 2 - Albert Pierrepoint",
@@ -4546,6 +4568,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — All Killa No Filla - Episode 135 - Jack the Stripper — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-10-31 — All Killa No Filla - Episode 134 - Halloween Special Part 2 - Albert Pierrepoint — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-10-31 — All Killa No Filla - Episode 134 - Halloween Special Part 1 - Albert Pierrepoint — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-10-02 — All Killa No Filla - Episode 133 - Henri Désiré Landru — speakers: Désiré Landru, Rachel Fairburn, Kiri Pritchard-McLean
