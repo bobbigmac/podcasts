@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-11-28T17:31:34+00:00`
-- checked_at: `2026-11-28T17:31:34+00:00`
-- etag: `"djEuMi4wOjE3OTU4ODM0Mzk0MDY="`
+- fetched_at: `2026-11-30T22:31:01+00:00`
+- checked_at: `2026-11-30T22:31:01+00:00`
+- etag: `"djEuMi4wOjE3OTYwNTc1MzI3NjU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-11-28T17:31:34+00:00",
+  "fetched_at": "2026-11-30T22:31:01+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "1457633335eebea3b2998acadfbe0cb42d988e1b",
+      "title": "How Britain’s cyber emergency will unfold",
+      "published_at": "2026-11-30T16:52:12+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/how-britains-cyber-emergency-will-unfold",
+      "description": "Rogue states weaponise criminals to target supermarkets, water systems and more – and the UK is uniquely vulnerable. Tom McTague speaks to Will Dunn about the cover story he’s been researching for over a decade. READ: https://www.newstatesman.com/cover-story/2026/11/how-britains-cyber-emergency-will-unfold LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1795616094065-c9f0a4c8-0786-4ca7-b4c6-71e30f7c1f12.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b06ed2cc5fca9f7be201655/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "66168955",
+      "itunes_duration": "34:23",
+      "speakers": [
+        "How Britain",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "britain",
+        "cyber",
+        "emergency"
+      ]
+    },
     {
       "key": "0e1f10971dbd6f14688c1fa6e4c9a8a74989b73e",
       "title": "Andy Burnham’s influencer backlash",
@@ -33129,6 +33151,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — How Britain’s cyber emergency will unfold — speakers: How Britain, Anoosh Chakelian, Oli Dugmore
 - 2026-11-28 — Andy Burnham’s influencer backlash — speakers: Andy Burnham, Jensen Huang, Anoosh Chakelian, Oli Dugmore
 - 2026-11-26 — When will Burnham’s honeymoon end? — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
 - 2026-11-23 — Andy Burnham's rejoin dilemma — speakers: Andy Burnham, Clement Attlee, Anoosh Chakelian, Oli Dugmore

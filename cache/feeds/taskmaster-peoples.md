@@ -2,10 +2,10 @@
 
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
-- fetched_at: `2026-11-24T02:12:11+00:00`
-- checked_at: `2026-11-24T02:12:11+00:00`
-- etag: `"11f74a-660f1c25b7f07"`
-- last_modified: `Mon, 23 Nov 2026 13:42:04 GMT`
+- fetched_at: `2026-11-30T22:31:01+00:00`
+- checked_at: `2026-11-30T22:31:01+00:00`
+- etag: `"11fff8-6617d46b1651b"`
+- last_modified: `Mon, 30 Nov 2026 12:09:05 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://taskmaster.tv/",
   "description": "Introducing Taskmaster: The People’s Podcast, hosted by Series 15's beloved Jenny Eclair alongside Taskmaster aficionado, Jack Bernhardt. Each week, Jenny and Jack take a deep dive into the world of Taskmaster, talking to behind-the-scenes guests, superfans and some of the most beloved Taskmaster characters. This is the official fan podcast from the producers of the BAFTA-winning comedy show. If you want to share your Taskmaster obsession, whether it's talking about your favourite task, what you loved from the latest episode or that you love to whack on a pair of stilts and cosplay as Greg Davies we're all ears. Leave us a message on the Fanswering Machine by sending a voice note on WhatsApp to 07810 025570 or emailing us at fans@taskmaster.tv. Your time starts... NOW!",
   "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
-  "fetched_at": "2026-11-24T02:12:11+00:00",
+  "fetched_at": "2026-11-30T22:31:01+00:00",
   "owners": [
     "Jenny Eclair",
     "Jack Bernhardt"
@@ -28,6 +28,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "ae4ded9961813a9e595f5769b63317d3680c6ab6",
+      "title": "Munya in the Middle - S14, Ep.9",
+      "published_at": "2026-11-30T05:00:00+00:00",
+      "link": "https://taskmaster.tv/",
+      "description": "This week we take a look at the penultimate episode of series 14, an episode which is very heavy on the cat based theatre and which moves Jenny and Jack's discussion effortlessly from cigarettes and the Joy of Sex to power banks and spreadsheets. We also discover why you need the subtitles in the \"snort, raspberry, whistle\" task and debate whether or not comedians can be vain. Plus, can you have two people in a one-man play? Meanwhile, Jenny catches up with Isy Suttie IRL and Jack’s got competition in Norway. Send all your Taskmaster thoughts to fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/d1f06b76-0b24-456a-a783-9cfd163d44d4.mp3?aw_0_1st.showid=7e4e8d69-05dc-45a1-9d1b-7673e4f3b90e&aw_0_1st.episodeid=d1f06b76-0b24-456a-a783-9cfd163d44d4",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "60276055",
+      "itunes_duration": "01:02:47",
+      "speakers": [
+        "Jenny Eclair",
+        "Jack Bernhardt"
+      ],
+      "topics": [
+        "munya",
+        "middle"
+      ]
+    },
     {
       "key": "f5d7a16578fe64dcc951a9d43ce3015a113b1e18",
       "title": "Fart in a Jar - S8, Ep.1",
@@ -5093,6 +5113,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — Munya in the Middle - S14, Ep.9 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-11-23 — Fart in a Jar - S8, Ep.1 — speakers: Chloe Petts, Jenny Eclair, Jack Bernhardt
 - 2026-11-16 — *SERIES 22 DEBRIEF WITH CHLOE PETTS* — speakers: Chloe Petts, Jenny Eclair, Jack Bernhardt
 - 2026-11-09 — Falling Into the Trap of Fun - S22, Ep. 10 — speakers: Jenny Eclair, Jack Bernhardt

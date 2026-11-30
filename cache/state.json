@@ -12,15 +12,15 @@
       "last_modified": "Wed, 18 Feb 2026 19:12:20 GMT"
     },
     "taskmaster-peoples": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026656,
-      "etag": "\"11f74a-660f1c25b7f07\"",
-      "last_modified": "Mon, 23 Nov 2026 13:42:04 GMT"
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077874,
+      "etag": "\"11fff8-6617d46b1651b\"",
+      "last_modified": "Mon, 30 Nov 2026 12:09:05 GMT"
     },
     "parenting-hell": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026657,
-      "last_modified": "Sat, 28 Nov 2026 08:16:02 GMT"
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077877,
+      "last_modified": "Mon, 30 Nov 2026 16:30:05 GMT"
     },
     "films-to-be-buried-with": {
       "last_checked_at": "2026-08-19T07:05:07+00:00",
@@ -54,8 +54,8 @@
       "last_modified": "Wed, 04 Nov 2026 01:15:05 GMT"
     },
     "no-such-thing-as-a-fish": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026657,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077879,
       "etag": "W/\"ca735333aa5dd590ae2bab0a12ffe60a\"",
       "last_modified": "Sun, 29 Nov 2026 23:58:00 GMT"
     },
@@ -110,9 +110,9 @@
       "etag": "\"djEuMi4wOjE3NzE0ODA4Mzk2NDY=\""
     },
     "guilty-feminist": {
-      "last_checked_at": "2026-11-23T12:34:33+00:00",
-      "last_checked_unix": 1795437298,
-      "last_modified": "Mon, 23 Nov 2026 12:00:00 GMT"
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077879,
+      "last_modified": "Mon, 30 Nov 2026 12:00:00 GMT"
     },
     "st-elwicks": {
       "last_checked_at": "2026-06-17T22:53:03+00:00",
@@ -130,14 +130,14 @@
       "etag": "\"djEuMi4wOjE3OTU2MjMzNjAyMTA=\""
     },
     "frank-off-the-radio": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026657,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077881,
       "last_modified": "Mon, 23 Nov 2026 01:06:05 GMT"
     },
     "matt-forde-political-party": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026657,
-      "etag": "\"djEuMi4wOjE3OTUzOTkzNTk0ODg=\""
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077881,
+      "etag": "\"djEuMi4wOjE3OTYwNDE1MTE4NjU=\""
     },
     "friday-night-comedy": {
       "last_checked_at": "2026-11-27T21:18:59+00:00",
@@ -187,13 +187,13 @@
       "last_error_message": "Unauthorized"
     },
     "daily-politics-from-the-new-statesman": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026643,
-      "etag": "\"djEuMi4wOjE3OTU4ODM0Mzk0MDY=\""
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077865,
+      "etag": "\"djEuMi4wOjE3OTYwNTc1MzI3NjU=\""
     },
     "firelink": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026643,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077865,
       "etag": "W/\"43b7a-GHY1FpLqFlMu1MllDsEePXqd9F8\""
     },
     "irish-celtic-music-podcast": {
@@ -284,8 +284,8 @@
       "last_modified": "Wed, 05 Nov 2025 15:02:53 GMT"
     },
     "politicsjoe-podcast": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026643,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077866,
       "etag": "\"djEuMi4wOjE3OTU3ODQ0Mzk0Njg=\""
     },
     "ramon-fears-terror-tapes": {
@@ -299,9 +299,9 @@
       "etag": "\"djEuMi4wOjE3OTYwMTEwNTkyNjg=\""
     },
     "russell-howard-jon-richardson-devotee": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026645,
-      "etag": "W/\"6f22d-AAVjPji3RhXzl6EzFj/OIDyYOBE\""
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077866,
+      "etag": "W/\"6f22d-j28V3DHOt1p/J18AVXxiUZdbo0Y\""
     },
     "russell-howards-five-brilliant-things": {
       "last_checked_at": "2026-11-25T08:30:35+00:00",
@@ -326,9 +326,9 @@
       "etag": "\"djEuMi4wOjE3ODU2Nzg1NzgxMTQ=\""
     },
     "the-apocalypse-players": {
-      "last_checked_at": "2026-11-24T02:12:11+00:00",
-      "last_checked_unix": 1795486337,
-      "etag": "\"fc181abafeb3e45310b7dae200ffa788\""
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077869,
+      "etag": "\"0ee70f5b9c8eefa1521acccf1e6b9519\""
     },
     "the-comedians-comedian-podcast": {
       "last_checked_at": "2026-11-25T19:14:59+00:00",
@@ -372,8 +372,8 @@
       "disabled_reason": "3 consecutive failures"
     },
     "the-rewind-podcast": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026649,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077873,
       "etag": "W/\"1cf98-wviSP7PlZlkjUDa58ZYvOOXSZqc\""
     },
     "the-romesh-ranganathan-show": {
@@ -383,8 +383,8 @@
       "consecutive_failures": 0
     },
     "the-weekly-planet": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026651,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077873,
       "etag": "\"djEuMi4wOjE3OTYwMDk0Mzk0Njc=\""
     },
     "what-did-you-do-yesterday-with-max-rushden-david-odoherty": {
@@ -422,13 +422,13 @@
       "consecutive_failures": 0
     },
     "not-another-d-d-podcast": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026658,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077884,
       "last_modified": "Fri, 20 Nov 2026 04:44:59 GMT"
     },
     "the-damage-guild-a-pathfinder-2e-podcast": {
-      "last_checked_at": "2026-11-23T12:34:33+00:00",
-      "last_checked_unix": 1795437306,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077885,
       "last_modified": "Mon, 23 Nov 2026 05:01:00 GMT",
       "consecutive_failures": 0
     },
@@ -448,8 +448,8 @@
       "etag": "\"djEuMi4wOjE3OTU1Njg0Mzk0NDU=\""
     },
     "how-to-fail-with-elizabeth-day": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026658,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077885,
       "etag": "\"djEuMi4wOjE2ODIzNDAzODc3MTY=\""
     },
     "distraction-pieces": {
@@ -486,8 +486,8 @@
       "etag": "\"djEuMi4wOjE3NjkwOTUzMDkxMTc=\""
     },
     "the-rest-is-politics": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026658,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077885,
       "last_modified": "Fri, 27 Nov 2026 17:55:56 GMT"
     },
     "chatabix": {
@@ -542,9 +542,9 @@
       "etag": "\"djEuMi4wOjE3NjI3ODgxNDkzNjQ=\""
     },
     "drunk-women-solving-crime": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026661,
-      "etag": "\"djEuMi4wOjE3OTU1Njg0Mzk0NDY=\"",
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077886,
+      "etag": "\"djEuMi4wOjE3OTYwNjA4NTU4Njg=\"",
       "consecutive_failures": 0
     },
     "out-with-suzi-ruffell": {
@@ -603,8 +603,8 @@
       "consecutive_failures": 0
     },
     "james-acaster": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026645,
+      "last_checked_at": "2026-11-30T22:31:01+00:00",
+      "last_checked_unix": 1796077872,
       "consecutive_failures": 0
     },
     "the-andy-parsons-show": {
@@ -638,5 +638,5 @@
       "consecutive_failures": 0
     }
   },
-  "updated_at": "2026-11-30T08:17:16+00:00"
+  "updated_at": "2026-11-30T22:31:01+00:00"
 }
