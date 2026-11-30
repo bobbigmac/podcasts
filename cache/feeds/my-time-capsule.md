@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-11-27T01:43:49+00:00`
-- checked_at: `2026-11-27T01:43:49+00:00`
-- etag: `"djEuMi4wOjE3OTU3Mzc3NTkzMzY="`
+- fetched_at: `2026-11-30T00:10:51+00:00`
+- checked_at: `2026-11-30T00:10:51+00:00`
+- etag: `"djEuMi4wOjE3OTU5OTY5NTkyNTY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-11-27T01:43:49+00:00",
+  "fetched_at": "2026-11-30T00:10:51+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "db63ba1bdc043cd0e1c715339d7b57dd03612a68",
+      "title": "Ep. 616 - Dame Evelyn Glennie - Profoundly deaf solo percussionist and double Grammy winner",
+      "published_at": "2026-11-30T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/ep-616-dame-evelyn-glennie-profoundly-deaf-solo-percussionis",
+      "description": "Dame Evelyn Glennie is the world's first full-time solo percussionist, performing with the world's greatest conductors, orchestras and artists. Evelyn has been profoundly deaf since the age of 12 and experiences music by feeling the vibrations of the instruments and sound through her body. A double GRAMMY winner and BAFTA nominee, she recently received the Ivor Novello Award for Outstanding Contribution to Music with PRS for Music at The Ivors Composer Awards. She has also received the Polar Music Prize and the Companion of Honour, composes for film, theatre and television, and launched The Evelyn Glennie Podcast in 2020 . Dame Evelyn Glennie is our guest in episode 616 of My Time Capsule and chats to Michael Fenton Stevens about the five things she'd like to put in a time capsule; four she'd like to preserve and one she'd like to bury and never have to think about again . For everything Evelyn Glennie, visit - https://www.evelyn.co.uk . Follow Evelyn Glennie on Instagram: @dameevelynglennie . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b082aadae6c02a868890094/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "65885434",
+      "itunes_duration": "54:54",
+      "speakers": [],
+      "topics": [
+        "dame",
+        "evelyn",
+        "glennie",
+        "profoundly",
+        "solo",
+        "percussionist",
+        "grammy",
+        "winner"
+      ]
+    },
     {
       "key": "4c0e203ed093fff6a575e82aac8d34c1fa12d190",
       "title": "My Time Capsule The Dig - Ep. 28 - With Rosie Holt (The Last Leg, The Russell Howard Hour, The News Quiz)",
@@ -13995,6 +14018,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — Ep. 616 - Dame Evelyn Glennie - Profoundly deaf solo percussionist and double Grammy winner
 - 2026-11-27 — My Time Capsule The Dig - Ep. 28 - With Rosie Holt (The Last Leg, The Russell Howard Hour, The News Quiz) — speakers: Howard Hour, Rosie Holt
 - 2026-11-23 — Ep. 615 - Gautier Capuçon - The world-renowned cellist behind Danny Elfman’s new concerto — speakers: Danny Elfman, Gautier Capuçon
 - 2026-11-20 — My Time Capsule The Dig - Ep. 27 - With Charlie Baker (The Last Leg, Harry Hill’s Tea Time, Never Mind the Buzzcocks) — speakers: Charlie Baker, Harry Hill

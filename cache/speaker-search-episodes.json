@@ -27655,6 +27655,28 @@
     ],
     "stewart-lee": [
       {
+        "feed_slug": "external:apple:c3609c3b7c4f",
+        "feed_title": "Class Clown",
+        "source_rss_url": "https://feeds.megaphone.fm/APL3984327377",
+        "dedupe_key": "fa681738aa2d0d3b70754337957d26dc550baf1d",
+        "episode_key": "fa681738aa2d0d3b70754337957d26dc550baf1d",
+        "title": "MOST PLAYED: Stewart Lee Part 1",
+        "published_at": "2026-11-30T00:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Stewart Lee gives his characteristically honest takes on the performers who chose to play the Riyadh Comedy festival in Saudi Arabia, why he's not into the Oasis reunion despite liking their work, why the current state of Marvel is in direct opposition to what the brand once stood for, why Star Trek is superior to Star",
+        "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL1287057220.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/most-played-stewart-lee-part-1/id1815770286?i=1000804748111&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Stewart Lee"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:86e8d6833f90",
         "feed_title": "Strong Message Here",
         "source_rss_url": "https://podcasts.files.bbci.co.uk/m0024cp6.rss",

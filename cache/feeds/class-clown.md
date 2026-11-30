@@ -2,9 +2,9 @@
 
 - slug: `class-clown`
 - source: `https://feeds.megaphone.fm/APL3984327377`
-- fetched_at: `2026-11-23T01:41:23+00:00`
-- checked_at: `2026-11-23T01:41:23+00:00`
-- last_modified: `Mon, 23 Nov 2026 00:00:00 GMT`
+- fetched_at: `2026-11-30T00:10:51+00:00`
+- checked_at: `2026-11-30T00:10:51+00:00`
+- last_modified: `Mon, 30 Nov 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/APL3984327377",
   "description": "Part nostalgia trip, part confessional, part masterclass in unconventional success—this is no ordinary interview podcast. In Class Clown, Seann Walsh chats to the boldest rule-breakers in entertainment, uncovering the wild tales of childhood chaos, brushes with disaster, and the personal battles that shaped them. But beneath the mischief lies a powerful thread—how the very traits that caused trouble early on became the unexpected fuel for their biggest achievements. Expect laugh-out-loud memories, raw moments of vulnerability, and the kind of hard-won wisdom you won't hear anywhere else. EXEC PRODUCER: Seann Walsh & Adam Horton PRODUCER/EDITOR: Adam Horton",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/821e4098-92ed-11f0-9e25-6b7ea076d7b7/image/726519b844ec0f15e9de3617e20eb500.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-23T01:41:23+00:00",
+  "fetched_at": "2026-11-30T00:10:51+00:00",
   "owners": [
     "Seann Walsh"
   ],
@@ -26,6 +26,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "f953edc95ade89373225b810248fa9dbee1331ae",
+      "title": "MOST PLAYED: Stewart Lee Part 1",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "link": null,
+      "description": "Stewart Lee gives his characteristically honest takes on the performers who chose to play the Riyadh Comedy festival in Saudi Arabia, why he's not into the Oasis reunion despite liking their work, why the current state of Marvel is in direct opposition to what the brand once stood for, why Star Trek is superior to Star Wars (and why Star Trek is better for people with autism). He also shares a story about getting beaten up by teenagers a few years ago, his love of Top Trumps and why you'll soon be able to buy an action figure of him and why you shouldn't use Chat GPT to write interview questions. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL1287057220.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2628",
+      "speakers": [
+        "Stewart Lee",
+        "Seann Walsh"
+      ],
+      "topics": [
+        "played",
+        "stewart"
+      ]
+    },
     {
       "key": "dba79cf1f4bcf81c5762aa0954042bb79be0fc0f",
       "title": "MOST PLAYED: Jack Skipper",
@@ -36,7 +56,7 @@
       "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL9055816933.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3618",
+      "itunes_duration": "3738",
       "speakers": [
         "Jack Skipper",
         "Seann Walsh"
@@ -57,7 +77,7 @@
       "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL9066944604.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "2133",
+      "itunes_duration": "2193",
       "speakers": [
         "Jamie Hutchinson",
         "Seann Walsh"
@@ -78,7 +98,7 @@
       "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL7459903922.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3215",
+      "itunes_duration": "3335",
       "speakers": [
         "Jamie Hutchinson",
         "Seann Walsh"
@@ -2124,6 +2144,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — MOST PLAYED: Stewart Lee Part 1 — speakers: Stewart Lee, Seann Walsh
 - 2026-11-23 — MOST PLAYED: Jack Skipper — speakers: Jack Skipper, Seann Walsh
 - 2026-11-16 — MOST PLAYED: JAMIE HUTCHINSON Part 2 — speakers: Jamie Hutchinson, Seann Walsh
 - 2026-11-09 — MOST PLAYED: Jamie Hutchinson Part 1 — speakers: Jamie Hutchinson, Seann Walsh

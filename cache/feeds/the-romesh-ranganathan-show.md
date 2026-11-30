@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-11-26T03:32:52+00:00`
-- checked_at: `2026-11-26T03:32:52+00:00`
-- last_modified: `Thu, 26 Nov 2026 00:00:06 GMT`
+- fetched_at: `2026-11-30T00:10:51+00:00`
+- checked_at: `2026-11-30T00:10:51+00:00`
+- last_modified: `Mon, 30 Nov 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-26T03:32:52+00:00",
+  "fetched_at": "2026-11-30T00:10:51+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,33 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "20abac3c9846f5930ea13dc2698f0885e5170134",
+      "title": "Saoirse-Monica Jackson: Derry Girls, This City Is Ours & Christmas Traditions",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "link": null,
+      "description": "What did Derry Girls teach Saoirse-Monica Jackson about being famous? In this episode of The Romesh Ranganathan Show, Romesh is joined by actor Saoirse-Monica Jackson, star of Derry Girls and This City Is Ours, to talk about her path into acting, the audition that changed everything and what life has been like since Derry Girls became a phenomenon. They discuss growing up in Derry, the secret behind her facial expressions, and why Romesh's head of sixth form story is not going to help her career. Plus, there's a Derry accent lesson, a Scouse accent test Saoirse-Monica explains what it was like playing a gang member's wife in This City Is Ours. A Ranga Bee Production. Chapters: 00:00 Intro 01:40 Emmys and BAFTAs 07:38 Christmas and birthday traditions 10:14 Door-to-door sales 15:45 The Derry Girls audition 18:40 Growing up in Derry 22:05 Saoirse-Monica's facial expressions 27:34 A question from Shanthi 31:02 This City Is Ours 32:35 Playing a gang member's wife 34:39 The Scouse accent 37:15 Derry accent lesson 41:58 Lockdown hobbies 47:07 The sausage ritual 56:02 Liam Neeson and Derry Girls 57:50 Debbie McGee 01:00:10 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/c30cfeb6-e998-11f1-b4d9-af36a5318654/image/5fff9ceaa68a84108210083f30432c3c.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT9476977427.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3809",
+      "speakers": [
+        "Monica Jackson",
+        "Derry Girls",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "saoirse",
+        "monica",
+        "jackson",
+        "derry",
+        "girls",
+        "city",
+        "christmas",
+        "traditions"
+      ]
+    },
     {
       "key": "6cceff7c4ba6c16d673b236a6714f566b0865392",
       "title": "Shanthi's Ribbon-Cutting, Romesh's Traitors Fluke & A Festive TV Debate",
@@ -2884,6 +2911,7 @@
 
 ## Episodes (newest first)
 
+- 2026-11-30 — Saoirse-Monica Jackson: Derry Girls, This City Is Ours & Christmas Traditions — speakers: Monica Jackson, Derry Girls, Romesh Ranganathan
 - 2026-11-26 — Shanthi's Ribbon-Cutting, Romesh's Traitors Fluke & A Festive TV Debate — speakers: Traitors Fluke, Debate What, Romesh Ranganathan
 - 2026-11-23 — Alan Carr: Castle Life, Chatty Man & a Great Big Bucket List — speakers: Alan Carr, Romesh Ranganathan
 - 2026-11-19 — Shanthi’s Lie Detector Test, Romesh’s Mr Blobby Rant & Brown Panther — speakers: Romesh Ranganathan
