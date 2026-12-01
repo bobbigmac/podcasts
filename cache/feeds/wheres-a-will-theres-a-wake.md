@@ -2,9 +2,9 @@
 
 - slug: `wheres-a-will-theres-a-wake`
 - source: `https://feeds.megaphone.fm/wtawtaw`
-- fetched_at: `2026-11-24T13:40:39+00:00`
-- checked_at: `2026-11-24T13:40:39+00:00`
-- last_modified: `Tue, 24 Nov 2026 05:00:00 GMT`
+- fetched_at: `2026-12-01T16:01:47+00:00`
+- checked_at: `2026-12-01T16:01:47+00:00`
+- last_modified: `Tue, 01 Dec 2026 05:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/wtawtaw",
   "description": "Join Mel Giedroyc every week as she laughs in the face of death with all your favourite funny celebrities. Working on the assumption they’ve popped their clogs, they’ll be telling Mel all about how they’ve died, what they want for their funerals and why she should be unlocking the pearly gates for them. Want the episodes ad free AND extra content from Mel and her guest? 6 Feet Under steps away from fantasy and rifles through all your dead good emails. Head to wheretheresawilltheresawake.com to subscribe. AND If you've got a story for us, send it over to mel@deathpodcast.co.uk. A Sony Music Entertainment production. Find more great podcasts from Sony Music Entertainment at sonymusic.com/podcast Learn more about your ad choices. Visit podcastchoices.com/adchoices Find more great podcasts from Sony Music Entertainment at sonymusic.com/podcast To bring your brand to life in this podcast, email podcastadsales@sonymusic.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2b690814-56d7-11ed-8ab5-83c1414d4a97/image/c6f317fd3e7d35323d3d1f610fd8466f.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-24T13:40:39+00:00",
+  "fetched_at": "2026-12-01T16:01:47+00:00",
   "owners": [
     "Mel Giedroyc"
   ],
@@ -26,6 +26,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "96878c9a6afbd7d6e6c2c0c48f79472dd0656dd4",
+      "title": "Here Lies Shazia Mirza",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "link": null,
+      "description": "Cleaning the pearly gates, force fed Coca-Cola and a case of mistaken identity… It’s comedian, writer and actress Shazia Mirza! Have a story for us? Send it over to mel@deathpodcast.co.uk A Sony Music Entertainment production. Save 50% off your first three months when you subscribe to Wild Nutrition Collagen 500 Plus wildnutrition.com/wheretheresawill T&Cs apply. Find more great podcasts from Sony Music Entertainment at sonymusic.com/podcasts and follow us at @sonypodcasts To bring your brand to life in this podcast, email podcastadsales@sonymusic.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dd8a61c4-7c67-11f0-bc82-43337ffe2f90/image/e47c08cd05938fe493ce1aa241bad07f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/mgln.ai/e/143/pdrl.fm/4bb7b6/tracking.swap.fm/track/Vjambo9ifGBwbaCTlDBD/pscrb.fm/rss/p/traffic.megaphone.fm/SONY4126734289.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2186",
+      "speakers": [
+        "Here Lies Shazia Mirza",
+        "Mel Giedroyc"
+      ],
+      "topics": [
+        "shazia",
+        "mirza"
+      ]
+    },
     {
       "key": "7ffae2cb860b225f97835a799805d705bec660bb",
       "title": "Here Lies Danny Robins",
@@ -4566,6 +4586,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Here Lies Shazia Mirza — speakers: Here Lies Shazia Mirza, Mel Giedroyc
 - 2026-11-24 — Here Lies Danny Robins — speakers: Danny Robins, Mel Giedroyc
 - 2026-11-17 — Here Lies Alex Jones — speakers: Alex Jones, Magic Mike, Mel Giedroyc
 - 2026-11-10 — Here Lies Ed Gamble — speakers: Mel Giedroyc

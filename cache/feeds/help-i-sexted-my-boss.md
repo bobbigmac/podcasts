@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RVM05Ua3hOemswTnpBPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-01T16:01:47+00:00`
+- checked_at: `2026-12-01T16:01:47+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1RZeE1EUTRNems1TlRNPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-12-01T16:01:47+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2eae510a682e66f052e320801f8477a04eeb1abd",
+      "title": "Help I Found Out We’re Related | And Dancing In Downing Street",
+      "published_at": "2026-12-01T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/help-i-found-out-were-related-and-dancing-in-downing-street",
+      "description": "We've got a WORLD EXCLUSIVE on today's episode as Jordan North gets his hands on an extract from the long-awaited cosy crime future classic, A Fatal Forking by William Hanson. Plus, Jordan shares his thoughts on the Elizabeth Holmes documentary, You Can See Everything. He's watched it, he's got opinions, and he's giving Mark Kermode a run for his money. Elsewhere, your agony aunties tackle a rather delicate dilemma involving an accidental case of incest, YES REALLY... And William has some very important etiquette advice on Downing Street following THAT infamous video from last week. Because apparently, some people need reminding how to behave themselves. -- G&Divas! We’re playing a live show at the Gramercy Theatre in Manhattan on Tuesday 30 March 2027. It’s Sexted and the City! For tickets and all the details, go to sextedmyboss.com/live. -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1796057867799-2bd2c1d9-7b87-4e49-b9e3-01a0492a500e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b0d9a5174343ab5c665fda5/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=Q6q5CTV78cFwhrGrvkBEXXLBJPP0qq4zmgfIGMh9OaA",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "45161743",
+      "itunes_duration": "47:02",
+      "speakers": [
+        "Jordan North",
+        "William Hanson"
+      ],
+      "topics": [
+        "downing",
+        "street"
+      ]
+    },
     {
       "key": "f8bf9f3d4c335f03ac1d482396b9dfddb4ee7bd2",
       "title": "Posh AND Common Things!? | And Jordan's Judges Pâté!",
@@ -15532,6 +15552,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Help I Found Out We’re Related | And Dancing In Downing Street — speakers: Jordan North, William Hanson
 - 2026-11-27 — Posh AND Common Things!? | And Jordan's Judges Pâté! — speakers: William Hanson, Jordan North
 - 2026-11-24 — Help He’s Weeing In The Shower | And A Snot Rocket Landing!! — speakers: William Hanson, Jordan North
 - 2026-11-20 — YOU’RE NOT MY MOTHER! | And Natalie Cassidy Tells William Off — speakers: Natalie Cassidy Tells, William Off, Jordan North, William Hanson, Albert Square

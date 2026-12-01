@@ -2,9 +2,9 @@
 
 - slug: `parenting-hell`
 - source: `https://feeds.megaphone.fm/GLT9881106244`
-- fetched_at: `2026-11-30T22:31:01+00:00`
-- checked_at: `2026-11-30T22:31:01+00:00`
-- last_modified: `Mon, 30 Nov 2026 16:30:05 GMT`
+- fetched_at: `2026-12-01T16:01:47+00:00`
+- checked_at: `2026-12-01T16:01:47+00:00`
+- last_modified: `Tue, 01 Dec 2026 08:26:46 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://open.spotify.com/show/1Zuurv8AZFWti60lSXiDgz",
   "description": "Parenting... just not as you know it. Join Rob & Josh as they share their tales of parenting woe and chat to celebrity parents about how they're coping, or not coping. Parenting Hell is a Spotify Podcast, video episodes available on Tuesdays and Fridays every week.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/4327d72a-1a7b-11ed-9f8b-4ff495f6a5bd/image/e7b5e70b063b9ec38ffb7ffdbeb89ff0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-30T22:31:01+00:00",
+  "fetched_at": "2026-12-01T16:01:47+00:00",
   "owners": [
     "Rob Beckett",
     "Josh Widdicombe"
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "17d214b1da1c1bbcfa3c0c0675368c60b08297ad",
+      "title": "S13 EP39: Prohibited Slapstick",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "link": null,
+      "description": "More adventures in parenting (and life) from Rob and Josh... If you want to get in touch with the show with any correspondence, kids intro audio clips, small business shout outs, and more.... here's how: EMAIL: Hello@lockdownparenting.co.uk Follow us on instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@parentinghell⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Parenting Hell⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is a Spotify Podcast, new video episodes available everywhere every Tuesday and Friday. And now Footballing Hell is also available every Monday. A 'Keep It Light Media' Production Sales, advertising, and general enquiries: hello@keepitlightmedia.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/GLT8576311505.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3234",
+      "speakers": [
+        "Prohibited Slapstick",
+        "Rob Beckett",
+        "Josh Widdicombe"
+      ],
+      "topics": [
+        "slapstick"
+      ]
+    },
     {
       "key": "ef64cd60cd1b337b4dbff174ca538a5b886f92b9",
       "title": "⚽ This is all Alex Ferguson's fault⚽",
@@ -13469,6 +13489,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — S13 EP39: Prohibited Slapstick — speakers: Prohibited Slapstick, Rob Beckett, Josh Widdicombe
 - 2026-11-30 — ⚽ This is all Alex Ferguson's fault⚽ — speakers: Alex Ferguson, Manchester Unite, Rob Beckett, Josh Widdicombe
 - 2026-11-27 — S13 EP38: Grand Theft Auto VI — speakers: Rob Beckett, Josh Widdicombe
 - 2026-11-24 — S13 EP37: Josh gets stuck behind a circus — speakers: Rob Beckett, Josh Widdicombe

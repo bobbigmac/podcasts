@@ -12036,6 +12036,28 @@
         "feed_slug": "external:apple:f4eabd81e4e3",
         "feed_title": "The Harry Hill Show",
         "source_rss_url": "https://feeds.acast.com/public/shows/6a993de1a389b713aeb67534",
+        "dedupe_key": "a3a48cb2e9d55b966c5c7c0a9440d97f6920d1bf",
+        "episode_key": "a3a48cb2e9d55b966c5c7c0a9440d97f6920d1bf",
+        "title": "Michelle De Swart: Sega World Secrets, SMichelle De Swart: Sega World Secrets, Supermodel Chaos and Charles Dickens",
+        "published_at": "2026-11-30T06:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "This week on The Harry Hill Show, actress, comedian and former model Michelle De Swart survives Licky's sister, a cooking tip involving a plug board, and Harry's questions about her time at Sega World (home to Europe's longest escalator and a Michael Jackson space ride gone wrong). Sarah the AI Bot runs through Michell",
+        "audio_url": "https://sphinx.acast.com/p/open/s/6a993de1a389b713aeb67534/e/6b095064b01df47abc531fd8/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/michelle-de-swart-sega-world-secrets-smichelle-de/id1742178595?i=1000804798212&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Harry Hill"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:f4eabd81e4e3",
+        "feed_title": "The Harry Hill Show",
+        "source_rss_url": "https://feeds.acast.com/public/shows/6a993de1a389b713aeb67534",
         "dedupe_key": "11126ba0309e726b858cb2bede2de78e9106127b",
         "episode_key": "11126ba0309e726b858cb2bede2de78e9106127b",
         "title": "Deborah Meaden: Death-fetti, 63 Dragon’s Den Deals and an Owl Masterclass",

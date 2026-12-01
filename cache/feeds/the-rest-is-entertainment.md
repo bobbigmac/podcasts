@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-11-26T03:32:52+00:00`
-- checked_at: `2026-11-26T03:32:52+00:00`
-- last_modified: `Thu, 26 Nov 2026 00:10:00 GMT`
+- fetched_at: `2026-12-01T16:01:47+00:00`
+- checked_at: `2026-12-01T16:01:47+00:00`
+- last_modified: `Tue, 01 Dec 2026 00:15:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-26T03:32:52+00:00",
+  "fetched_at": "2026-12-01T16:01:47+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "aa0bb9b2b888aef5caea8becec0c56e8cd63e720",
+      "title": "Huw Edwards: The Return?",
+      "published_at": "2026-12-01T00:05:00+00:00",
+      "link": null,
+      "description": "Should Channel 4 air the Huw Edwards documentary? Can Gordon Ramsay save Top Gear? Does ‘You Can See Everything’ live up to the hype? Controversial documentary 'Huw Edwards: Guilty' will air tonight at 9pm on Channel 4. The public are outraged at the disgraced newsreader's return to our screens. Richard and Marina have both watched the film and have thoughts on the entire scandal. Gordon Ramsay has been announced as the newest host of Top Gear after the motoring show's hiatus. How did Gordon establish himself as a world-class chef AND media operator? Nathan Fielder's buzzy documentary 'You Can See Everything' has finally arrived in UK cinemas. Is it the masterpiece so many are claiming it to be? Is it really a ‘documentary’? Richard and Marina are divided in their spoiler-full review. If you've been affected by anything discussed in this episode, support is out there. Visit samaritans.org. The Rest is Entertainment is brought to you by Octopus Energy, Britain's most awarded energy supplier. Give The Rest Is Entertainment this Christmas. Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, a members’ newsletter, and more. We’re always looking for ways to make your Goalhanger listening experience better, and the best people to tell us how are you, our listeners. It should take around 10 minutes to complete. Click this link to take the survey. Marina and Richard’s Documentary Recommendations: A Man Vanishes (1967) The Imposter (2012)Capturing the Friedmans (2003) Salesman (1969) The Thin Blue Line (1988) News from Home (1976) Enron: The Smartest Guys in the Room (2005) Hale County This Morning, This Evening (2018) Hoop Dreams (1994) Last Stop Larrimah: Murder Down Under (2023) Precinct 75 (The Seven Five) (2014) For more Goalhanger Podcasts, head to ⁠ www.goalhanger.com ⁠ Video Editor: Louis Mealing & Alice Poole Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Filmed at ⁠ www.westdigitalstudios.com⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/3221b34e-ece3-11f1-9522-8be30187df22/image/ee74fa2fe16aef8e5c4b35bf8ccc55ae.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5393089151.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3151",
+      "speakers": [
+        "Gordon Ramsay",
+        "Top Gear",
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "edwards",
+        "return"
+      ]
+    },
     {
       "key": "491b1ebcfebb0996b70d1f87ff34b1651f0a258d",
       "title": "Dark Reality: The Real-Life Truman Show",
@@ -7440,6 +7462,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Huw Edwards: The Return? — speakers: Gordon Ramsay, Top Gear, Richard Osman, Marina Hyde
 - 2026-11-26 — Dark Reality: The Real-Life Truman Show — speakers: Richard Osman, Marina Hyde
 - 2026-11-24 — GTA6: History's Greatest Work of Art? — speakers: Jeff Bez, Richard Osman, Marina Hyde
 - 2026-11-19 — How Hollywood Ruined The Cotswolds — speakers: Cotswolds How, Soho Farmhouse, Richard Osman, Marina Hyde
