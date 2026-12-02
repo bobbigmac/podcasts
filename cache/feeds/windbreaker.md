@@ -2,9 +2,9 @@
 
 - slug: `windbreaker`
 - source: `https://anchor.fm/s/fe088118/podcast/rss`
-- fetched_at: `2026-12-01T16:01:47+00:00`
-- checked_at: `2026-12-01T16:01:47+00:00`
-- etag: `W/"481c2-JZHX6xKgCuj+6aAdY/vJE2ptE7c"`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `W/"488f9-UuIBuVQaH/45EdnFDy9tg7Z9jxY"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://secondwindgroup.com/",
   "description": "Windbreaker is Second Wind's premier gaming podcast hosted by Yahtzee Croshaw, Marty Sliva & JM8. Join the trio (and occasional guests) weekly to discuss everything industry wide from current news, to recent releases and wider trends.",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519702/5dec161699d2c450.png",
-  "fetched_at": "2026-12-01T16:01:47+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Yahtzee Croshaw",
     "Marty Sliva"
@@ -27,6 +27,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "3d13f1d8a33b7ae5396253a144d8e91785f4997f",
+      "title": "We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/windbreaker/episodes/We-Forced-Yahtzee-to-Watch-the-New-Resident-Evil-Movie--Windbreaker-Podcast-e3tcb2g",
+      "description": "On this week’s episode of Windbreaker, Yahtzee, Marty, and JM8 chat about Zach Cregger's adaptation of Resident Evil. Second Wind is fully independent, employee-owned and fan-funded. Consider supporting us on Patreon for as little as $1/month at patreon.com/SecondWindGroup",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519702/5dec161699d2c450.png",
+      "enclosure_url": "https://traffic.megaphone.fm/APO4327936611.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "61842590",
+      "itunes_duration": "01:03:43",
+      "speakers": [
+        "Zach Cregger",
+        "Yahtzee Croshaw",
+        "Marty Sliva"
+      ],
+      "topics": [
+        "yahtzee",
+        "resident",
+        "evil",
+        "movie",
+        "windbreaker",
+        "podcast"
+      ]
+    },
     {
       "key": "555b79402f745be74cabd98ac3ead092bbe82e53",
       "title": "Early Stories From Our Time in Grand Theft Auto VI | Windbreaker Podcast",
@@ -3430,6 +3455,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast — speakers: Zach Cregger, Yahtzee Croshaw, Marty Sliva
 - 2026-11-24 — Early Stories From Our Time in Grand Theft Auto VI | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva
 - 2026-11-17 — Do Point-and-Click Adventure Games Hold Up? | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva
 - 2026-11-10 — Which Games Belong on the Zelda Mount Rushmore? | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva

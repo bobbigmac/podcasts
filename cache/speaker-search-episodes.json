@@ -2,6 +2,72 @@
   "by_speaker": {
     "james-acaster": [
       {
+        "feed_slug": "external:apple:ff10e364941c",
+        "feed_title": "The Louis Theroux Podcast",
+        "source_rss_url": "https://feeds.megaphone.fm/GLT1948741183",
+        "dedupe_key": "ade5b765e18753a77d79e50b4347c3bce7e7ebf2",
+        "episode_key": "ade5b765e18753a77d79e50b4347c3bce7e7ebf2",
+        "title": "James Acaster on throwing gigs, that Bake Off appearance and playing his own tribute act in his new comedy special",
+        "published_at": "2026-12-02T00:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "In this episode, Louis speaks to comedian, musician, actor and fellow podcaster James Acaster. Together they discuss his past habit of throwing gigs, that Great British Bake Off meme, and playing his own tribute act in his new comedy special: Craig Simons is James Acaster. \n\n\n\nWe have a Christmas Q&A episode coming soo",
+        "audio_url": "https://traffic.megaphone.fm/GLT9369957110.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/james-acaster-on-throwing-gigs-that-bake-off-appearance/id1725833532?i=1000805154748&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:4224d8dd922f",
+        "feed_title": "100 Questions with Tom Simons",
+        "source_rss_url": "https://feeds.megaphone.fm/SPTV1397516922",
+        "dedupe_key": "82a05213d864a8ef2b7cf64f16ff97658aa73cae",
+        "episode_key": "82a05213d864a8ef2b7cf64f16ff97658aa73cae",
+        "title": "James Acaster on The Traitors, Stand-Up, Robert De Niro & Being Buried Alive | 100 Questions",
+        "published_at": "2026-12-01T18:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Don't forget to follow and rate the show 5 stars!\n\n\n\nThe 100 Questions Patreon is LIVE! Head over to ⁠https://www.patreon.com/c/100questions⁠ for the FULL 100 QUESTIONS of EVERY EPISODE so far INCLUDING Stephen Fry, Sweet Anita, Jacksepticeye & Professor Brian Cox.\n\n\n\nToday's guest is someone I have wanted on the show ",
+        "audio_url": "https://traffic.megaphone.fm/SPTV4726611379.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/james-acaster-on-the-traitors-stand-up-robert-de/id1896878297?i=1000805098624&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:8620936bd7b7",
+        "feed_title": "Elis James and John Robins",
+        "source_rss_url": "https://feeds.acast.com/public/shows/698b89c05e0cb52f15bcde20",
+        "dedupe_key": "a055a3c12f250f450c36e422d4b405daf3e032a0",
+        "episode_key": "a055a3c12f250f450c36e422d4b405daf3e032a0",
+        "title": "#597 - James Acaster, Dancing Dean and Toast on Cheese Productions",
+        "published_at": "2026-12-01T15:40:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "You find Significant Towers in a celebratory mood, as we mark two wins at the audio equivalent of the Nations League. There’s a brief discussion about where the trophies will be kept, but deep down we all know the answer…\nThen it’s onto the main event; friend of the show James Acaster. On the menu: James parodying hims",
+        "audio_url": "https://sphinx.acast.com/p/open/s/698b89c05e0cb52f15bcde20/e/6b0eb54300fb56c583bfce39/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/597-james-acaster-dancing-dean-and-toast-on-cheese/id1465290044?i=1000805078107&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
         "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
@@ -45528,6 +45594,28 @@
     ],
     "david-mitchell": [
       {
+        "feed_slug": "external:apple:cc24b36acf6c",
+        "feed_title": "STAGES with Peter Eyers",
+        "source_rss_url": "https://anchor.fm/s/a53b9d2c/podcast/rss",
+        "dedupe_key": "96e44569b4b8046055671f313c579b273b7dcb4c",
+        "episode_key": "96e44569b4b8046055671f313c579b273b7dcb4c",
+        "title": "STAGES Episode 648: DAVID MITCHELL RETURNS",
+        "published_at": "2026-11-18T18:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "David Mitchell is an accomplished Australian producer and writer whose career spans television, live entertainment and musical theatre. Renowned for his ability to bring together some of the biggest names in show business, David has been responsible for an impressive catalogue of productions that have entertained audie",
+        "audio_url": "https://anchor.fm/s/a53b9d2c/podcast/play/129680467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F65f4b666-4529-490d-750b-07992d5810e7.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/stages-episode-648-david-mitchell-returns/id1373502710?i=1000802764369&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "David Mitchell"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:08b9834edbe7",
         "feed_title": "The Graham Norton Show",
         "source_rss_url": "https://feeds.megaphone.fm/thegrahamnortonshow",
@@ -48560,6 +48648,28 @@
         "description": "David Mitchell, author of Cloud Atlas and The Bone Clocks, joins us to discuss his new novel Slade House.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
         "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/495/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/pscrb.fm/rss/p/traffic.megaphone.fm/SBP6242182115.mp3?updated=1720211223",
         "link_url": "https://podcasts.apple.com/gb/podcast/175-david-mitchell-interview/id395738416?i=1000356526646&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "David Mitchell"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:f5e2c7574e1a",
+        "feed_title": "Geek's Guide to the Galaxy - A Science Fiction Podcast",
+        "source_rss_url": "https://feeds.simplecast.com/wWga3YME",
+        "dedupe_key": "4d7ac403189d9cc40225495089a5dc25fb4ef927",
+        "episode_key": "4d7ac403189d9cc40225495089a5dc25fb4ef927",
+        "title": "175. David Mitchell, author of Cloud Atlas, The Bone Clocks, and Slade House",
+        "published_at": "2015-11-07T09:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "David Mitchell, author of Cloud Atlas and The Bone Clocks, joins us to discuss his new novel Slade House.\n\n Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+        "audio_url": "https://mgln.ai/e/495/pscrb.fm/rss/p/realm.simplecastaudio.com/1ec0d166-cf52-40a4-9856-4bde890285ef/episodes/30394d72-123b-4bc4-8cda-874a8554f33c/audio/128/default.mp3?aid=rss_feed&awCollectionId=1ec0d166-cf52-40a4-9856-4bde890285ef&awEpisodeId=30394d72-123b-4bc4-8cda-874a8554f33c&feed=wWga3YME",
+        "link_url": "https://podcasts.apple.com/gb/podcast/175-david-mitchell-author-of-cloud-atlas-the-bone/id395738416?i=1000356526646&uo=4",
         "duration_seconds": null,
         "enclosure_bytes": null,
         "enclosure_type": null,

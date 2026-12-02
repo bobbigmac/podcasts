@@ -2,9 +2,9 @@
 
 - slug: `russell-howards-five-brilliant-things`
 - source: `https://feeds.megaphone.fm/russell-howards-wonderbox`
-- fetched_at: `2026-11-25T08:30:35+00:00`
-- checked_at: `2026-11-25T08:30:35+00:00`
-- last_modified: `Wed, 25 Nov 2026 02:07:04 GMT`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- last_modified: `Wed, 02 Dec 2026 02:09:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.russell-howard.co.uk/podcast",
   "description": "Each week Russell sits down with fantastic guests to chat about their Brilliant Things; the items, places and people that make life worth living.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/23eaf27a-5340-11ef-bdcb-e77005dd8522/image/4509669d9180a2785fc06dd9a492fe0f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-25T08:30:35+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Russell Howard"
   ],
@@ -26,6 +26,47 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "e289fd6609094f147c38982ace6f1ed20e933faa",
+      "title": "Jesse Burgess",
+      "published_at": "2026-12-02T02:00:00+00:00",
+      "link": null,
+      "description": "From Topjaw and Apple TV’s Knife Edge, it’s foodie extraordinaire Jesse Burgess! He joins us in the studio and boy if we don’t work up an appetite; this wide-ranging show is endlessly fascinating, as well as imparting crucial information on where to get the best BBQ Butter Chicken Wings in London… His stories about jet-set travel and his incredible family history are just as fascinating as the food tips… listen for more! Jesse is all over social media with the hugely popular Topjaw asking influential people for their insider’s foodie tips. He is also the host of Knife Edge, seeing chefs across the globe hunting those elusive Michelin Stars. Season 2 is streaming now on Apple TV. Thanks. I’m now really hungry. Producer: Dan Atkinson Line Producer: Daisy Knight Exec Producer: James Taylor Composer: Fat Lady Music Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/e89e4ef0-ecea-11f1-94a3-2332f463ad02/image/4dbf20a4d93d7bf378d0c90106529f45.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR5631182345.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3543",
+      "speakers": [
+        "Jesse Burgess",
+        "Russell Howard"
+      ],
+      "topics": [
+        "jesse",
+        "burgess"
+      ]
+    },
+    {
+      "key": "fe50797461768585d7d0780a7a5bb21785c4ae37",
+      "title": "November's Moments of the Month",
+      "published_at": "2026-12-01T02:00:00+00:00",
+      "link": null,
+      "description": "Hello there! Welcome to November's Moments of the Month. In case you’re new here, this is a compilation show with a little flavour of each guest we’ve enjoyed this month, but not the whole show. Then if you like the taste of any of them you can double-back and listen to the whole episode. It’s a good way to discover someone you would never have thought of clicking on before. First up we’ve got the comedian and Man Like Mobbed actor, Ted Ilyas. Then we had the newly crowned queen of drive time on Radio 2, Angela Scanlon. After Angela we were joined by the new powerhouse of Irish comedy, Kyla Cobbler. And finally one of the funniest comics and podcasters in the UK right now - the irrepressible Helen Bauer. So there we go! That’s a little taste of what November was like. All of those shows are available in full right now, so if you got a taste for it, go and get some more. Thanks as always for listening and there will be a new show, as usual, this coming Wednesday. Byeeee! Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR2991823571.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3263",
+      "speakers": [
+        "Month Hello",
+        "Russell Howard"
+      ],
+      "topics": [
+        "november",
+        "moments",
+        "month"
+      ]
+    },
     {
       "key": "576ab254e617809e5c994ca1f48605ee615cc3ca",
       "title": "Helen Bauer",
@@ -3697,6 +3738,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — Jesse Burgess — speakers: Jesse Burgess, Russell Howard
+- 2026-12-01 — November's Moments of the Month — speakers: Month Hello, Russell Howard
 - 2026-11-25 — Helen Bauer — speakers: Helen Bauer, Russell Howard
 - 2026-11-18 — Kyla Cobbler — speakers: Kyla Cobbler, Russell Howard
 - 2026-11-11 — Angela Scanlon — speakers: Angela Scanlon, Russell Howard

@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-11-25T19:14:59+00:00`
-- checked_at: `2026-11-25T19:14:59+00:00`
-- etag: `"djEuMi4wOjE3OTU2MjMzNjAyMTA="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxNjIyNjQ4NDY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-11-25T19:14:59+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "c6a4871452090e3e46a725e6d4453f83cef51d98",
+      "title": "Who Edwards? (Doc Pulled)",
+      "published_at": "2026-12-01T21:57:44+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/who-edwards-doc-pulled",
+      "description": "This week, Katherine's Telling Everybody Everything about the Huw Edwards scandal and how victim advocates and survivors of abuse pushed Channel 4 to reconsider airing the new documentary 'Guilty' because it gives an undue voice to the convicted sex offender. Andrew Johnston @mandrewbrawnston even weighs in on this uniquely British predicament all the way from Hollywood. Plus, Fenna Grace joins in studio for a performance of 'Whoopsie Daisy Angel' and we react to Alexa Chung's 'parka coat dress' choice for the British Fashion Awards. Mo Gilligan tries pavlova for the first time and the internet calls him out, but should we instead be calling each other in? Katherine is miraculously invited back to host both The King's Trust Gala and Have I Got News For You this week despite disgracing herself previously on both platforms. Plus, your letters on Elizabeth Holmes, explant surgery, and mourning as your children grow up. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1796161613440-246c0af2-0744-454a-9b13-5e0f3db14719.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b0f42d8054da091904dc513/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "707922284",
+      "itunes_duration": "44:31",
+      "speakers": [
+        "Doc Pulled",
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "edwards",
+        "pulled"
+      ]
+    },
     {
       "key": "eefde2fd8f6a9d829e6c829bed6bef4dacd7df38",
       "title": "You Can See Everything",
@@ -6666,6 +6686,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Who Edwards? (Doc Pulled) — speakers: Doc Pulled, Katherine Ryan
 - 2026-11-25 — You Can See Everything — speakers: Katherine Ryan
 - 2026-11-19 — Low-Budget V — speakers: Telling Everybody Everything, Katherine Ryan
 - 2026-11-06 — This and That — speakers: Telling Everybody Everything, Katherine Ryan

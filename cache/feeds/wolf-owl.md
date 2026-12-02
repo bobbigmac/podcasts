@@ -2,9 +2,9 @@
 
 - slug: `wolf-owl`
 - source: `https://feeds.megaphone.fm/GLT9487939818`
-- fetched_at: `2026-11-27T01:43:49+00:00`
-- checked_at: `2026-11-27T01:43:49+00:00`
-- last_modified: `Fri, 27 Nov 2026 00:00:00 GMT`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- last_modified: `Wed, 02 Dec 2026 00:04:12 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/GLT9487939818",
   "description": "Tom Davis and Romesh Ranganathan host the comedy podcast with no format whatsoever. Every Tuesday and Friday, Tom (The Wolf) and Romesh (The Owl) shoot the breeze about parenting, food and whatever is annoying them that week, then tackle your listener problems with advice that’s funny, occasionally useful and never qualified. Contains swearing because it’s really cool. “As shooting the breeze goes, Tom and Romesh are as good as it gets” - Evening Standard For questions or comments please email us at wolfowlpod@gmail.com - we’d love to hear from you. Instagram - @wolfowlpod TikTok - @wolfowlpodcast YouTube - www.youtube.com/WolfandOwlPodcast Merch & Mailing List - https://wolfandowlpod.com/ A Ranga Bee Production in partnership with Platform Media",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/fc5755b2-4830-11ed-b0f6-a3f90ece2954/image/00ccac4f2c3d596a3a023b7724038d3d.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-27T01:43:49+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Romesh Ranganathan",
     "Tom Davis"
@@ -27,6 +27,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "6f4faf9e7aca76aa02398b619c31c6cb3e55ffd8",
+      "title": "Tour Life, Bono And The Great Bread Debate",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "link": null,
+      "description": "Why does Romesh say you should ignore compliments after a gig? Romesh has a theory about stand-up and Tom is not totally sold, so they swap stories from the road, from flat nights that were secretly great to a friend who sat through the whole show and never mentioned it. Plus, Tom is giving Grace acting notes for her nativity narration, Charlie has his eye on a Matilda role, and Tom reveals his new life goal: a photo on a restaurant wall. Send your emails to wolfandowlpod@gmail.com A Ranga Bee Production. Chapters: 00:00 Intro 01:44 Do you want your kids to stand out or fit in? 03:36 Who would leave the podcast first? 05:42 Tom's new life goal: a photo on a restaurant wall 07:40 \"Bono ate here\" 15:23 Sourdough, Japanese milk loaf and tiger bread 16:55 Eating before a tour show 21:46 Why you shouldn't need a \"well done\" after a show 31:00 Generating your own confidence 33:10 Googling your symptoms 39:46 Tour update: standing ovations and walkouts 40:44 Leaving a concert before the last song 50:42 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/8efdd25e-ea82-11f1-9757-13ad16cc6f2c/image/8244868ed09a52857aadd46d8f9d82aa.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/GLT7382060493.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3213",
+      "speakers": [
+        "Romesh Ranganathan",
+        "Tom Davis"
+      ],
+      "topics": [
+        "tour",
+        "life",
+        "bono",
+        "great",
+        "bread",
+        "debate"
+      ]
+    },
     {
       "key": "9c79a3b08b00fb94930e52f9e2e4852fb237e63c",
       "title": "Surprise Parties, Christmas Memories and A Guildford Show",
@@ -8081,6 +8105,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-01 — Tour Life, Bono And The Great Bread Debate — speakers: Romesh Ranganathan, Tom Davis
 - 2026-11-27 — Surprise Parties, Christmas Memories and A Guildford Show — speakers: Guildford Show, Romesh Ranganathan, Tom Davis
 - 2026-11-24 — Inside The Mind Of Romesh, Christmas Catalogue Memories and Why Johnny Vegas Is A Genius — speakers: Tom Made, Romesh Ranganathan, Tom Davis
 - 2026-11-20 — Traitors Q&A: Celeb Tactics, Olbas Oil & Ross Kemp — speakers: Romesh Ranganathan, Tom Davis

@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- last_modified: `Fri, 27 Nov 2026 04:36:50 GMT`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- last_modified: `Wed, 02 Dec 2026 11:37:27 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "603e647f33905d7c843d8725a511028cd3254cfd",
+      "title": "Please Keep Me Anonymous with Angela Scanlon",
+      "published_at": "2026-12-02T04:45:00+00:00",
+      "link": null,
+      "description": "Pass the Butter! (And the Lidl Rosé!) This week, Chris and Rosie are joined by TV and radio presenter Angela Scanlon! Angela’s been on a three-day silent retreat, Rosie’s haunted by a scene from Bad Girls , and Chris, unsurprisingly, can’t go a day without talking about golf. Plus, there’s an anonymous letter that is an absolute GAS! You can catch Angela on her new BBC Radio 2 Drivetime Show, Monday to Friday, 4-7pm. And her podcast, Get A Grip with Vicky Pattison, is available wherever you get your podcasts. If you want to get involved and have your stories and voice notes included on the podcast, then get in touch! 📧: shaggedmarriedannoyed@gmail.com 📱: 07874 406650 You can watch the podcast on the Shagged Married Annoyed YouTube channel: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠youtube.com/@shagged.married.annoyed You can watch the podcast on the Shagged Married Annoyed YouTube channel: youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/3c936904-ecc4-11f1-b5dd-27a40a74a400/image/ff68b702d75e13902c73c91bde05a342.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR3926492633.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2155",
+      "speakers": [
+        "Angela Scanlon",
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "anonymous",
+        "angela",
+        "scanlon"
+      ]
+    },
     {
       "key": "7601af0c2ef9d56fb462058f5b41be0601d35661",
       "title": "If you can't have a laugh in a marriage, what's the point?",
@@ -9630,6 +9652,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — Please Keep Me Anonymous with Angela Scanlon — speakers: Angela Scanlon, Chris Ramsey, Rosie Ramsey
 - 2026-11-27 — If you can't have a laugh in a marriage, what's the point? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-11-25 — Please Keep Me Anonymous with Anton Du Beke — speakers: Anton Du Beke, Chris Ramsey, Rosie Ramsey
 - 2026-11-20 — Hasta Leugo B*tches — speakers: Hasta Leugo, Chris Ramsey, Rosie Ramsey

@@ -2,9 +2,9 @@
 
 - slug: `budpod`
 - source: `https://feeds.acast.com/public/shows/3509b226-d1c6-482f-a3f0-dc31f304a183`
-- fetched_at: `2026-11-25T08:30:35+00:00`
-- checked_at: `2026-11-25T08:30:35+00:00`
-- etag: `"djEuMi4wOjE3OTU1ODY0OTkyODc="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxOTMxNDgyNDQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/budpodofficial/",
   "description": "Top stand ups and all-round great buds Glenn Moore and Pierre Novellie join forces to bring you hilarious conversation and funny little chunks they have found or made.",
   "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
-  "fetched_at": "2026-11-25T08:30:35+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Phil Wang",
     "Pierre Novellie"
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "ae2fb69120b5361151fe51085dfe5a6525844204",
+      "title": "S2E75 | Angry Knee",
+      "published_at": "2026-12-02T06:01:00+00:00",
+      "link": "https://shows.acast.com/budpod/episodes/s2e75-angry-knee",
+      "description": "This week the buds discuss RFK, Glenn’s dream, mafia economics, the sopranos, Pierre's 'Hooligan Head', the NYC subway and The Office US . KOJI! Pierre is on tour in 2027! Get your tickets here - https://www.pierrenovellie.com Vote here for BudPod for this year's Golden Lobes, Listeners' Lobe award! Thank you guys! KOJI Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/budpod/e/6b0f7794054da091905eb455/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "46861583",
+      "itunes_duration": "48:48",
+      "speakers": [
+        "Hooligan Hea",
+        "Phil Wang",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "knee"
+      ]
+    },
     {
       "key": "988523ff92c0c47cd6a366f7a4a1d118246bd866",
       "title": "S2E74 | Medicinal Pork",
@@ -8306,6 +8326,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — S2E75 | Angry Knee — speakers: Hooligan Hea, Phil Wang, Pierre Novellie
 - 2026-11-25 — S2E74 | Medicinal Pork — speakers: Phil Wang, Pierre Novellie
 - 2026-11-18 — S2 GeorgePod 2 - Thumping Goof — speakers: Snl UK's Geo, Phil Wang, Pierre Novellie
 - 2026-11-13 — Attention PodBuds! — speakers: Phil Wang, Pierre Novellie

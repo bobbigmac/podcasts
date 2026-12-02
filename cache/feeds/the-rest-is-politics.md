@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-11-28T07:45:35+00:00`
-- checked_at: `2026-11-28T07:45:35+00:00`
-- last_modified: `Fri, 27 Nov 2026 17:55:56 GMT`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- last_modified: `Wed, 02 Dec 2026 12:11:33 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-28T07:45:35+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,26 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "3a628555625c03b0cb679df27c75afc5d667afc1",
+      "title": "593. The Return of the Far Right in Spain: Are France and Australia Next?",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "link": null,
+      "description": "With the far right poised to gain national power in Spain for the first time since Franco, could this signal a wider shift in European politics ahead of crucial upcoming elections in France, Italy, and Poland? Why did the gamble on a snap general election by outgoing Spanish Prime Minister Pedro Sánchez backfire so dramatically, and what does his defeat mean for Europe as it loses one of its most prominent liberal voices, on issues from immigration to Gaza? What does the historic landslide defeat for Labor in Victoria tell us about the mood of Australian voters and could it be a warning sign for Anthony Albanese ahead of the federal election in 2028? Join Rory and Alastair as they answer all these questions and more. __________ Enjoy Rory and Alastair’s interview with Brad Setser by searching ‘Leading’ on Spotify, Apple, or YouTube. Join The Rest Is Politics Plus. Start your free trial at therestispolitics.com to unlock exclusive bonus content – including Rory and Alastair’s miniseries – plus ad-free listening, early access to episodes and live show tickets, exclusive newsletters, discounted book prices, and a private chatroom on Discord. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! We’re always looking for ways to make your Goalhanger listening experience better, and the best people to tell us how are you, our listeners. It should take around 10 minutes to complete. Click this link . __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Celine Charles Video Editor: Caroline Kaye, Oli Ortega, Lorcan Moullier Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/7a1e02ee-edb3-11f1-9dda-8bb8016c0f35/image/e9ac96f4c1aaec3616bdee0ce1b46615.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT3444328811.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3299",
+      "speakers": [],
+      "topics": [
+        "return",
+        "right",
+        "spain",
+        "france",
+        "australia"
+      ]
+    },
     {
       "key": "0d4c454c06757558f121f3d855b087bb26e87e0f",
       "title": "Inside JD Vance Country With Rory Stewart",
@@ -13589,6 +13609,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — 593. The Return of the Far Right in Spain: Are France and Australia Next?
 - 2026-11-27 — Inside JD Vance Country With Rory Stewart — speakers: Rory Stewart, JD Vance
 - 2026-11-26 — 592. The COP31 Farce, Social Media vs. Centrism, and the Return of Jensen Huang — speakers: Jensen Huang
 - 2026-11-25 — 591. Burnham’s Brexit Rethink and the Return of the Rwanda Scheme

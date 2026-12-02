@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-11-29T07:24:12+00:00`
-- checked_at: `2026-11-29T07:24:12+00:00`
-- etag: `"djEuMi4wOjE3OTU5MTA3OTk0MDA="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxNjk2Mzk3Mzk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-11-29T07:24:12+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,28 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "0c9ed9c46694d7fba9e1465a5d73da2a20680fa2",
+      "title": "Don’t Worry, Mike’s Had The All Clear",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/dont-worry-mikes-had-the-all-clear",
+      "description": "Another week at The Socially Distant Sports Bar , where Elis James, Mike Bubbins and Steff Garrero discover that sometimes the hardest thing in life is admitting that Mike Bubbins was right all along. Not about fitness. Not about preparing for a stand-up tour. Not even about his approach to living a long and healthy life. Pencils. Yes, pencils. It turns out that Mike's famously expensive pencil sharpener — the one that probably paid for a shopkeeper's holiday abroad — has had a rather unfortunate encounter with another regular character in the Distant Pod universe: the study bed . The consequences are considerable. And, much to Elis and Steff's annoyance, Mike appears to have been right. Nobody paid us to discuss any of this, by the way. Eventually, the conversation turns to sport and Wales' extraordinary victory over New Zealand. A first win against the All Blacks in 73 years, surely one of the greatest moments in Welsh rugby history. You'd imagine that might dominate the conversation. You'd be wrong. Because it turns out that memories of breakfast cereal are considerably more important. What do you think about when you drink milk? The boys have some thoughts. Quite a lot of thoughts, actually. And somewhere amongst all of this, there are three clips. Mike brings us Dewi , Elis has Max , and Steff discovers that Tony the Tiger really understands cycling . Clips Mike: Dewi https://www.instagram.com/reel/DfsAvjvz4Qa/?fqnt=bHAwNmw5d3B1dml5 Elis: Max https://www.facebook.com/share/r/1CDg97Atvy/?mibextid=wwXIfr Steff: Tony the Tiger Gets Cycling https://www.youtube.com/watch?v=CHg-xlsvYpA Pencil sharpeners. Study beds. The All Blacks. Breakfast cereal. For more on Wales' historic victory over New Zealand, check out our exclusive videos on the Distant Pod YouTube channel. Part 2, More Bubbins Than Bubbins , will be out on Friday, featuring one of the most extraordinary sporting documentaries we've ever discussed, and a book about why football supporters care quite so much. And if you want the whole episode early and advert-free, including Part 3, We Will Sing You Our Songs of Sorrow , subscribe to Distant Pod Bonus Club on Apple Podcasts . Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b0dc6d885a2d798d74fa8bc/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "152751360",
+      "itunes_duration": "1:03:38",
+      "speakers": [
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "worry",
+        "mike",
+        "clear"
+      ]
+    },
     {
       "key": "041a6df68d7db155aaffe10d03a8d017b373caa0",
       "title": "Baked Beans, Penalties: Pint Size",
@@ -16676,6 +16698,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — Don’t Worry, Mike’s Had The All Clear — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-11-29 — Baked Beans, Penalties: Pint Size — speakers: Pint Size Welcome, Elis James, Mike Bubbins, Steff Garrero
 - 2026-11-27 — Can I Shock You? I love Chess! — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-11-25 — The Last Refuge of the Scoundrel — speakers: Elis James, Mike Bubbins, Steff Garrero

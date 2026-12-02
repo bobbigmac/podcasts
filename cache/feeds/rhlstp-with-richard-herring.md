@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-11-30T08:17:16+00:00`
-- checked_at: `2026-11-30T08:17:16+00:00`
-- etag: `"djEuMi4wOjE3OTYwMTEwNTkyNjg="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxODM4NTkzMzA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-11-30T08:17:16+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "e47612d41377539af7940a1328133e480784b66b",
+      "title": "Brian Blessed (Part 1) - \"Gordon’s Alive!\"",
+      "published_at": "2026-12-02T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "RHLSTP #638 - Gordon’s Alive! - In celebration of Brian Blessed’s 90th birthday in October, Richard recently hosted this “chat” with the legendary actor and explorer which we now present to you in two amazing and exhausting parts. In the first half of the show Brian discusses some of the unlikely places his catchphrase has been shouted at him, his relationship with Patrick Stewart, some of the very bizarre things he did up Mount Everest, his unconventional conversation with the Dalai Lama, the lies he told to avoid getting sacked from Z Cars, playing Augustus in I Claudius and a bizarre running contest with the actor Peter O’ Toole. And this description barely touches the surface SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Photos from David Chandler @davedfb on Instagram Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1795543065887-f4bf8fa2-88a2-4472-a4ab-15991bcc93fa.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b05d000d9d4001972460050/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "25387467",
+      "itunes_duration": "52:53",
+      "speakers": [
+        "Brian Blessed",
+        "Richard Herring"
+      ],
+      "topics": [
+        "brian",
+        "blessed",
+        "gordon"
+      ]
+    },
     {
       "key": "617f42c17a8d3cbe11f7c390a65aae66393abb26",
       "title": "Alistair Green (Retro) - \"Pluto\"",
@@ -24876,6 +24897,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — Brian Blessed (Part 1) - "Gordon’s Alive!" — speakers: Brian Blessed, Richard Herring
 - 2026-11-30 — Alistair Green (Retro) - "Pluto" — speakers: Alistair Green, Richard Herring
 - 2026-11-28 — Rich and Ally's Craven Newsround Compilation - "Our Soul" — speakers: Craven Newsround Compilation, Richard Herring
 - 2026-11-27 — Laurence Marks and Maurice Gran on Goodnight Sweetheart - Many Happy Returns - Book Club — speakers: Laurence Marks, Maurice Gran, Goodnight Sweetheart Many Happy, Goodnight Sweetheart, Richard Herring

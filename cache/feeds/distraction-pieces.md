@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- etag: `"djEuMi4wOjE3OTU3NTMyMzkyOTI="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxODUyMzkzNTA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "e9c54c0fcd9bc4263718f5d791e7607feef0f381",
+      "title": "An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698",
+      "published_at": "2026-12-02T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "Welcome, welcome, welcome to the Distraction Pieces Podcast with Scroobius Pip! This week Pip is joined by DR EMMA NAGOUSE & DR GILLIAN KENNY, the historians and all round geniuses behind UNRULY HISTORY ! An absolute delight of an episode as Pip is joined by two expert historians, who are able to contextualise and deliver information about past times in ways the internet and AI could only hallucinate. It's like sitting and chatting with two people who will never pause the conversation to say \"Ahh, lemme Google that\". The theme of this particular chat is Xmas as it's a seasonal concern approaching many of us, but there is so much more in and around it. Things don't simply start and end with the subject of Xmas, because tangents get explored, off-roads get taken and diversions are welcomed - but also the foundation is built on how history has often been told in regards to the wealthy, so don't worry about tales of kings and gross old men. That's not the focus. It's a fascinating one that'll leave you with a ton to consider and loads to talk about. Enjoy! PIP'S PATREON PAGE if you're of a supporting nature UNRULY HISTORY DR GILLIAN KENNY UNRULY IRELAND DR EMMA NAGOUSE YOU'RE DEAD TO ME SPEECH DEVELOPMENT WEBSTORE PIP TWITCH • (music stuff) PIP INSTAGRAM PIP TWITTER PIP PATREON PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796125110153-15a5da12-055b-4909-9bf1-cd75e98ab0d2.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b0eb1e300fb56c583be3cde/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "204747123",
+      "itunes_duration": "1:25:13",
+      "speakers": [],
+      "topics": [
+        "unruly",
+        "history",
+        "christmas",
+        "emma",
+        "nagouse",
+        "gillian",
+        "kenny",
+        "ireland"
+      ]
+    },
     {
       "key": "3a4e0855e5f808ff1963cc8f82c5693ad2fd85cf",
       "title": "MICHAEL VENOM PAGE (MMA free agent) • Friday Rewind",
@@ -20081,6 +20104,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698
 - 2026-11-27 — MICHAEL VENOM PAGE (MMA free agent) • Friday Rewind
 - 2026-11-25 — BEST XMAS FILMS EVER • with JACK SPRING & JOHN BRADLEY! (Merry Christmas Aubrey Flint) #697 — speakers: Merry Christmas Aubrey Flint
 - 2026-11-20 — ROBERT EGGERS (Nosferatu / The Lighthouse / The VVitch) • Friday Rewind — speakers: Robert Eggers

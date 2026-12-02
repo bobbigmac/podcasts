@@ -2,9 +2,9 @@
 
 - slug: `bugle`
 - source: `https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
-- etag: `"djEuMi4wOjE3OTU2OTgyOTAzMzM="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYyMjAzNjg3OTc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://thebuglepodcast.com/",
   "description": "Audio Newspaper for a Visual World",
   "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Andy Zaltzman"
   ],
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "26dbd30385c7de24f09e798ee88a23e815ec47a2",
+      "title": "The Longest Sentence in Bugle History! (400 episodes and still breaking new records)",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "link": "https://shows.acast.com/thebugle/episodes/the-longest-sentence-in-bugle-history-400-episodes-and-still",
+      "description": "On this week's episode we celebrate our 400th episode of The Bugle since we launched and fittingly joining Andy on this special issue of the Bugle, the co-hosts who have appearances in more Bugle's that anyone else since the post John Oliver era Alice Fraser, and Nish Kumar. Join the trio as they take a look back over the last 400 episodes, theories on the missing Bugle issues, recording on Chat GPT 4th birthday. Plus news on the growing AI world takeover, the fall of Democracy, and the end of FIFA's Peace Prize after only 12 months! 🎂 Happ-AI Birthday: The Bugle celebrates Chat GPT 4th Birthday 🌍 Fall of Democracy: The Bugle updates on Democracy across the Globe ⚽ FIFA U-turn: Andy, Alice and Nish report on the news of FIFA ending there Peace Prize after only 1 award Andy's Links: https://www.andyzaltzman.co.uk/ Alice Fraser's Links: https://www.patreon.com/cw/AliceFraser Nish Kumar's Links: https://www.nishkumar.co.uk 👑 Become a Elite Bugler: https://thebugle.supportingcast.fm/gifts 🎧 Support The Bugle! Become a Team Bugle subscriber for bonus episodes, exclusive video editions, and the righteous satisfaction of funding satire: http://thebuglepodcast.com 📺 Watch Realms Unknown on YouTube Produced by Chris Skinner, Laura Turner and Harry Gordon. Get Bugle merch, including mugs, Christmas T Shirts and our exclusive 12\" vinyl record NOW! https://www.thebuglepodcast.com/store Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/5e7b777ba085cbe7192b0607/e/6b100e1ac9423c726810578c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53945155",
+      "itunes_duration": "56:11",
+      "speakers": [
+        "Bugle History",
+        "Andy Zaltzman"
+      ],
+      "topics": [
+        "longest",
+        "sentence",
+        "bugle",
+        "history",
+        "record"
+      ]
+    },
     {
       "key": "6a35ef3b52830b4e7f6342d4ad212219fdc69e51",
       "title": "With Friends like Putin who Needs Enemies?",
@@ -14798,6 +14821,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — The Longest Sentence in Bugle History! (400 episodes and still breaking new records) — speakers: Bugle History, Andy Zaltzman
 - 2026-11-26 — With Friends like Putin who Needs Enemies? — speakers: Sami Shah, Anuvab Pal, Andy Zaltzman
 - 2026-11-18 — Functioning Planet or Total F*cking Chaos? — speakers: Joining Andy, Sara Barron, Josie Long, Andy Zaltzman
 - 2026-11-11 — Even the voices in Trump's head aren't talking to him anymore! — speakers: Joining Andy, Alice Fraser, Andy Zaltzman

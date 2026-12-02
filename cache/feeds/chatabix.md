@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-01T16:01:47+00:00`
-- checked_at: `2026-12-01T16:01:47+00:00`
-- etag: `"djEuMi4wOjE3OTYwOTQwMzk3NDI="`
+- fetched_at: `2026-12-02T15:06:43+00:00`
+- checked_at: `2026-12-02T15:06:43+00:00`
+- etag: `"djEuMi4wOjE3OTYxODA0Mzk4MDY="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-01T16:01:47+00:00",
+  "fetched_at": "2026-12-02T15:06:43+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,26 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "fcfbfb853a31599248227a74a986fbf060ed6099",
+      "title": "S17 Ep 934: Joe’s Antigua? Part 1",
+      "published_at": "2026-12-02T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-934-joes-antigua-part-one",
+      "description": "Joe’s just back from a lovely holiday travelling around Devon and Cornwall and David wants to hear what he got up to. But Joe seems strangely reluctant to say much about it. He does however reveal that the trip has seriously revived his ideas about moving there one day and he’s planning a month’s stay there next year to test the waters. There’s lots to discus so inevitably it become a double bubbles episode, with part 2 coming tomorrow… FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b0930f4c421126215f1addb/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "42145332",
+      "itunes_duration": "43:54",
+      "speakers": [
+        "Joe’s Antigua",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "antigua"
+      ]
+    },
     {
       "key": "f49e2d3b401c9201d9f6f52c4e8a8037c89959f7",
       "title": "S17 Ep 933: Being Ignored and ITV Dramas",
@@ -16963,6 +16983,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — S17 Ep 934: Joe’s Antigua? Part 1 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-01 — S17 Ep 933: Being Ignored and ITV Dramas — speakers: Joe Wilkinson, David Earl
 - 2026-11-30 — S17 Ep 932 Vault Mondays: Canal Thursdays #9 — speakers: Joe Wilkinson, David Earl
 - 2026-11-27 — S17 Ep 931 Listener’s Mailbag: A Japanese Chatabiscuit & Dog Crate Advice — speakers: James Brophy, Joe Wilkinson, David Earl
