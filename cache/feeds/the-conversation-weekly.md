@@ -2,10 +2,10 @@
 
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
-- etag: `"2732b0-66127c75ff529"`
-- last_modified: `Thu, 26 Nov 2026 06:08:56 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- etag: `"2744c5-661bcdaa32172"`
+- last_modified: `Thu, 03 Dec 2026 16:00:10 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
   "description": "A show for curious minds, from The Conversation. Each week, host Gemma Ware speaks to an academic expert about a topic in the news to understand how we got here.",
   "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Gemma Ware"
   ],
@@ -27,6 +27,25 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "82131bf55c6a66adb3d7e33cd335d34cce1233b1",
+      "title": "AI poses existential questions for scientists",
+      "published_at": "2026-12-03T16:00:00+00:00",
+      "link": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+      "description": "A flurry of scientific and mathematics breakthroughs announced by AI companies and their agents is posing big questions for the future of many scientific fields. Meanwhile, some researchers are wondering if the commercial AI tools they're using are somehow eavesdropping on them in a race to publish first. As scientists face mounting pressure to embrace AI or risk falling behind, what are the implications for scientific integrity, intellectual property and the role of human researchers? In this episode of The Conversation Weekly, Karin Verspoor , dean of the School of Computing Technologies at RMIT University in Melbourne, explores how AI is transforming the way science is done, and what could be lost in the process. You can sign up for a free daily newsletter from The Conversation. If you like the show, please consider donating to The Conversation , an independent, not-for-profit news organisation. This episode was hosted and written by Gemma Ware and the executive producer was Grace Jennings-Edquist. Sound mixing is by Michelle Macklem, and our theme music is by Neeta Sarl. Ashlynne McGhee is head of editorial innovation. Gemma Ware is head of audio at The Conversation UK. Misha Ketchell and Stephen Khan are our editors-in-chief. Donation Mentioned in this episode: Donation",
+      "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/12cdb745-1e97-47ad-91df-722158fab24b.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "39452044",
+      "itunes_duration": "27:24",
+      "speakers": [
+        "Gemma Ware"
+      ],
+      "topics": [
+        "question",
+        "scientist"
+      ]
+    },
     {
       "key": "616b2c1cbfeb8be19ddcd12d0ec3b87d7f31a1da",
       "title": "Can the International Criminal Court survive Trump's attacks?",
@@ -6529,6 +6548,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — AI poses existential questions for scientists — speakers: Gemma Ware
 - 2026-11-25 — Can the International Criminal Court survive Trump's attacks? — speakers: Rodrigo Duterte, Gemma Ware
 - 2026-11-19 — The men taking strange and extreme measures to boost their sperm quality — speakers: Gemma Ware
 - 2026-11-12 — Have 30 years of global climate talks actually made a difference? — speakers: Gemma Ware

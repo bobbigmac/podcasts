@@ -2,9 +2,9 @@
 
 - slug: `button-boys`
 - source: `https://feeds.megaphone.fm/buttonboys`
-- fetched_at: `2026-11-26T03:32:52+00:00`
-- checked_at: `2026-11-26T03:32:52+00:00`
-- last_modified: `Thu, 26 Nov 2026 00:06:50 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- last_modified: `Thu, 03 Dec 2026 00:09:22 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/buttonboyspod",
   "description": "Friends, comedians and avid gamers Glenn Moore, Sarah Keyworth and Pierre Novellie sit down each week to discuss gaming. Button Boys offers unheard of recommendations, their worst gripes, nostalgia and much more in each episode plus bonus content for their dedicated Patreon supporters. If you love gaming and comedy you've come to the right place.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-26T03:32:52+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Glenn Moore",
     "Sarah Keyworth",
@@ -29,6 +29,31 @@
     "games/video-games"
   ],
   "episodes": [
+    {
+      "key": "a35af46fe016e8b83918e7f1d2f4b9e0a5006861",
+      "title": "The Rest Is Still Unwritten: Emergent Gameplay",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "link": null,
+      "description": "Welcome back for the first episode in the new Button Boys studio, painstakingly handcrafted and bereft of any awards to fill its vast trophy cabinets. This week the Boys go off script as they tackle the unpredictable topic of emergent gameplay. For those of you not up on the lingo, this is when multiple game mechanics come together to create experiences never envisaged by the game's authors. We've cult-like experiences in the wilderness, mass chassis graveyards on the frontline and turncoat stalkers haunting your every move. What more could you expect? But before that, we catch up with what they've been playing. Sarah's been going hard on the House House back catalogue and flopping their way through a cooperative classic, Pierre's been laying siege with his infernal contraptions and Glenn's been collecting cards in his latest detective puzzler. Thank you all so much for supporting the podcast since its inception. We're fully independent and thanks to you, our listeners and watchers, we have, like a failed failson, finally moved out of the shed at the bottom of the garden. If you have any suggestion for decorations for the new studio, please let us know via our Discord! To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Games Mentioned in this week's episode: Untitled Goose Game Big Walk Bloodborne Human: Fall Flat Baby Steps Overcooked! Hell Let Loose Angry Birds Unpacking Gears of War: E-Day Phantom Blade Zero Black Myth: Wukong Onimusha Dark Souls The Legend of Zelda: Ocarina of Time Hillthorn Blue Prince The Séance of Blake Manor Disco Elysium SOCOM U.S. Navy SEALs The Elder Scrolls V: Skyrim Kingdom Come: Deliverance Dragon's Dogma Crimson Desert Kingdom Come: Deliverance II Fallout 4 Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR8618911791.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3091",
+      "speakers": [
+        "Emergent Gameplay Welcome",
+        "Button Boys",
+        "Glenn Moore",
+        "Sarah Keyworth",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "rest",
+        "unwritten",
+        "emergent",
+        "gameplay"
+      ]
+    },
     {
       "key": "aa038f894d3ef6d26fcf31cfe5fbddfe33ddcf88",
       "title": "Gameception: Minigames, Maxi Distractions",
@@ -1710,6 +1735,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — The Rest Is Still Unwritten: Emergent Gameplay — speakers: Emergent Gameplay Welcome, Button Boys, Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-11-26 — Gameception: Minigames, Maxi Distractions — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-11-19 — Grand Theft Auto: A Button Boys Special — speakers: Grand Theft Auto, Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-11-12 — Fauna? I Barely Know Her: Wildlife in Games — speakers: Games Sometimes, Glenn Moore, Sarah Keyworth, Pierre Novellie

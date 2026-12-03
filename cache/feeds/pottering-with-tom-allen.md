@@ -2,10 +2,10 @@
 
 - slug: `pottering-with-tom-allen`
 - source: `https://audioboom.com/channels/5160692.rss`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
 - etag: `W/"2ca0cd599f18c18ea4bb33c49d10a511"`
-- last_modified: `Thu, 26 Nov 2026 05:07:42 GMT`
+- last_modified: `Thu, 03 Dec 2026 05:07:17 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.youtube.com/playlist?list=PL8UPnuAFhcFR8WjLQUSLBMr2k9jyCtkLY",
   "description": "Join Tom Allen as he invites you into his garden for a chat and a potter with some very special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/96c95be4-12fa-11f1-a70f-779d3b6647d9/image/687eaa0f174bf28c3b1ea09ec627d8ff.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Tom Allen"
   ],
@@ -27,6 +27,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "e2b260ddcb44f493893b10e4d4e0dd0d5bb5077a",
+      "title": "Felicity Ward",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "link": null,
+      "description": "This week, the blankets are out as I am joined in the garden by the wonderfully funny comedian, actress and all-round delight, Felicity Ward ! 🌿❄️ You may know Felicity as an incredible stand-up, the star of The Office Australia or from her many fabulous TV, radio and podcast appearances, from reaching the semi-finals of Dancing with the Stars to winning (yes!) Celebrity Mastermind! We chat the great British weather, the exhausting modern obsession with bettering ourselves and the joys of 90s fashion. We also delve into her rather idyllic-sounding childhood growing up alongside an Australian national park. It's certainly one for the nature lovers amongst us! 🇦🇺🌳 So, cosy up, pause the latest episode of Home and Away and come Pottering with us. Watch on Youtube, Apple and Spotify, listen wherever you get your podcasts! And as always, please do like, subscribe and tell your Neighbours! Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/182ef338-ee5b-11f1-82d8-23089d857912/image/886d19c1083c89aed41b3e1ea06aaa7a.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR1496249556.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4076",
+      "speakers": [
+        "Tom Allen"
+      ],
+      "topics": [
+        "felicity",
+        "ward"
+      ]
+    },
     {
       "key": "250cc6683a343c0fe880a905620f1d79719afed1",
       "title": "Ivo Graham",
@@ -1302,6 +1321,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — Felicity Ward — speakers: Tom Allen
 - 2026-11-26 — Ivo Graham — speakers: Ivo Graham, Tom Allen
 - 2026-11-19 — Simon Lycett — speakers: Simon Lycett, Tom Allen
 - 2026-11-12 — Sindhu Vee — speakers: Sindhu Vee, Tom Allen

@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- last_modified: `Mon, 30 Nov 2026 00:00:00 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- last_modified: `Thu, 03 Dec 2026 07:03:29 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,33 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "80a6f3ef92885c5847d7c5e084cf72cb34695d97",
+      "title": "Shanthi's Best Man Rant, Romesh's Roast Advice & Shark Attack Dilemma",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "link": null,
+      "description": "Should you be best man at your ex-girlfriend's wedding? In this Thursday episode, Romesh and Shanthi tackle your dilemmas, from a shark attack \"would you rather\" that gets seriously out of hand to one very questionable best man speech. There's a Mrs Claus introduction, a Christmas list and a delivery lady story that nobody asked for. Plus, Shanthi reveals her first crush, and it is not the wholesome story Romesh was hoping for... A Ranga Bee Production. Chapters: 00:00 Intro 01:55 It's officially December 03:40 Shanthi's Christmas list 07:36 Sarah's shark attack dilemma: arm or leg? 10:14 Shanthi learned to swim at 42 14:04 Izzy's question about grief at Christmas 16:22 Romesh's Greenwich gig story 19:56 Advice on grief and moving on 24:51 Dave's best man dilemma 33:34 Sky: the Christmas guessing game 41:23 Romesh's Hornchurch gig and Power of Love 47:30 Shanthi's first crush 48:56 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/05d8ada0-ee83-11f1-ace5-3f2c5fe7382a/image/8badca402f2319fc0cc467a78534b4ac.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT9914495458.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3147",
+      "speakers": [
+        "Best Man Rant",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "shanthi",
+        "best",
+        "rant",
+        "romesh",
+        "roast",
+        "advice",
+        "shark",
+        "attack",
+        "dilemma"
+      ]
+    },
     {
       "key": "20abac3c9846f5930ea13dc2698f0885e5170134",
       "title": "Saoirse-Monica Jackson: Derry Girls, This City Is Ours & Christmas Traditions",
@@ -2911,6 +2938,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — Shanthi's Best Man Rant, Romesh's Roast Advice & Shark Attack Dilemma — speakers: Best Man Rant, Romesh Ranganathan
 - 2026-11-30 — Saoirse-Monica Jackson: Derry Girls, This City Is Ours & Christmas Traditions — speakers: Monica Jackson, Derry Girls, Romesh Ranganathan
 - 2026-11-26 — Shanthi's Ribbon-Cutting, Romesh's Traitors Fluke & A Festive TV Debate — speakers: Traitors Fluke, Debate What, Romesh Ranganathan
 - 2026-11-23 — Alan Carr: Castle Life, Chatty Man & a Great Big Bucket List — speakers: Alan Carr, Romesh Ranganathan

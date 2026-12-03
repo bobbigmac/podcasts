@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `W/"6f22d-tynP4vQE0H+tjoDmifbb6Zb04YY"`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- etag: `W/"6fb0c-lZaZUZ3UxT1nngDXdXen3nHbdrc"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,53 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "8332be6882c46f171e4692ba60fe656f309cf7aa",
+      "title": "31 Adam and Joe - XFM 2005.05.14 (Adam Buxton & Joe Cornish)",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/31-Adam-and-Joe---XFM-2005-05-14-Adam-Buxton--Joe-Cornish-e3tbj1a",
+      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1796133760840-5c27985af4fd58.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO3926510047.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "50197662",
+      "itunes_duration": "00:51:43",
+      "speakers": [
+        "Joe Xfm"
+      ],
+      "topics": [
+        "adam",
+        "buxton",
+        "cornish"
+      ]
+    },
+    {
+      "key": "aa21cf1aa3447050bc82f9e68a7fbf347296e910",
+      "title": "30 Adam and Joe - XFM - 2005.05.07 (Adam Buxton & Joe Cornish)",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/30-Adam-and-Joe---XFM---2005-05-07-Adam-Buxton--Joe-Cornish-e3tbikg",
+      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1796133247658-55b8e33313c8c.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO2862822203.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "39238767",
+      "itunes_duration": "00:40:26",
+      "speakers": [
+        "Joe Xfm"
+      ],
+      "topics": [
+        "adam",
+        "buxton",
+        "cornish"
+      ]
+    },
     {
       "key": "e4b2abb7e55191bb1ea69020a42a780a15ae6ec2",
       "title": "Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais",
@@ -6687,6 +6727,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-02 — 31 Adam and Joe - XFM 2005.05.14 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
+- 2026-12-01 — 30 Adam and Joe - XFM - 2005.05.07 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-29 — Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais — speakers: Ricky Gervais
 - 2026-11-26 — 24 Adam and Joe - XFM - 2005.03.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-11-26 — 23 Adam and Joe - XFM - 2005.03.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm

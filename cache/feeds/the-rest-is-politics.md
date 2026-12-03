@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- last_modified: `Wed, 02 Dec 2026 12:11:33 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- last_modified: `Thu, 03 Dec 2026 12:31:26 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,27 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "66b86eb47e3fad7e11d7da137d7053fd8766414f",
+      "title": "594. The Burnham Influencer Backlash and the End of Netanyahu?",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "link": null,
+      "description": "Should other politicians adopt Andy Burnham’s social media strategy and embrace influencers, or is his approach too risky? Gadi Eisenkot, the centrist leading the opposition to Prime Minister Benjamin Netanyahu, is close to striking coalition agreements with his political allies – but can Israel’s electoral deadlock finally be broken, or is the country heading for another election? With Ukraine allegedly helping to train insurgent groups to use drones in Africa, how is this changing the balance of power between governments and rebels across the continent, and what could it mean for the future of warfare? Join Rory and Alastair as they answer all these questions and more in this week's edition of Question Time. __________ Enjoy Rory and Alastair’s interview with Brad Setser by searching ‘Leading’ on Spotify, Apple, or YouTube. Join The Rest Is Politics Plus. Start your free trial at therestispolitics.com to unlock exclusive bonus content – including Rory and Alastair’s miniseries – plus ad-free listening, early access to episodes and live show tickets, exclusive newsletters, discounted book prices, and a private chatroom on Discord. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Celine Charles Video Editor: Bruno Di Castri, Charlie Rodwell Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/8f5a3740-edbd-11f1-bfd1-dbccc892c79e/image/bcdcc3ed4ef5481d73daa676d7c9b0fe.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6672568898.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2315",
+      "speakers": [
+        "Andy Burnham"
+      ],
+      "topics": [
+        "burnham",
+        "influencer",
+        "backlash",
+        "netanyahu"
+      ]
+    },
     {
       "key": "3a628555625c03b0cb679df27c75afc5d667afc1",
       "title": "593. The Return of the Far Right in Spain: Are France and Australia Next?",
@@ -697,7 +718,7 @@
     },
     {
       "key": "25bb4370aeccc576192c6fac41aef4966e27d872",
-      "title": "\"Our Generation Was Lied To\": Two Gen Z MPs on Fixing Politics",
+      "title": "Two Gen Z MPs on Fixing Politics | Episode 5",
       "published_at": "2026-09-10T23:00:00+00:00",
       "link": null,
       "description": "To hear the full series “The Gen Z Story”, sign up at the restispolitics.com – use your student email for a discount How do you get older colleagues to take you seriously when you become an MP at 25? Has the social contract between the state and young people been irreparably broken? And how should Andy Burnham tackle the biggest challenges facing young people today — the mental health crisis, student loan debt, a lack of jobs and opportunities, and the impossibility of getting on the housing ladder? Keir Mather and Rosie Wrighting, two Gen Z MPS, discuss all these topics and more with Vicky Spratt as part of The Gen Z Story Producer: India Dunkley Video Editor: Josh Smith Social Producer: Celine Charles Executive Producer: Emily Kent Smith Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -707,12 +728,11 @@
       "enclosure_length": "0",
       "itunes_duration": "3918",
       "speakers": [
-        "Two Gen"
+        "Two Gen",
+        "Fixing Politics"
       ],
       "topics": [
-        "generation",
-        "fixing",
-        "politic"
+        "politics"
       ]
     },
     {
@@ -1672,7 +1692,7 @@
     },
     {
       "key": "463a777190deefde3b1696990028f0db8f743f52",
-      "title": "Struggling or Snowflakes? The Gen Z Mental Health Story",
+      "title": "The Gen Z Mental Health Story | Episode 4",
       "published_at": "2026-05-21T22:55:00+00:00",
       "link": null,
       "description": "What's behind the rise in young people being diagnosed with mental health problems? Are members of Gen Z less resilient than older generations? Or are they a product of a society that has failed them? Has therapy culture gone too far? Or not far enough? Why are so many young people out of work? Is it laziness? Is something deeper at play? This week in The Gen Z Story, Vicky Spratt is joined by three guests: psychologist and expert in adolescent mental health, Dr Lucy Foulkes, Shuab Gamote, researcher and co-author of “Inside the Mind of a 16-year-old” and \"Inside the Mind of a Young NEET\" and Freya India, the author behind the book “Girls, The Commodification of Everything”. To hear the whole Gen Z series, sign up at therestispolitics.com Get TRIP Plus for £20 for the year by using your student email address. Instagram: ⁠@restispolitics⁠ Twitter: ⁠@restispolitics⁠ Email: ⁠therestispolitics@goalhanger.com⁠ __________ Hosted by: Vicky Spratt Producer: India Dunkley Social Producer: Celine Charles Video Editor: Josh Smith Researcher: Olivia Taylor Hooper Exec Producer: Tom Whiter Editorial Director: Emily Kent Smith Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -1683,7 +1703,6 @@
       "itunes_duration": "1397",
       "speakers": [],
       "topics": [
-        "snowflake",
         "mental",
         "health",
         "story"
@@ -1791,7 +1810,7 @@
     },
     {
       "key": "288fe2dcbc63aea7c9df663d3e8c10ffa2b6b44c",
-      "title": "Enraged or Engaged? Angela Rayner on The Gen Z Story",
+      "title": "The Gen Z Politics Story | Episode 3",
       "published_at": "2026-05-11T23:10:00+00:00",
       "link": null,
       "description": "Former Deputy Prime Minister, Angela Rayner, joins Alastair Campbell and Vicky Spratt to discuss the Gen Z story as she sees it. Listen to hear her thoughts on the success of The Green Party, the allure of characters like Gary Stevenson and Zack Polanski, the hopelessness of young people, the danger of binary politics and short-term thinking, as well as her push for the government to reconnect with Gen Z and empower leaders of the future. She also listens and responds directly to some of your experiences sent to us via voice note. To hear episode one and two of the Gen Z Story, sign up at ⁠therestispolitics.com ⁠ and if you're a student, sign up with your student email address to get a year of TRIP Plus for just £20. For analysis on this interview and more insights into the Gen Z Story series, sign up to our free newsletter . Instagram: ⁠@restispolitics⁠ Twitter: ⁠@restispolitics⁠ Email: ⁠therestispolitics@goalhanger.com⁠ __________ Hosted by: Vicky Spratt Producer: India Dunkley Social Producer: Celine Charles Video Editor: Josh Smith, Lorcan Moullier Researcher: Olivia Taylor Hooper Exec Producer: Tom Whiter Editorial Director: Emily Kent Smith Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -1806,14 +1825,13 @@
         "Vicky Spratt"
       ],
       "topics": [
-        "angela",
-        "rayner",
+        "politics",
         "story"
       ]
     },
     {
       "key": "3baa68254c43eaa456f924d3157804935f65e8bd",
-      "title": "Divided or Dependent? The Real Gen Z Story",
+      "title": "The Gen Z Work Story | Episode 2",
       "published_at": "2026-05-09T22:55:00+00:00",
       "link": null,
       "description": "Are the challenges faced by Gen Z unique or have we seen them before? Do workplaces need a Gen Z strategy, or is there something bigger at play? And, why does it feel like young people's attitudes are becoming more traditional? Vicky Spratt, investigates the question: How bad are things really for young people? This week she is joined by generations expert, Professor Bobby Duffy. To hear the whole episode, and the rest of the series sign up at therestispolitics.com STUDENT DISCOUNT: Sign up here with your student email address for a year of TRIP Plus for just £20 Instagram: ⁠⁠@restispolitics⁠⁠ Twitter: ⁠⁠@restispolitics⁠⁠ Email: ⁠⁠therestispolitics@goalhanger.com⁠⁠ __________ Hosted by: Vicky Spratt Producer: India Dunkley Social Producer: Celine Charles Video Editor: Adam Thornton, Lorcan Moullier Researcher: Olivia Taylor Hooper Exec Producer: Tom Whiter Editorial Director: Emily Kent Smith Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -1821,10 +1839,10 @@
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT2709594294.mp3?updated=1778412948",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "1073",
+      "itunes_duration": "1208",
       "speakers": [],
       "topics": [
-        "dependent",
+        "work",
         "story"
       ]
     },
@@ -1893,7 +1911,7 @@
     },
     {
       "key": "dea84732adda7ef6b43bbc2e9e5a0b7989e8d2d6",
-      "title": "Lucky or Left Behind? The Gen Z Money Story",
+      "title": "The Gen Z Money Story | Episode 1",
       "published_at": "2026-04-30T22:55:00+00:00",
       "link": null,
       "description": "Is Gen Z the most informed generation in history, or the most financially trapped? Is a university degree still worth it, or have we sent too many people to study the wrong things? Has Britain gone from a meritocracy to an inheritocracy, where the “Bank of Mum and Dad” are more essential than ever? Vicky Spratt, Housing and Society Correspondent, investigates the Gen Z story and how bad are things really for young people? This week she is joined by generational historial Dr Eliza Filby. STUDENT DISCOUNT FOR TRIP PLUS: £20 FOR THE YEAR : The Rest is Politics is offering an exclusive discount for students, just sign up with your student email address here To hear the whole episode, and to get access to all TRIP bonus content, sign up at therestispolitics.com Instagram: ⁠@restispolitics⁠ Twitter: ⁠@restispolitics⁠ Email: ⁠therestispolitics@goalhanger.com⁠ __________ Hosted by: Vicky Spratt Producer: India Dunkley Social Producer: Celine Charles Video Editor: Adam Thornton, Lorcan Moullier Researcher: Olivia Taylor Hooper Exec Producer: Tom Whiter Editorial Director: Emily Kent Smith Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -1901,9 +1919,9 @@
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT3398086747.mp3?updated=1778539178",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "1012",
+      "itunes_duration": "1147",
       "speakers": [
-        "Left Behind"
+        "Money Story"
       ],
       "topics": [
         "money",
@@ -13609,6 +13627,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — 594. The Burnham Influencer Backlash and the End of Netanyahu? — speakers: Andy Burnham
 - 2026-12-02 — 593. The Return of the Far Right in Spain: Are France and Australia Next?
 - 2026-11-27 — Inside JD Vance Country With Rory Stewart — speakers: Rory Stewart, JD Vance
 - 2026-11-26 — 592. The COP31 Farce, Social Media vs. Centrism, and the Return of Jensen Huang — speakers: Jensen Huang
@@ -13640,7 +13659,7 @@
 - 2026-09-17 — The Greatest Threat Humans Just Can’t Stomach with Yuval Noah Harari — speakers: Yuval Noah Harari
 - 2026-09-16 — 572. Trump’s Next Middle East Crisis and Reform’s £72m Megadonation — speakers: East Crisis
 - 2026-09-15 — 571. Rory and Alastair Challenge Ed Miliband on Israel-Palestine — speakers: Ed Miliband
-- 2026-09-10 — "Our Generation Was Lied To": Two Gen Z MPs on Fixing Politics — speakers: Two Gen
+- 2026-09-10 — Two Gen Z MPs on Fixing Politics | Episode 5 — speakers: Two Gen, Fixing Politics
 - 2026-09-09 — 570. Why Trump Acts Like a Russian Asset and Miliband’s West Bank Sanctions — speakers: John Healy
 - 2026-09-08 — 569. Farage’s Foreign Funding Scandal and Germany’s Far-Right Breakthrough — speakers: Foreign Funding Scandal
 - 2026-09-03 — Becoming Burnham: The Manchester Arena Call, Westminster Plotting, and Keir vs Andy — speakers: Andy Burnha
@@ -13685,18 +13704,18 @@
 - 2026-05-28 — Who Funds Reform? The Missing Millions — speakers: Who Funds Reform
 - 2026-05-27 — 537. Indicting Trump, Israeli Prisons, and Rory vs. Ed Miliband — speakers: Ed Miliband, Ben Gvir, Richard Tice
 - 2026-05-26 — 536. Is Trump’s Corruption Machine Reaching New Extremes?
-- 2026-05-21 — Struggling or Snowflakes? The Gen Z Mental Health Story
+- 2026-05-21 — The Gen Z Mental Health Story | Episode 4
 - 2026-05-20 — 535. The Ebola Outbreak and the British Far-Right’s Next Move
 - 2026-05-19 — 534. Is Wes Streeting Trying to Sabotage Andy Burnham? — speakers: Wes Streeting Trying, Wes Streeting, Andy Burnham
 - 2026-05-14 — 533. Andy Burnham's Big Gamble: Can He Beat Reform? — speakers: Andy Burnham, Wes Streeting
 - 2026-05-13 — 532. The Trump-Xi Showdown and Putin’s Conscription Con
 - 2026-05-12 — 531. Starmer on the Brink: What Next? — speakers: What Next
-- 2026-05-11 — Enraged or Engaged? Angela Rayner on The Gen Z Story — speakers: Angela Rayner, Alastair Campbell, Vicky Spratt
-- 2026-05-09 — Divided or Dependent? The Real Gen Z Story
+- 2026-05-11 — The Gen Z Politics Story | Episode 3 — speakers: Angela Rayner, Alastair Campbell, Vicky Spratt
+- 2026-05-09 — The Gen Z Work Story | Episode 2
 - 2026-05-08 — 530. Is Starmer the Next Joe Biden? Rory and Alastair React to Local Elections — speakers: Alastair React
 - 2026-05-06 — 529. Antisemitism, Polarisation, and How the King Outplayed Trump — speakers: King Outplayed Trump How
 - 2026-05-05 — 528. Trump vs. Germany and Farage’s £5m ‘Gift’
-- 2026-04-30 — Lucky or Left Behind? The Gen Z Money Story — speakers: Left Behind
+- 2026-04-30 — The Gen Z Money Story | Episode 1 — speakers: Money Story
 - 2026-04-29 — 527. Are American Tech Billionaires Threatening British Democracy?
 - 2026-04-28 — 526. Trump's Orwellian Maths and the King's Special Relationship Mission — speakers: Orwellian Maths
 - 2026-04-22 — 525. JD Vance vs. the Pope and the Far-Right Funding Machine (Question Time) — speakers: JD Vance

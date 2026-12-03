@@ -2,9 +2,9 @@
 
 - slug: `the-next-big-idea`
 - source: `https://feeds.megaphone.fm/LI1683199352`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
-- last_modified: `Thu, 26 Nov 2026 10:30:00 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- last_modified: `Thu, 03 Dec 2026 10:30:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://nextbigideaclub.com/",
   "description": "The Next Big Idea is a weekly series of in-depth interviews with the world’s leading thinkers. Join hosts Rufus Griscom and Caleb Bissinger — along with our curators, Malcolm Gladwell, Adam Grant, Susan Cain, and Daniel Pink — for conversations that might just change the way you see the world. New episodes every Monday and Thursday. For ad inquiries, please reach out to: Network+NBI@yapmedia.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/a6ab495a-883e-11ec-8c25-c7992afe5f38/image/09bc0267e5751affd95e56450e5e5d5b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Rufus Griscom",
     "Caleb Bissinger"
@@ -27,6 +27,54 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "489053df443d6c7502099e5accb106122c081cce",
+      "title": "Flash Briefing: Dario Calls for an AI Slowdown, Elon Gets a Million Satellites and a New Pill May Reverse Aging",
+      "published_at": "2026-12-03T10:30:00+00:00",
+      "link": null,
+      "description": "Rufus and Caleb here, back for another Flash Briefing on the latest in tech news. There's nothing the leaders of frontier AI companies love more than a long essay about AI safety, and this week we were treated to two: one from Anthropic CEO Dario Amodei , and another from OpenAI's Sam Altman and Greg Brockman . Is this a turning point for AI safety? Then we turn to the astonishing news that Claude, with an assist from mathematician Levent Alpöge, appears to have cracked the Riemann hypothesis, a problem that has bedeviled number lovers since 1859. Should we expect similar breakthroughs in other fields, or, as Steven Pinker argues in a new essay , will messier domains like biology and geopolitics stay stubborn no matter how smart AI gets? The FCC has given SpaceX permission to launch up to a million satellites to run AI data centers in orbit. Is it cockamamie or commercially sound? Harvard geneticist David Sinclair says a pill from his lab helped mice live 35% longer and could reach human trials next year. Finally, with Christmas around the corner, we share what's topping our wish lists: Google's new AI glasses for Rufus, and for Caleb, an electric Fiat two-seater that tops out at 25 mph. __________ 🤝 Support us by supporting our sponsors: Airwallex — Automate how your company receives, spends, and manages money. Get started at airwallex.com/goglobal Granola — If meetings are eating up your day, Granola is a no-brainer. You can try it totally free for three months — just head to granola.ai/idea Northwest Registered Agent — Don't pay hundreds or thousands of dollars for what you can get from Northwest for free. Start using free resources to build something amazing at northwestregisteredagent.com/NBIFree",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/YAP6317255331.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1678",
+      "speakers": [
+        "Flash Briefing",
+        "Dario Calls",
+        "Rufus Griscom",
+        "Caleb Bissinger"
+      ],
+      "topics": [
+        "flash",
+        "briefing",
+        "dario",
+        "slowdown",
+        "elon",
+        "satellites",
+        "pill",
+        "aging"
+      ]
+    },
+    {
+      "key": "c68568fbe27bead1b7dda654b3bc3d1e05bcbb28",
+      "title": "Best Of: Accomplish Your Goals Without Burning Out",
+      "published_at": "2026-11-30T10:30:00+00:00",
+      "link": null,
+      "description": "What if doing less is the secret to achieving more? That's the counterintuitive argument at the heart of productivity guru Cal Newport's new book, \"Slow Productivity: The Lost Art of Accomplishment Without Burnout.\" Cal says that if we can learn to do fewer things, work at a natural pace, and obsess over quality, we can free ourselves from the clutches of pointless busyness and find more meaningful ways to work ... and live. (This episode first aired in April 2024.) 🤝 Support us by supporting our sponsors: Granola — If meetings are eating up your day, Granola is a no-brainer. You can try it totally free for three months — just head to granola.ai/idea Hostinger — Describe the website you want and Hostinger’s AI agent builds it in minutes, with plans starting at $3/month. Go to hostinger.com/nbi and use code NBI for 10% off NYU Stern — The leaders who stand out today are those who can turn data into better business outcomes with AI expertise. NYU Stern's one-year, part-time MS in Business Analytics and AI is built for working professionals who want to do exactly that. Apply today to join the class beginning May 2027 at stern.nyu.edu/msbai Sequencing — Go to sequencing.com and use promo code IDEA for 10% off Storyblocks — Storyblocks’ best deal of the year is here for Black Friday: 20% off any annual plan, for a limited time. You get unlimited downloads from a 100% human-made library of footage, music, sound effects and templates, all pre-licensed for monetized content. Claim it at storyblocks.com/nbi",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/YAP3646311869.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3781",
+      "speakers": [
+        "Burning Out What",
+        "Rufus Griscom",
+        "Caleb Bissinger"
+      ],
+      "topics": [
+        "goal"
+      ]
+    },
     {
       "key": "839fb99edb1636a0e02b0a7b846653610a4c56bd",
       "title": "Best Of: The Art and Science of Feeling Alive",
@@ -8882,6 +8930,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — Flash Briefing: Dario Calls for an AI Slowdown, Elon Gets a Million Satellites and a New Pill May Reverse Aging — speakers: Flash Briefing, Dario Calls, Rufus Griscom, Caleb Bissinger
+- 2026-11-30 — Best Of: Accomplish Your Goals Without Burning Out — speakers: Burning Out What, Rufus Griscom, Caleb Bissinger
 - 2026-11-26 — Best Of: The Art and Science of Feeling Alive — speakers: Daniel Coyle, Rufus Griscom, Caleb Bissinger
 - 2026-11-23 — Adam Grant Reveals the Secrets of Strong Connections — speakers: Adam Grant Reveals, Adam Grant, Rufus Griscom, Caleb Bissinger
 - 2026-11-19 — Can One Person Change History? Jared Diamond Has the Data. — speakers: Jared Diamond, Rufus Griscom, Caleb Bissinger

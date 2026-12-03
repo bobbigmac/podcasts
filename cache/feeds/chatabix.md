@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxODA0Mzk4MDY="`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- etag: `"djEuMi4wOjE3OTYyNjY4Mzk0NzY="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,26 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "548071a24a3ab899dcd96ad46f7857da54af222a",
+      "title": "S17 Ep 935: Joe’s Antigua? Part 2",
+      "published_at": "2026-12-03T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-935-joes-antigua-part-2",
+      "description": "Picking up from yesterday’s show, there’s more Devon and Cornwall chat, Joe has a new section idea called ’Town Tips’ and David tries to find a podcast studio in between them both to record at. Plus, Joe has news of a new coffee crone, David’s started training classes with Martha and we re-visit some ‘Our Little Systems’. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b09313b02fe9422bf4ba7e6/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "38337724",
+      "itunes_duration": "39:56",
+      "speakers": [
+        "Joe’s Antigua",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "antigua"
+      ]
+    },
     {
       "key": "fcfbfb853a31599248227a74a986fbf060ed6099",
       "title": "S17 Ep 934: Joe’s Antigua? Part 1",
@@ -16983,6 +17003,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — S17 Ep 935: Joe’s Antigua? Part 2 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-02 — S17 Ep 934: Joe’s Antigua? Part 1 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-01 — S17 Ep 933: Being Ignored and ITV Dramas — speakers: Joe Wilkinson, David Earl
 - 2026-11-30 — S17 Ep 932 Vault Mondays: Canal Thursdays #9 — speakers: Joe Wilkinson, David Earl

@@ -2,10 +2,10 @@
 
 - slug: `pod-save-the-uk`
 - source: `https://feeds.megaphone.fm/CROOKEDMEDIAINC1721577053`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
-- etag: `W/"13dd8e28b3a79e7942ad7bc9d2d544c2"`
-- last_modified: `Thu, 26 Nov 2026 02:00:01 GMT`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- etag: `W/"e2b1962471f99c46298559bb2dd4d4b9"`
+- last_modified: `Thu, 03 Dec 2026 11:02:12 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://crooked.com/podcast-series/pod-save-the-uk/",
   "description": "Pod Save the UK is your weekly fix of political news, big ideas and a shot of inspiration. Each week hosts, comedian Nish Kumar and journalist Coco Khan are joined by politicians, experts, and famous friends to unpick the latest news, look for solutions, and inspire action. From Crooked Media – the creators of Pod Save America – tune in to new episodes of Pod Save the UK every Thursday wherever you pod.",
   "image_url": "https://audioboom.com/i/43625311/s=1400x1400/el=1/rt=fill.png",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "Nish Kumar",
     "Coco Khan"
@@ -29,6 +29,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "680b78baa2b6eed85ff59b1c275decc582adbd43",
+      "title": "Huw’s hubris, anti-SLAPP laws, and Spain’s far-right victory. Are we doomed to repeat history?",
+      "published_at": "2026-12-03T02:00:00+00:00",
+      "link": "https://audioboom.com/posts/8983974",
+      "description": "This week, Nish & Coco tackle the ramifications of Spain’s election results, and ask what this might foreshadow as we enter a ‘supercycle’ of European elections next year. As rising anti-immigration rhetoric remains the issue of the day, Nish draws parallels with the 1930s, and reminds us: you can either engage with the lessons of history, or sign the pact of forgetting. Then, we’re joined by Nik Williams from Index on Censorship and Verity Nevitt from The Gemini Project, following last week’s reading of an anti-SLAPPs bill in Parliament. They explain how SLAPPs are used, and why the proposed legislation is so important, but still needs work. Verity also shares her first-hand experience of being a SLAPP target following an assault. Content warning: this conversation contains references to sexual assault and rape. Plus, Nish & Coco respond to Channel 4’s last-minute decision to pull their heavily trailed Huw Edwards documentary, following an ‘unprecedented response’ from survivors’ groups. P.S. Less than a week to send over your best festive (or non-festive) questions, queries, & quizzes to podsavetheuk@crooked.com for our mailbag episode! USEFUL LINKS Harriet Grant’s Guardian article: https://www.theguardian.com/society/2025/apr/05/i-didnt-start-out-wanting-to-see-kids-are-porn-algorithms-feeding-a-generation-of-paedophiles-or-creating-one Information and support for anyone affected by rape or sexual abuse issues is available from the following organisations. In the UK, Rape Crisis offers support on 0808 500 2222 in England and Wales, 0808 801 0302 in Scotland , or 0800 0246 991 in Northern Ireland . Rape Crisis: https://rapecrisis.org.uk/ National Association of People Abused in Childhood: https://napac.org.uk/ 0808 801 0331. SLAPPS The Gemini Project website: https://thegeminiproject.org/ Resources, including legal guides produced in collaboration with Good Law Project for Independent Sexual Violence Advocates (ISVAs) to help support survivors of sexual violence to tell their story: https://thegeminiproject.org/resources/ UK Anti-SLAPP Coalition - https://antislapp.uk/ Index on Censorship - (Report) From Survivor to Defendant: How the law is being weaponised to silence victims of sexual violence - https://antislapp.uk/wp-content/uploads/2025/10/From-Survivor-to-Defendant-Report.pdf UK Anti-SLAPP Coalition statement on Anti-SLAPP Private Members' Bill - https://antislapp.uk/2026/11/20/changes-needed-private-members-bill-slapps/ UK Anti-SLAPP Coalition - What is a SLAPP? - https://antislapp.uk/what-is-a-slapp/ CHECK OUT THESE DEALS FROM OUR SPONSORS VANTA: https://www.vanta.com/PSTUK SHOPIFY: https://www.shopify.co.uk HEXCLAD: https://www.hexclad.co.uk/PSTUK Pod Save the UK is an Intelligence Squared production for Crooked Media. Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
+      "image_url": "https://audioboom.com/i/43969992/s=1400x1400/el=1/rt=fill.jpg",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8983974.mp3?modified=1796239327&sid=5166011&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "5042",
+      "speakers": [
+        "Nish Kumar",
+        "Coco Khan"
+      ],
+      "topics": [
+        "hubris",
+        "spain",
+        "victory",
+        "history"
+      ]
+    },
     {
       "key": "006caebd3a86c81adaaad8044c93b54e755c0482",
       "title": "The Timms Review and TikTok troublemakers…Plus: who’s making a killing from war? w/ Andrew Feinstein",
@@ -680,10 +702,10 @@
       "link": "https://audioboom.com/posts/8911934",
       "description": "This week, Nish and Coco dig into the latest release of files around Peter Mandelson’s appointment as UK ambassador to the US, and what the hundreds of emails and WhatsApps reveal about Labour’s internal panic, Keir Starmer’s leadership, and a government that seems increasingly unsure of itself. They also unpack Alan Milburn’s major review into youth unemployment. Is Britain dealing with a generation that doesn’t want to work, or a broken system that has stripped away routes into jobs, training and support? Plus: Nish and Coco are joined by Sabah Choudrey, speaker, consultant and founder of Trans Pride Brighton, to discuss the EHRC’s new guidance on single-sex spaces, the worsening climate for trans people in the UK, and how a small network of gender-critical organisations has helped push trans rights into the centre of the culture war. GUESTS Zoë Crowther Sabah Choudrey USEFUL LINKS Updated EHRC Code of Practice: GI’s response | Gendered Intelligence Join the trans lobby on the 25th June: Mass Lobby for Trans Equality CHECK OUT THESE DEALS FROM OUR SPONSORS SHOPIFY: https://shopify.co.uk/podsavetheuk VANTA: https://www.vanta.com/PSTUK AURA FRAMES: https://www.auraframes.com Code: PSTUK BT: Search ‘Why BT’ to find out more. Pod Save the UK is an Intelligence Squared production for Crooked Media. Get in touch - contact us via email: podsavetheuk@crooked.com Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43677751.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8911934.mp3?modified=1780566623&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8911934.mp3?modified=1796101527&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "4193",
+      "itunes_duration": "3911",
       "speakers": [
         "Sabah Choudrey",
         "Peter Mandelson",
@@ -4497,6 +4519,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — Huw’s hubris, anti-SLAPP laws, and Spain’s far-right victory. Are we doomed to repeat history? — speakers: Nish Kumar, Coco Khan
 - 2026-11-26 — The Timms Review and TikTok troublemakers…Plus: who’s making a killing from war? w/ Andrew Feinstein — speakers: Andrew Feinstein, Nish Kumar, Coco Khan
 - 2026-11-19 — “It’s a goldrush of bullsh!t”: truth and lies w/ Oobah Butler. Plus, scaling the ‘Preston Model’ — speakers: Oobah Butler, Alan Milburn, Nish Kumar, Coco Khan
 - 2026-11-12 — Russell Brand, David Walliams: media’s misogyny problem. Plus, ‘pragmatism’ and climate villains w/ Greenpeace — speakers: Russell Brand, David Walliams, Nish Kumar, Coco Khan

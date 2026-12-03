@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-11-30T08:17:16+00:00`
-- checked_at: `2026-11-30T08:17:16+00:00`
-- etag: `"djEuMi4wOjE3OTYwMDk0Mzk0Njc="`
+- fetched_at: `2026-12-03T17:17:13+00:00`
+- checked_at: `2026-12-03T17:17:13+00:00`
+- etag: `"djEuMi4wOjE3OTYzMDEwMzkzOTE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-11-30T08:17:16+00:00",
+  "fetched_at": "2026-12-03T17:17:13+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,28 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "00866717fe23cfbd69d49390f71f7fb8b7ae7bb6",
+      "title": "I, Robot - Caravan Of Garbage",
+      "published_at": "2026-12-03T12:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/i-robot-caravan-of-garbage",
+      "description": "Robots. What's the deal with them, honestly? That's the question Detective Del Spooner asks himself in the 2004 sci-fi smash I, Robot. Starring Will Smith and, more importantly, Alan Tudyk as Sonny the robot, we visit the year 2035, where artificial intelligence is everywhere, but it's scary in a fun way, with guns and robot karate. Thanks for watching our Caravan Of Garbage review and our series on AI robot movies, where the robots go rogue and it's the future. Check out Patreon.com/MrSundayMovies & bigsandwich.co for early videos, bonus podcasts, movie commentaries and video game let's plays. James' Instagram ► http://instagram.com/mrsundaymovies Maso's Instagram ► http://instagram.com/nickmaseau T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b03eddf9870152240730664/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "28550998",
+      "itunes_duration": "27:08",
+      "speakers": [
+        "Detective Del Spooner",
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "robot",
+        "caravan",
+        "garbage"
+      ]
+    },
     {
       "key": "0e996a936ff30110d53d8b87d56d5ab11640f63b",
       "title": "651 Avengers: Doomsday Trailer, Cliff Booth Returns & You Can See Everything",
@@ -23596,6 +23618,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — I, Robot - Caravan Of Garbage — speakers: Detective Del Spooner, James Clement, Nick Mason
 - 2026-11-30 — 651 Avengers: Doomsday Trailer, Cliff Booth Returns & You Can See Everything — speakers: James Clement, Nick Mason
 - 2026-11-26 — Bicentennial Man - Caravan Of Garbage — speakers: Bicentennial Man, James Clement, Nick Mason
 - 2026-11-23 — 650 GTA6, Robert Pattinson is Bond & Another Hunger Games Prequel — speakers: Robert Pattinson, James Clement, Nick Mason
