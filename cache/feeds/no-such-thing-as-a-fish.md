@@ -2,10 +2,10 @@
 
 - slug: `no-such-thing-as-a-fish`
 - source: `https://audioboom.com/channels/2399216.rss`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- etag: `W/"ca735333aa5dd590ae2bab0a12ffe60a"`
-- last_modified: `Sun, 29 Nov 2026 23:58:00 GMT`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `W/"dffad97d466e98c37fca8c9a25b78837"`
+- last_modified: `Thu, 03 Dec 2026 23:55:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://nosuchthingasafish.com",
   "description": "The official channel for the show about everything: four dorks discuss the most amazing facts they’ve learned over the last seven days. The multi award-winning, globe-travelling, 600-million-download phenomenon. Hosted by Dan Schreiber, James Harkin, Andrew Hunter Murray and Anna Ptaszynski.",
   "image_url": "https://audioboom.com/i/41239450.png",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "Dan Schreiber",
     "James Harkin",
@@ -31,6 +31,30 @@
     "science"
   ],
   "episodes": [
+    {
+      "key": "69e7dcd9da53dd806a0e8b0e885b599bc3b866b9",
+      "title": "No Such Thing As A Naughty Swimming Train",
+      "published_at": "2026-12-03T23:55:00+00:00",
+      "link": "https://audioboom.com/posts/8984458",
+      "description": "Slow subways, litter louts and dik-diks are among the subjects discussed by Dan, James, Anna and Andy this week. Get 20% OFF EVERYTHING on Club Fish with the code FISHMAS, from now until 21st December! The perfect Christmas gift? The Fact of the Year 2026, our round-up of the funniest, weirdest and best news from the last 52 weeks, is out now! Listen on Amazon Music . Visit nosuchthingasafish.com for news about live shows, merchandise and more episodes. Edited by James Harkin Produced by Leying Lee Team includes Tara Dorrell, Joe Mayo and Ethan Ruparelia",
+      "image_url": "https://audioboom.com/i/43971984.jpg",
+      "enclosure_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984458.mp3?modified=1796321005&sid=2399216&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3431",
+      "speakers": [
+        "Dan Schreiber",
+        "James Harkin",
+        "Anna Ptaszynski",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "thing",
+        "naughty",
+        "swimming",
+        "train"
+      ]
+    },
     {
       "key": "1b6a86259d5a7fd1889a06b4bd0e59bf0742fc29",
       "title": "Little Fish: Mount Keverest",
@@ -17614,6 +17638,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — No Such Thing As A Naughty Swimming Train — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-11-29 — Little Fish: Mount Keverest — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-11-26 — No Such Thing As Mummery Mia — speakers: Mia Isy Suttie, Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-11-23 — Little Fish: Star-crossed blubber — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray

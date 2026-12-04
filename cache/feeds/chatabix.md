@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- etag: `"djEuMi4wOjE3OTYyNjY4Mzk0NzY="`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"djEuMi4wOjE3OTYzNTMyMzk2OTM="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,32 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "8ca9505a839716eb8475eddc06befef932075bc4",
+      "title": "S17 Ep 936 Listener’s Mailbag: Roald Dahl & Celebrity Kids",
+      "published_at": "2026-12-04T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-936-listeners-mailbag-roald-dahl-celebrity-kids",
+      "description": "Mailbag time! And on today’s show there’s a couple of dodgy old jokes, confusion at Roald Dahl’s childhood home, a query about Joe’s car, a local bakery recommendation, possible podcast improvements, some famous schoolmates and noticing how much we all lie. Plus, we’re sending out a big get well soon to Chatabiscuit Ben. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b09318b079ab0810cf4d881/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "31825502",
+      "itunes_duration": "33:09",
+      "speakers": [
+        "Listener’s Mailbag",
+        "Roald Dahl",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "listener",
+        "mailbag",
+        "roald",
+        "dahl",
+        "celebrity",
+        "kids"
+      ]
+    },
     {
       "key": "548071a24a3ab899dcd96ad46f7857da54af222a",
       "title": "S17 Ep 935: Joe’s Antigua? Part 2",
@@ -17003,6 +17029,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — S17 Ep 936 Listener’s Mailbag: Roald Dahl & Celebrity Kids — speakers: Listener’s Mailbag, Roald Dahl, Joe Wilkinson, David Earl
 - 2026-12-03 — S17 Ep 935: Joe’s Antigua? Part 2 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-02 — S17 Ep 934: Joe’s Antigua? Part 1 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-01 — S17 Ep 933: Being Ignored and ITV Dramas — speakers: Joe Wilkinson, David Earl

@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-12-01T16:01:47+00:00`
-- checked_at: `2026-12-01T16:01:47+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RZeE1EUTRNems1TlRNPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1RZek5qUXdNems1TURRPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-12-01T16:01:47+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "843de57df849cc7c753a4fa35965ae7b51529f76",
+      "title": "Fart and Pee Special | And We’re The New Love Island Hosts?!",
+      "published_at": "2026-12-04T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/fart-and-pee-special-and-were-the-new-love-island-hosts",
+      "description": "Things are getting a little smelly at Help I Sexted My Boss this week, as Jordan North lets one rip much to the dismay of the team! Meanwhile, William Hanson isn't faring much better, nursing a sore head after a particularly eventful night out. Plus, the boys have some controversial suggestions for the latest Love Island hosts, and there's yet ANOTHER debate over whether Jordan's frog in his throat joke was ACTUALLY funny. -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1796315340919-8badc772-3303-4f5e-af23-d65bd3a37bcf.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b118bd5057400411b08a6bf/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=j_q9iRTcptbHQTnqZxE_X5F-01wnHh_6tEAPVPu7ysI",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "25943144",
+      "itunes_duration": "27:01",
+      "speakers": [
+        "Jordan North",
+        "William Hanson"
+      ],
+      "topics": [
+        "fart",
+        "special",
+        "love",
+        "island",
+        "hosts"
+      ]
+    },
     {
       "key": "2eae510a682e66f052e320801f8477a04eeb1abd",
       "title": "Help I Found Out We’re Related | And Dancing In Downing Street",
@@ -15552,6 +15575,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — Fart and Pee Special | And We’re The New Love Island Hosts?! — speakers: Jordan North, William Hanson
 - 2026-12-01 — Help I Found Out We’re Related | And Dancing In Downing Street — speakers: Jordan North, William Hanson
 - 2026-11-27 — Posh AND Common Things!? | And Jordan's Judges Pâté! — speakers: William Hanson, Jordan North
 - 2026-11-24 — Help He’s Weeing In The Shower | And A Snot Rocket Landing!! — speakers: William Hanson, Jordan North

@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxODUyMzkzNTA="`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"djEuMi4wOjE3OTYzNTgwMzk0ODk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,12 +26,35 @@
   ],
   "episodes": [
     {
+      "key": "6b5d85d53fa86e7ca3de0aabf0f2a2800f8f8c48",
+      "title": "JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind",
+      "published_at": "2026-12-04T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "emocleW, emocleW, emocleW to the Distraction Pieces Podcast with Scroobius Pip! This is your bonus FRIDAY REWIND episode! Today, we catch up with JON RONSON , originally episode 43 from 2015-06-24. This is a very early episode in the DPP back cat, but it features someone who has been making moves in the media for decades and continues to, so a whole new introduction might be surplus to requirements. Jon is someone who manages to find through-lines and connections in the world and its many sub-cultures that few are abe to identify, which will always leave you with a feeling. His work is that of dis-entanglement but sometimes reveals further entanglement, but always with an incredible story to tell. So much has happened since the original airing of this episode but that just means more Jon for you, so it's a win win! Enjoy the look back into the past. PIP'S PATREON PAGE if you're of a supporting nature ALL JON HERE! PIP TWITCH • (music stuff) PIP INSTAGRAM SPEECH DEVELOPMENT WEBSTORE PIP TWITTER PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796126587710-cecef8f2-808e-4e1e-8c20-cbfbedd5c61b.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b0eb8f8e95eb67022ca8220/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "225938319",
+      "itunes_duration": "1:34:02",
+      "speakers": [],
+      "topics": [
+        "ronson",
+        "castle",
+        "psychopath",
+        "test",
+        "stare",
+        "goats",
+        "friday",
+        "rewind"
+      ]
+    },
+    {
       "key": "e9c54c0fcd9bc4263718f5d791e7607feef0f381",
       "title": "An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698",
       "published_at": "2026-12-02T04:20:00+00:00",
       "link": "https://www.patreon.com/scroobiuspip",
       "description": "Welcome, welcome, welcome to the Distraction Pieces Podcast with Scroobius Pip! This week Pip is joined by DR EMMA NAGOUSE & DR GILLIAN KENNY, the historians and all round geniuses behind UNRULY HISTORY ! An absolute delight of an episode as Pip is joined by two expert historians, who are able to contextualise and deliver information about past times in ways the internet and AI could only hallucinate. It's like sitting and chatting with two people who will never pause the conversation to say \"Ahh, lemme Google that\". The theme of this particular chat is Xmas as it's a seasonal concern approaching many of us, but there is so much more in and around it. Things don't simply start and end with the subject of Xmas, because tangents get explored, off-roads get taken and diversions are welcomed - but also the foundation is built on how history has often been told in regards to the wealthy, so don't worry about tales of kings and gross old men. That's not the focus. It's a fascinating one that'll leave you with a ton to consider and loads to talk about. Enjoy! PIP'S PATREON PAGE if you're of a supporting nature UNRULY HISTORY DR GILLIAN KENNY UNRULY IRELAND DR EMMA NAGOUSE YOU'RE DEAD TO ME SPEECH DEVELOPMENT WEBSTORE PIP TWITCH • (music stuff) PIP INSTAGRAM PIP TWITTER PIP PATREON PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
-      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796125110153-15a5da12-055b-4909-9bf1-cd75e98ab0d2.jpeg",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796241875707-81303ef7-01bf-4caf-bf49-11e01346b555.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b0eb1e300fb56c583be3cde/media.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "204747123",
@@ -20104,6 +20127,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind
 - 2026-12-02 — An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698
 - 2026-11-27 — MICHAEL VENOM PAGE (MMA free agent) • Friday Rewind
 - 2026-11-25 — BEST XMAS FILMS EVER • with JACK SPRING & JOHN BRADLEY! (Merry Christmas Aubrey Flint) #697 — speakers: Merry Christmas Aubrey Flint

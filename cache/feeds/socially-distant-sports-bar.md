@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxNjk2Mzk3Mzk="`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"djEuMi4wOjE3OTYzNDI4NTkzMTU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,27 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "f145cb5442db4bf38b4225a2c889b1b6d8999f45",
+      "title": "More Bubbins than Bubbins",
+      "published_at": "2026-12-04T00:07:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/more-bubbins-than-bubbins",
+      "description": "Welcome to the second half of this week's Socially Distant Sports Bar with Mike Bubbins, Elis James and Steff Garrero. This week, we're heading into the Amazon rainforest to meet a man who makes Mike Bubbins look like a perfectly ordinary, restrained individual. Which is really saying something. Then it's back to football to ask one of the great questions of modern life: why do we allow eleven men we've never met to have such an enormous influence on our emotional wellbeing? Documentary of the Week Steff: Big River Man Steff has chosen Big River Man , an absolutely extraordinary documentary about Slovenian endurance swimmer Martin Strel . In 2007, Strel set out to swim the length of the Amazon River. All 3,375 miles of it. That's an astonishing ambition for anyone. But when you meet Martin Strel, the whole thing becomes considerably more remarkable. A larger-than-life character with a fondness for alcohol, an unconventional approach to athletic preparation and the sort of self-belief that makes Mike Bubbins look positively shy, Strel is attempting something that barely seems possible. There are dangerous waters, physical exhaustion, a wonderfully chaotic support team and moments where you're left wondering whether anybody involved has fully considered the consequences. It's part sporting documentary, part adventure film and part study of a man who appears to be operating according to an entirely different set of rules from the rest of humanity. And it's all available to watch on YouTube. We really recommend you give this one a go. https://www.youtube.com/watch?v=561ze3LuGHc Book of the Week Elis: Till I Die by Damien Pearse Elis brings in Till I Die: Why Football Means Everything (Even When It Shouldn't) by psychologist and lifelong Wolves supporter Damien Pearse . By day, Pearse helps people understand and manage their emotions. By the weekend, he finds himself completely unable to follow his own advice whenever Wolverhampton Wanderers are playing. Sound familiar? The book explores the extraordinary hold that football has over its supporters, looking at identity, belonging, obsession, tribalism and why the fortunes of a football team can dictate how someone feels for days afterwards. Drawing on psychology, personal experiences and conversations with fellow fans, Pearse attempts to understand why otherwise rational people become quite so irrational when football is involved. It's funny, thoughtful and occasionally uncomfortable. And probably a book that anyone who has ever had their entire weekend ruined by an injury-time equaliser should read. https://link.amazon/B05Vuxcn8 A man who swims the Amazon. A psychologist who can't control his emotions when Wolves play. And three Welshmen who have spent years demonstrating that sport makes absolutely no sense. That's it for the regular feed this week. But if you want more, Part 3, We Will Sing You Our Songs of Sorrow , is available exclusively to Distant Pod Bonus Club subscribers on Apple Podcasts , along with early and advert-free episodes every Tuesday. Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b0dc90800fb56c5836038bd/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "63643200",
+      "itunes_duration": "26:31",
+      "speakers": [
+        "Mike Bubbins",
+        "Elis James",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "bubbins",
+        "bubbin"
+      ]
+    },
     {
       "key": "0c9ed9c46694d7fba9e1465a5d73da2a20680fa2",
       "title": "Don’t Worry, Mike’s Had The All Clear",
@@ -16698,6 +16719,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — More Bubbins than Bubbins — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-02 — Don’t Worry, Mike’s Had The All Clear — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-11-29 — Baked Beans, Penalties: Pint Size — speakers: Pint Size Welcome, Elis James, Mike Bubbins, Steff Garrero
 - 2026-11-27 — Can I Shock You? I love Chess! — speakers: Mike Bubbins, Elis James, Steff Garrero

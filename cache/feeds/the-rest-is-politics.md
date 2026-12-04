@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- last_modified: `Thu, 03 Dec 2026 12:31:26 GMT`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- last_modified: `Fri, 04 Dec 2026 09:30:56 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,24 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "6da7a062ac2f6fa531432dbe19df4ab799a18ae7",
+      "title": "How Do We Fix The Education System? The Gen Z Story",
+      "published_at": "2026-12-04T00:05:00+00:00",
+      "link": null,
+      "description": "Are schools responsible for making children \"work-ready\"? Or should learning be about more than that? Is the push towards technical, vocational and life skills an ambitious step forward, or a risk of dumbing down the education system? And who could be left behind? Vicky Spratt is joined by Geoff Barton, former head teacher and former General Secretary of the Association of School and College Leaders, who takes us inside schools to show how the changes are really landing with teachers. They're also joined by Dan Lawes, youth campaigner and Founding Director of Back Young People Now, who shares what young people actually want from their education. This is episode six in the Gen Z Story series. Sign up to hear the whole series here . Students can sign up with their student email address for an exclusive discount. The rest of the series includes: The Gen Z Money Story with Eliza Filby The Gen Z Story with Angela Rayner The Gen Z Work Story with Bobby Duffy The Gen Z Mental Health Story with Freya India and Shuab Gamote We'll be covering this topic in our newsletter next week too. Join our list here Therestispolitics.com/newsletter Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/7441ccec-ef44-11f1-9e09-8f616239b17d/image/e4eb8b1ce69ac5ca855da242eead0f62.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT7770874125.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "456",
+      "speakers": [],
+      "topics": [
+        "education",
+        "system",
+        "story"
+      ]
+    },
     {
       "key": "66b86eb47e3fad7e11d7da137d7053fd8766414f",
       "title": "594. The Burnham Influencer Backlash and the End of Netanyahu?",
@@ -13627,6 +13645,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — How Do We Fix The Education System? The Gen Z Story
 - 2026-12-03 — 594. The Burnham Influencer Backlash and the End of Netanyahu? — speakers: Andy Burnham
 - 2026-12-02 — 593. The Return of the Far Right in Spain: Are France and Australia Next?
 - 2026-11-27 — Inside JD Vance Country With Rory Stewart — speakers: Rory Stewart, JD Vance

@@ -2,6 +2,72 @@
   "by_speaker": {
     "james-acaster": [
       {
+        "feed_slug": "external:apple:3e536c52b853",
+        "feed_title": "My Time Capsule",
+        "source_rss_url": "https://feeds.acast.com/public/shows/e524e6f9-e52d-4fde-83a6-236625eaafaa",
+        "dedupe_key": "ec47ca9640bac0c7388c8e8b9702cb074c172467",
+        "episode_key": "ec47ca9640bac0c7388c8e8b9702cb074c172467",
+        "title": "My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar)",
+        "published_at": "2026-12-04T00:02:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Stuart Laws was our guest in episode 307 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Stuart is a comedian, director, producer and writer who has supported James Acaster on his UK tours and directed specials for James Acaster, Sindhu Vee, Nish Kumar and Rosie Jones.",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b11837b4d353a17b652c608/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/my-time-capsule-the-dig-ep-29-with-stuart-laws/id1506937544?i=1000805572405&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:7e66e5c79019",
+        "feed_title": "Good One",
+        "source_rss_url": "https://feeds.megaphone.fm/VMP8521265258",
+        "dedupe_key": "c2be43047465514b120e09e5b10e0eda1d46246a",
+        "episode_key": "c2be43047465514b120e09e5b10e0eda1d46246a",
+        "title": "How James Acaster Made the Best Comedy Special of the Year",
+        "published_at": "2026-12-03T11:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Good One is back with a new episode and a repeat guest: James Acaster. Together Jesse and James dive deep into his newest special. 'Craig Simons is James Acaster,' in which James performs as Craig Simon's, the UK's number one James Acaster tribute act. It came out on YouTube earlier this week on the Craig Simons Channe",
+        "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5436077368.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/how-james-acaster-made-the-best-comedy-special-of-the-year/id1203393721?i=1000805454936&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:edbc4f4d67d5",
+        "feed_title": "The Comedian's Comedian Podcast",
+        "source_rss_url": "https://feeds.acast.com/public/shows/339736e5-b21f-4af2-ada6-2d48cb8a1581",
+        "dedupe_key": "457a6a0d576cdd91aa5f7da5fd47076510de19c5",
+        "episode_key": "457a6a0d576cdd91aa5f7da5fd47076510de19c5",
+        "title": "James Acaster is Craig Simons (Live)",
+        "published_at": "2026-12-03T06:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "James Acaster returns for a very special live episode recorded at Ritzy Picturehouse in Brixton following the UK premiere of his new special, James Acaster is Craig Simons. Spoilers ahead as we discuss:\n\nhow Craig Simons was born out of a cancelled animation serieswhat it’s like seeing other people doing impressions of",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/thecomedianscomedianpodcast/e/6b107c12ea5951cae9d11ff1/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/james-acaster-is-craig-simons-live/id513734888?i=1000805413385&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:ff10e364941c",
         "feed_title": "The Louis Theroux Podcast",
         "source_rss_url": "https://feeds.megaphone.fm/GLT1948741183",
@@ -11033,6 +11099,28 @@
       }
     ],
     "bob-mortimer": [
+      {
+        "feed_slug": "external:apple:9e52ddb70ea7",
+        "feed_title": "Athletico Mince",
+        "source_rss_url": "https://feeds.acast.com/public/shows/512e6e5b-1328-4152-869e-16ad11c71e70",
+        "dedupe_key": "fcd93c9da82cfae882671dec5d61d3d9db854a6e",
+        "episode_key": "fcd93c9da82cfae882671dec5d61d3d9db854a6e",
+        "title": "1 - The Power Of Gentleness (ReMinced)",
+        "published_at": "2026-12-02T07:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "(Rec: 8/3/2016) Gentle managers, unofficial tractors, cheap lobster and black dogs are covered in the first episode of this football podcast with Bob Mortimer and Andy Dawson. (Yes, we’re putting them all out again, one by one, for your extreme enjoyment)  Hosted on Acast. See acast.com/privacy for more information.",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/athleticomince/e/6b0eff8c1e44214042d8e41c/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/1-the-power-of-gentleness-reminced/id1091337608?i=1000805207064&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Bob Mortimer"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:a940e8e8f575",
         "feed_title": "Joe Marler Will See You Now",

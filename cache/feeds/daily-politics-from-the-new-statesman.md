@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-11-30T22:31:01+00:00`
-- checked_at: `2026-11-30T22:31:01+00:00`
-- etag: `"djEuMi4wOjE3OTYwNTc1MzI3NjU="`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"djEuMi4wOjE3OTYzMjYxMjc2NTI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-11-30T22:31:01+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "d4f46a7fa1f662c86bc366f19fc63686e93c2bc8",
+      "title": "Will Miatta Fahnbulleh approve Rosebank?",
+      "published_at": "2026-12-03T17:58:47+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/will-miatta-fahnbulleh-approve-rosebank",
+      "description": "Energy Secretary Miatta Fahnbulleh has to decide whether to approve the Rosebank oil field, one of the most divisive calls of Andy Burnham’s time in No 10. Nearly 100 Labour MPs have written to the Prime Minister in protest, and there are claims that Fahnbulleh is quietly on their side. Who is the real energy secretary? And why is she fast becoming the most interesting member of the cabinet? Tom McTague is joined by political editor Ailbhe Rea to discuss. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1796320649511-bc3d3873-0ff2-4e19-babc-3df53ac41a1e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b11abf4af8216c9f50d56c1/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27723650",
+      "itunes_duration": "28:52",
+      "speakers": [
+        "Will Miatta Fahnbulleh",
+        "Miatta Fahnbulleh",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "miatta",
+        "fahnbulleh",
+        "rosebank"
+      ]
+    },
     {
       "key": "1457633335eebea3b2998acadfbe0cb42d988e1b",
       "title": "How Britain’s cyber emergency will unfold",
@@ -33151,6 +33174,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-03 — Will Miatta Fahnbulleh approve Rosebank? — speakers: Will Miatta Fahnbulleh, Miatta Fahnbulleh, Anoosh Chakelian, Oli Dugmore
 - 2026-11-30 — How Britain’s cyber emergency will unfold — speakers: How Britain, Anoosh Chakelian, Oli Dugmore
 - 2026-11-28 — Andy Burnham’s influencer backlash — speakers: Andy Burnham, Jensen Huang, Anoosh Chakelian, Oli Dugmore
 - 2026-11-26 — When will Burnham’s honeymoon end? — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore

@@ -2,10 +2,10 @@
 
 - slug: `youre-dead-to-me`
 - source: `https://podcasts.files.bbci.co.uk/p07mdbhg.rss`
-- fetched_at: `2026-11-27T12:14:54+00:00`
-- checked_at: `2026-11-27T12:14:54+00:00`
-- etag: `"b4900e63518136ea4c39e24f34f9c182"`
-- last_modified: `Fri, 27 Nov 2026 06:00:31 GMT`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"3d60961da024a6fb2896f31d238fe80b"`
+- last_modified: `Fri, 04 Dec 2026 06:00:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p07mdbhg",
   "description": "The comedy podcast that takes history seriously. In each episode of You’re Dead to Me from BBC Radio 4, Greg Jenner is joined by a comedian and an expert historian to learn and laugh about the past. History isn’t just about dates and textbooks – it’s about extraordinary characters, amazing stories, and some very questionable fashion choices. How long did it take to build an Egyptian pyramid? What does the Bayeux Tapestry reveal about medieval life? Why did it take nearly half a millennium for Joan of Arc to become a saint? And was Catherine the Great really all that great? Whether you want to explore ancient landmarks like Stonehenge and Machu Picchu, dance through the history of Broadway and Bollywood, or find out how the Tudors rose to power, Greg and his guests promise to teach you something new that you won’t have heard in history lessons. Previous episodes of You’re Dead To Me have covered everything from royals to revolutionaries, actors to activists and divas to dictators. Take a stroll through the history of high-heeled shoes or get the scoop on the history of ice cream. Maybe you’d like to paint like the cave artists of the Palaeolithic era, work out like a Victorian bodybuilder, or fight like a Spartan? We’ve even hosted a special, live episode with the BBC Concert Orchestra to explore the dramatic life of Wolfgang Amadeus Mozart. Whatever your historical interests, Greg and his guests make even the trickiest topics easy to follow. Join them for a history lesson that’s as entertaining as it is enlightening - with no homework required.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0nr577g.jpg",
-  "fetched_at": "2026-11-27T12:14:54+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,6 +27,30 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "5d92fec4a1d298120109960af5706dc2190c75d0",
+      "title": "Emperor Constantine the Great (Radio Edit)",
+      "published_at": "2026-12-04T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pl8mqv",
+      "description": "Greg Jenner is joined in ancient Rome by Professor Lucy Grig and comedian Ivo Graham to learn all about Emperor Constantine the Great and the Christianisation of the Roman empire. Born not in Rome but in the Balkans, Constantine’s life was shaped by the turbulent politics of the late third century. He grew up as Emperor Diocletian – remembered now as a savage persecutor of Christians – was establishing the Tetrarchy, with four rulers now in control of the empire. One of these was Constantine’s father, Constantius. But when Constantius died in York, his son was acclaimed emperor in his place, kicking off a violent civil war. This episode traces Constantine’s life, from his childhood through to his elevation as emperor, taking in his extraordinary victory at Milvian Bridge, the vision that allegedly encouraged his conversion to Christianity, and his founding of Constantinople as a New Rome. It also examines his relationship with his mother, later known as Saint Helena, the bloody path he carved to the imperial throne, and his role in the pivotal Council of Nicaea, a landmark event in Christian history. This is a radio edit of the original podcast episode. For the full-length version, please look further back in the feed. Hosted by: Greg Jenner Research by: Auréliane Perrin Written by: Auréliane Perrin, Dr Emmie Rose Price-Goodfellow, Dr Emma Nagouse, and Greg Jenner Produced by: Dr Emmie Rose Price-Goodfellow and Greg Jenner Audio Producer: Steve Hankey Production Coordinator: Gill Huggett Senior Producer: Dr Emma Nagouse Executive Editor: Philip Sellars",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p2qzg9.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk9dmg.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26992000",
+      "itunes_duration": "1687",
+      "speakers": [
+        "Greg Jenner",
+        "Lucy Grig",
+        "Ivo Graham"
+      ],
+      "topics": [
+        "emperor",
+        "constantine",
+        "great",
+        "radio",
+        "edit"
+      ]
+    },
     {
       "key": "ef07003d50e8f751a915b05a8cdd48da81cf22b8",
       "title": "History of Underwear (Radio Edit)",
@@ -6460,6 +6484,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — Emperor Constantine the Great (Radio Edit) — speakers: Greg Jenner, Lucy Grig, Ivo Graham
 - 2026-11-27 — History of Underwear (Radio Edit) — speakers: Greg Jenner, Serena Dyer, Vic Micha
 - 2026-11-20 — Akhenaten and Nefertiti (Radio Edit) — speakers: Greg Jenner
 - 2026-11-13 — Anne Bonny and Mary Read (Radio Edit) — speakers: Anne Bonny, Mary Read, Greg Jenner, Hannah Cusworth

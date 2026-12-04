@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxODM4NTkzMzA="`
+- fetched_at: `2026-12-04T09:40:22+00:00`
+- checked_at: `2026-12-04T09:40:22+00:00`
+- etag: `"djEuMi4wOjE3OTYzNTY2NTk0NjM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-04T09:40:22+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "78c4fda7b4802927db4c05999f4d482ae7d1c54a",
+      "title": "Meera Syal on Vigilantie - Book Club",
+      "published_at": "2026-12-04T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "RHLSTP Book Club #204 - Vigilauntie - Rich chats with actor, author and Dame, Meera Syal about her excellent memoir, Vigilauntie. They chat about what makes an auntie - the good and the bad, the challenges and benefits of being born in a new country to immigrant parents, how being an outsider looking in can be a great training for creating art, the reluctance of the BBC to put on an Asian sketch comedy show and what Goodness Gracious Me was almost called, the enduring appeal of Going For an English, the disarming genius of The Kumars, why Meera wanted to write about the assaults she experienced early in her career and the strength and support that allowed her to carry on. A truly remarkable human being and a brilliant book. Buy the book here - https://uk.bookshop.org/p/books/vigilauntie-a-memoir-innit-meera-syal/dbc50fdca2a7939b SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1795981095250-a095680d-79d6-48cb-bcce-c6666d0fea33.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b0c7ef55f6c1ebda2b2dbbe/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "24852897",
+      "itunes_duration": "51:46",
+      "speakers": [
+        "Meera Syal",
+        "Richard Herring"
+      ],
+      "topics": [
+        "meera",
+        "syal",
+        "vigilantie",
+        "book",
+        "club"
+      ]
+    },
     {
       "key": "e47612d41377539af7940a1328133e480784b66b",
       "title": "Brian Blessed (Part 1) - \"Gordon’s Alive!\"",
@@ -24897,6 +24920,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — Meera Syal on Vigilantie - Book Club — speakers: Meera Syal, Richard Herring
 - 2026-12-02 — Brian Blessed (Part 1) - "Gordon’s Alive!" — speakers: Brian Blessed, Richard Herring
 - 2026-11-30 — Alistair Green (Retro) - "Pluto" — speakers: Alistair Green, Richard Herring
 - 2026-11-28 — Rich and Ally's Craven Newsround Compilation - "Our Soul" — speakers: Craven Newsround Compilation, Richard Herring
