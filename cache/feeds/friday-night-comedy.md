@@ -2,10 +2,10 @@
 
 - slug: `friday-night-comedy`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9pj.rss`
-- fetched_at: `2026-11-27T21:18:59+00:00`
-- checked_at: `2026-11-27T21:18:59+00:00`
-- etag: `"5f4ec2ee97d0eb98dcbb32f2a442b713"`
-- last_modified: `Fri, 27 Nov 2026 19:00:05 GMT`
+- fetched_at: `2026-12-04T20:48:25+00:00`
+- checked_at: `2026-12-04T20:48:25+00:00`
+- etag: `"405aae1468b45c62d9d8b95f37179e76"`
+- last_modified: `Fri, 04 Dec 2026 19:00:11 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9pj",
   "description": "Topical comedy from the sharpest satirical minds in the business. Listen first on BBC Sounds, every Friday. Is the news driving you up the wall? You’re not alone. Let the comedians take the strain and work out what’s been funny this week. Features BBC Radio 4’s The News Quiz, Dead Ringers, The Naked Week and Too Long; Didn’t Read. Listen on BBC Sounds, seven days earlier than anywhere else, and subscribe to make sure that you don’t miss an episode.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-  "fetched_at": "2026-11-27T21:18:59+00:00",
+  "fetched_at": "2026-12-04T20:48:25+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,29 @@
     "radio"
   ],
   "episodes": [
+    {
+      "key": "1d2deeade28cc03f50bee1b2e83cf77567f72f56",
+      "title": "The Naked Week 4. Brejoining the Brexit Brouhaha",
+      "published_at": "2026-12-04T19:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pq7t8y",
+      "description": "From host Andrew Hunter Murray and The Skewer's Jon Holmes, The Naked Week team are back with their satirically mischievous machinations on the week's news. This week, they're joined by Guest Correspondent Rosalie Minnitt who we lied to about the fee. This week we brejoin the brouhaha over Brexit and #BlackFridayMatters Host: Andrew Hunter Murray Guest Correspondent: Rosalie Minnitt Investigations Team: Cat Neilan Abigail Mabelson Written by: Jon Holmes Katie Sayer Gareth Ceredig James Kettle Jason Hazeley Additional Material: Karl Minns Sophie Dickson Molly Punshon Ali Panting Darren Phillips John Callahan Cooper Mawhinny Sweryt Clip Wrangler: David Riffkin Production Coordinator: Molly Punshon Assistant Producer: Katie Sayer Executive Producer: Richard Danbury Live Sound: Jerry Peal Post Sound: Tony Churnside Produced and Directed by Jon Holmes An unusual production for BBC Radio 4.",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pq98t5.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26688000",
+      "itunes_duration": "1668",
+      "speakers": [
+        "Brexit Brouhaha",
+        "Andrew Hunter Murray",
+        "Jon Holmes"
+      ],
+      "topics": [
+        "naked",
+        "week",
+        "brexit",
+        "brouhaha"
+      ]
+    },
     {
       "key": "920d4b5284cb7a2e6b01e12efc4cb407e21f2a86",
       "title": "The Naked Week 3. Milburn's Mines and a Shenzhen Shindig",
@@ -5468,35 +5491,6 @@
         "christmas",
         "specials"
       ]
-    },
-    {
-      "key": "940444b2661554d6f76b8857558beffc11f6671c",
-      "title": "The Now Show - 3rd December - feat Janine Harouni, Jamie MacDonald, Tim Sutton and Sooz Kempner",
-      "published_at": "2021-12-03T19:01:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0b8028s",
-      "description": "Steve Punt and Hugh Dennis present the week via topical stand-up and sketches in front of a remote audience - and all from their own home! Joining them for the final episode of the series and all from a safe distance is Janine Harouni, Jamie MacDonald with music supplied by Tim Sutton and Sooz Kempner. Voice Actors: Kieran Hodgson and Nimisha Odedra. Producer: Rajiv Karia Production Co-Ordinator: Sarah Sharpe BBC Studios Production",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0b7zwgd.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26768000",
-      "itunes_duration": "1673",
-      "speakers": [
-        "Janine Harouni",
-        "Jamie MacDonald",
-        "Tim Sutton",
-        "Steve Punt"
-      ],
-      "topics": [
-        "december",
-        "feat",
-        "janine",
-        "harouni",
-        "jamie",
-        "macdonald",
-        "sutton",
-        "sooz",
-        "kempner"
-      ]
     }
   ]
 }
@@ -5505,6 +5499,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — The Naked Week 4. Brejoining the Brexit Brouhaha — speakers: Brexit Brouhaha, Andrew Hunter Murray, Jon Holmes
 - 2026-11-27 — The Naked Week 3. Milburn's Mines and a Shenzhen Shindig — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-11-20 — The Naked Week 2. I'm A Celebrity Get Me Into Jail — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-11-13 — The Naked Week 1. Up The Injunction — speakers: Andrew Hunter Murray, Jon Holmes
@@ -5765,4 +5760,3 @@
 - 2021-12-24 — Dead Ringers - Christmas Specials 2021 - The Multiverse Special — speakers: Dead Ringers Christmas Specials
 - 2021-12-17 — Dead Ringers - Christmas Specials 2021 - Episode 2 — speakers: Dead Ringers Christmas Specials
 - 2021-12-10 — Dead Ringers - Christmas Specials 2021 - Episode 1 — speakers: Dead Ringers Christmas Specials
-- 2021-12-03 — The Now Show - 3rd December - feat Janine Harouni, Jamie MacDonald, Tim Sutton and Sooz Kempner — speakers: Janine Harouni, Jamie MacDonald, Tim Sutton, Steve Punt

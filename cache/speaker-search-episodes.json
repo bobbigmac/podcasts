@@ -34800,6 +34800,28 @@
     ],
     "nish-kumar": [
       {
+        "feed_slug": "external:apple:3e536c52b853",
+        "feed_title": "My Time Capsule",
+        "source_rss_url": "https://feeds.acast.com/public/shows/e524e6f9-e52d-4fde-83a6-236625eaafaa",
+        "dedupe_key": "ec47ca9640bac0c7388c8e8b9702cb074c172467",
+        "episode_key": "ec47ca9640bac0c7388c8e8b9702cb074c172467",
+        "title": "My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar)",
+        "published_at": "2026-12-04T00:02:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Stuart Laws was our guest in episode 307 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Stuart is a comedian, director, producer and writer who has supported James Acaster on his UK tours and directed specials for James Acaster, Sindhu Vee, Nish Kumar and Rosie Jones.",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b11837b4d353a17b652c608/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/my-time-capsule-the-dig-ep-29-with-stuart-laws/id1506937544?i=1000805572405&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:11064f4722dd",
         "feed_title": "Last Match Then Bed",
         "source_rss_url": "https://feeds.acast.com/public/shows/6a96d424b0faeccb23c6c558",

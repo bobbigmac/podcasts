@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-11-30T08:17:16+00:00`
-- checked_at: `2026-11-30T08:17:16+00:00`
-- etag: `"97c1e08e5a6b6ad80248c9606782e0b6"`
-- last_modified: `Mon, 30 Nov 2026 06:00:03 GMT`
+- fetched_at: `2026-12-04T20:48:25+00:00`
+- checked_at: `2026-12-04T20:48:25+00:00`
+- etag: `"5111551738da0aaf7b97441587a6472f"`
+- last_modified: `Tue, 01 Dec 2026 05:00:08 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-11-30T08:17:16+00:00",
+  "fetched_at": "2026-12-04T20:48:25+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -985,24 +985,6 @@
       ]
     },
     {
-      "key": "a881b16c27b38a51fbab770d5e03fe87d7aef5b6",
-      "title": "Rum Punch",
-      "published_at": "2025-12-01T05:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0mkf4f4",
-      "description": "Marley wants to join a new gym with a legendary trainer. Unfortunately, he can’t afford the fees. Meanwhile Taylor needs an interesting character to write about – Angie thinks she knows just the person. Created by Travis Jay, Rum Punch is an award-winning sitcom that follows a multigenerational family as they juggle pursuit of their individual ambitions with their responsibilities to the family business - a Caribbean restaurant in the heart of Lewisham. Rum Punch cast: Charlie - Ninia Benjamin Des - Kevin Garry (KG Tha Comedian) Taylor - Kyrah Gray Lydia - Letitia Hector Marley - Travis Jay Angie - Angie Le Mar Delroy - Eddie Nestor Writer – Travis Jay Additional Material – Danielle Vitalis Script Editor – Atlanta Green Sound Engineer – David Thomas Editor – David Thomas Production Assistant – Sahar Malaika Rajabali, Eunice Oshiguwa, Jessica Fatoye Producers – Daisy Knight and Jules Lom Executive Producers – Richard Allen-Turner and Jon Thoday An Avalon Television Production for BBC Radio 4",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0mkf3y9.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26976000",
-      "itunes_duration": "1686",
-      "speakers": [
-        "Rum Punch"
-      ],
-      "topics": [
-        "punch"
-      ]
-    },
-    {
       "key": "686f4b61a41fc0f4c64d509d2ad4e447407a0d7b",
       "title": "John Finnemore's Souvenir Programme: 2025 Special",
       "published_at": "2025-09-15T04:00:00+00:00",
@@ -1081,5 +1063,4 @@
 - 2025-12-22 — I Don’t Do… with Julian Clary — speakers: Julian Clary
 - 2025-12-15 — David Eagle: See No Eagle — speakers: David Eagle
 - 2025-12-08 — One Person Found This Helpful — speakers: Dee Allum, Hasan Al-Habib
-- 2025-12-01 — Rum Punch — speakers: Rum Punch
 - 2025-09-15 — John Finnemore's Souvenir Programme: 2025 Special — speakers: John Finnemore

@@ -2,10 +2,10 @@
 
 - slug: `irish-celtic-music-podcast`
 - source: `http://bellobard.libsyn.com/rss`
-- fetched_at: `2026-11-26T16:52:24+00:00`
-- checked_at: `2026-11-26T16:52:24+00:00`
-- etag: `"74a44365fb284b00d7261a3505ff31eb"`
-- last_modified: `Thu, 26 Nov 2026 08:38:06 GMT`
+- fetched_at: `2026-12-04T20:48:25+00:00`
+- checked_at: `2026-12-04T20:48:25+00:00`
+- etag: `"0a2ea8a81e9a2253cd8e5288849c690a"`
+- last_modified: `Fri, 04 Dec 2026 15:52:54 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://celticmusicpodcast.com",
   "description": "If you love Celtic music, then welcome to Irish & Celtic Music Podcast. Each week, you'll receive an hour-long award-winning Celtic radio show featuring some of the best independent Irish & Celtic music, and all 100% FREE! It is one of the top music podcasts on iTunes and receives over 10,000 downloads of each show each and every week. You can subscribe to have it automatically download through your favorite podcast player. Did I mention, it was FREE? All songs are used with permission of the artists and copyrights holders.",
   "image_url": "https://static.libsyn.com/p/assets/5/4/b/a/54ba288a757b7f70e55e3c100dce7605/ICMP-iTunes-1400-20221011-nlx81b37rd.jpg",
-  "fetched_at": "2026-11-26T16:52:24+00:00",
+  "fetched_at": "2026-12-04T20:48:25+00:00",
   "owners": [
     "Marc Gunn"
   ],

@@ -2,8 +2,8 @@
 
 - slug: `peacock-and-gamble`
 - source: `https://www.fubarradio.com/player/on-demand/peacock-and-gamble/`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
+- fetched_at: `2026-12-04T20:48:25+00:00`
+- checked_at: `2026-12-04T20:48:25+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/peacock-and-gamble/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/peacock-and-gamble/",
   "image_url": "",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-04T20:48:25+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d3b6a3671dc6ec25a8bb7bd34644bd89760a2026",
+      "guid": "9df475ed-580d-4f39-aaa5-f37b3e0561d6",
+      "title": "Peacock and Gamble (4th December)",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/peacock-and-gamble-4th-december1/",
+      "description": "You won't have to download these 'podcast comedy kings'. They're already 100 live and unleashed, except *cough* when they're repeated.",
+      "image_url": "https://mm.aiircdn.com/177/783129.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1796382284-peacock_and_gamble.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=9df475ed-580d-4f39-aaa5-f37b3e0561d6&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "92417c4e8216bf99400cffbe0ae72b358e833369",
       "guid": "5eb1620d-90fd-4157-a529-ad74468d1846",
@@ -3242,6 +3255,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-04 — Peacock and Gamble (4th December)
 - 2026-11-27 — Peacock and Gamble (27th November)
 - 2026-11-20 — Peacock and Gamble (20th November)
 - 2026-11-13 — Peacock and Gamble (13th November)
