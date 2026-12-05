@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `"djEuMi4wOjE3OTYzNTY2NTk0NjM="`
+- fetched_at: `2026-12-05T20:27:50+00:00`
+- checked_at: `2026-12-05T20:27:50+00:00`
+- etag: `"djEuMi4wOjE3OTY0ODA5MTU1MTI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-05T20:27:50+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -27,8 +27,32 @@
   ],
   "episodes": [
     {
+      "key": "dfde312e70967d8260becca5d095a64a00e6b9ed",
+      "title": "Rich and Ally's Craven Newsround Compilation - \"David’s Tiny Sling\"",
+      "published_at": "2026-12-05T14:20:57+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "1st December 2026 - David’s Tiny Sling - Rich and Ally continue to bring you the news that the Lamestream media are too scared to report on, plus they are risking a 420,000 Euro fine today as they are discussing the size of Michaelangelo’s David’s penis. Is size important or is it more important to question why this famous Jewish hero has a foreskin? And who modelled for this particular sculpture and how would they feel about all this? Usual rubbish anyway. Hope you enjoy it or do so once you have come out of your coma. 4th December 2026 - Forbidden Love - Rich and Ally return after one of them might have had some tummy troubles, but that’s not the kind of thing that would be discussed on a serious news programme. Today they chat about the Chinese government trying to forbid love betwixt humans and machines and why we must fight this with every fibre of our being. Support this with a badge - https://gofasterstripe.com/badges Titles by Andy Bobbin Music by Mike Cosgrave Directed by Chris Evans. Any similarity to John Craven’s Newsround is entirely coincidental Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796480316191-34132ea2-4c9e-42c5-87f5-3a896ae58263.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b141dc94bdd8745532bd258/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "18592128",
+      "itunes_duration": "38:43",
+      "speakers": [
+        "Richard Herring"
+      ],
+      "topics": [
+        "ally",
+        "craven",
+        "newsround",
+        "compilation",
+        "david",
+        "tiny",
+        "sling"
+      ]
+    },
+    {
       "key": "78c4fda7b4802927db4c05999f4d482ae7d1c54a",
-      "title": "Meera Syal on Vigilantie - Book Club",
+      "title": "Meera Syal on Vigilauntie - Book Club",
       "published_at": "2026-12-04T03:57:00+00:00",
       "link": "https://rhlstp.co.uk",
       "description": "RHLSTP Book Club #204 - Vigilauntie - Rich chats with actor, author and Dame, Meera Syal about her excellent memoir, Vigilauntie. They chat about what makes an auntie - the good and the bad, the challenges and benefits of being born in a new country to immigrant parents, how being an outsider looking in can be a great training for creating art, the reluctance of the BBC to put on an Asian sketch comedy show and what Goodness Gracious Me was almost called, the enduring appeal of Going For an English, the disarming genius of The Kumars, why Meera wanted to write about the assaults she experienced early in her career and the strength and support that allowed her to carry on. A truly remarkable human being and a brilliant book. Buy the book here - https://uk.bookshop.org/p/books/vigilauntie-a-memoir-innit-meera-syal/dbc50fdca2a7939b SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) Hosted on Acast. See acast.com/privacy for more information.",
@@ -44,7 +68,7 @@
       "topics": [
         "meera",
         "syal",
-        "vigilantie",
+        "vigilauntie",
         "book",
         "club"
       ]
@@ -24920,7 +24944,8 @@
 
 ## Episodes (newest first)
 
-- 2026-12-04 — Meera Syal on Vigilantie - Book Club — speakers: Meera Syal, Richard Herring
+- 2026-12-05 — Rich and Ally's Craven Newsround Compilation - "David’s Tiny Sling" — speakers: Richard Herring
+- 2026-12-04 — Meera Syal on Vigilauntie - Book Club — speakers: Meera Syal, Richard Herring
 - 2026-12-02 — Brian Blessed (Part 1) - "Gordon’s Alive!" — speakers: Brian Blessed, Richard Herring
 - 2026-11-30 — Alistair Green (Retro) - "Pluto" — speakers: Alistair Green, Richard Herring
 - 2026-11-28 — Rich and Ally's Craven Newsround Compilation - "Our Soul" — speakers: Craven Newsround Compilation, Richard Herring

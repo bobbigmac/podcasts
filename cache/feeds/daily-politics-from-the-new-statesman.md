@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-04T20:48:25+00:00`
-- checked_at: `2026-12-04T20:48:25+00:00`
-- etag: `"djEuMi4wOjE3OTY0MDYwNTI3Nzg="`
+- fetched_at: `2026-12-05T20:27:50+00:00`
+- checked_at: `2026-12-05T20:27:50+00:00`
+- etag: `"djEuMi4wOjE3OTY0ODY0Mzk0NzU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-04T20:48:25+00:00",
+  "fetched_at": "2026-12-05T20:27:50+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "051e098c62cd619b055ee445de0afbf434ddf1cc",
+      "title": "Do we really need a film about Peter Mandelson?",
+      "published_at": "2026-12-05T16:00:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/do-we-really-need-a-film-about-peter-mandelson",
+      "description": "Dodgy commissions from the BBC, Channel 4 and the Observer; Burnham's stilted performance in front of the Liaison Committee; Your Party's latest reinvention. Anoosh Chakelian and Will Dunn round up the news of the week. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1796406047108-26d21755-cf0a-4088-ab45-b69c35ceff91.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b12b38f232542692f630145/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "37784019",
+      "itunes_duration": "26:13",
+      "speakers": [
+        "Peter Mandelson",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "film",
+        "peter",
+        "mandelson"
+      ]
+    },
     {
       "key": "d4f46a7fa1f662c86bc366f19fc63686e93c2bc8",
       "title": "Will Miatta Fahnbulleh approve Rosebank?",
@@ -33174,6 +33196,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-05 — Do we really need a film about Peter Mandelson? — speakers: Peter Mandelson, Anoosh Chakelian, Oli Dugmore
 - 2026-12-03 — Will Miatta Fahnbulleh approve Rosebank? — speakers: Will Miatta Fahnbulleh, Miatta Fahnbulleh, Anoosh Chakelian, Oli Dugmore
 - 2026-11-30 — How Britain’s cyber emergency will unfold — speakers: How Britain, Anoosh Chakelian, Oli Dugmore
 - 2026-11-28 — Andy Burnham’s influencer backlash — speakers: Andy Burnham, Jensen Huang, Anoosh Chakelian, Oli Dugmore
