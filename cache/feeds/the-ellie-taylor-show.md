@@ -2,8 +2,8 @@
 
 - slug: `the-ellie-taylor-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/`
-- fetched_at: `2026-12-06T02:19:32+00:00`
-- checked_at: `2026-12-06T02:19:32+00:00`
+- fetched_at: `2026-12-06T11:51:46+00:00`
+- checked_at: `2026-12-06T11:51:46+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/",
   "image_url": "",
-  "fetched_at": "2026-12-06T02:19:32+00:00",
+  "fetched_at": "2026-12-06T11:51:46+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2f5a44f66717bb9478c2bd2d701cae94ff144744",
+      "guid": "eaf4ce6e-e6d5-4eee-8b5b-0aeafcfeb597",
+      "title": "The Ellie Taylor Show (6th December)",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-ellie-taylor-show-6th-december/",
+      "description": "Where there's an Essex twang, there's hot gossip.",
+      "image_url": "https://mm.aiircdn.com/177/695686.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1796544079-the_ellie_taylor_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=eaf4ce6e-e6d5-4eee-8b5b-0aeafcfeb597&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "2c391d60ba64a6ac81fb20af5b5839fe5927fb10",
       "guid": "f694dd37-4357-46e2-99af-f5fd5fa821f1",
@@ -1786,6 +1799,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-06 — The Ellie Taylor Show (6th December)
 - 2026-11-29 — The Ellie Taylor Show (29th November)
 - 2026-11-22 — The Ellie Taylor Show (22nd November)
 - 2026-11-15 — The Ellie Taylor Show (15th November)

@@ -2,8 +2,8 @@
 
 - slug: `the-lucy-porter-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/`
-- fetched_at: `2026-12-06T02:19:32+00:00`
-- checked_at: `2026-12-06T02:19:32+00:00`
+- fetched_at: `2026-12-06T11:51:46+00:00`
+- checked_at: `2026-12-06T11:51:46+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "image_url": "",
-  "fetched_at": "2026-12-06T02:19:32+00:00",
+  "fetched_at": "2026-12-06T11:51:46+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "352ac1a60dd37c07047d0a5b0cc579c693ce6100",
+      "guid": "f8e8aab3-5580-4fbe-a8cf-b4bddf69c3bb",
+      "title": "The Lucy Porter Show (6th December)",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-lucy-porter-show-6th-december/",
+      "description": "Ever wondered what 'Woman's Hour' would be like if it were uncensored?",
+      "image_url": "https://mm.aiircdn.com/177/420888.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1796533312-the_lucy_porter_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=f8e8aab3-5580-4fbe-a8cf-b4bddf69c3bb&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "e3edd88ec58d069e8fe6cdf8e32c714b522bfb99",
       "guid": "ffa62164-6533-4674-9985-35f7b29be808",
@@ -1786,6 +1799,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-06 — The Lucy Porter Show (6th December)
 - 2026-11-29 — The Lucy Porter Show (29th November)
 - 2026-11-22 — The Lucy Porter Show (22nd November)
 - 2026-11-15 — The Lucy Porter Show (15th November)
