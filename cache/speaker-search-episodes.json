@@ -31590,6 +31590,28 @@
     ],
     "lee-mack": [
       {
+        "feed_slug": "external:apple:d5a7e6acbb25",
+        "feed_title": "The Romesh Ranganathan Show",
+        "source_rss_url": "https://feeds.megaphone.fm/romesh",
+        "dedupe_key": "c388f1207367cc22eeefc13d988f9a9afaaa7b98",
+        "episode_key": "c388f1207367cc22eeefc13d988f9a9afaaa7b98",
+        "title": "Lee Mack: Not Going Out, Would I Lie to You & The 1% Club",
+        "published_at": "2026-12-07T00:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "How has Lee Mack kept Not Going Out going for 20 years?\n\nIn this episode of The Romesh Ranganathan Show, Romesh is joined by comedian, writer and Would I Lie to You? team captain Lee Mack to mark two decades of Not Going Out.\n\nLee explains what makes a sitcom a sitcom, how the show survived its own cancellation, why th",
+        "audio_url": "https://traffic.megaphone.fm/GLT9463832795.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/lee-mack-not-going-out-would-i-lie-to-you-the-1-club/id1838594107?i=1000806076486&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Lee Mack"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:e073d4c3b9ca",
         "feed_title": "The Honest Drink Podcast",
         "source_rss_url": "https://rss.libsyn.com/shows/200171/destinations/1424705.xml",

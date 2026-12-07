@@ -2,9 +2,9 @@
 
 - slug: `class-clown`
 - source: `https://feeds.megaphone.fm/APL3984327377`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- last_modified: `Mon, 30 Nov 2026 00:00:00 GMT`
+- fetched_at: `2026-12-07T02:32:10+00:00`
+- checked_at: `2026-12-07T02:32:10+00:00`
+- last_modified: `Mon, 07 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/APL3984327377",
   "description": "Part nostalgia trip, part confessional, part masterclass in unconventional success—this is no ordinary interview podcast. In Class Clown, Seann Walsh chats to the boldest rule-breakers in entertainment, uncovering the wild tales of childhood chaos, brushes with disaster, and the personal battles that shaped them. But beneath the mischief lies a powerful thread—how the very traits that caused trouble early on became the unexpected fuel for their biggest achievements. Expect laugh-out-loud memories, raw moments of vulnerability, and the kind of hard-won wisdom you won't hear anywhere else. EXEC PRODUCER: Seann Walsh & Adam Horton PRODUCER/EDITOR: Adam Horton",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/821e4098-92ed-11f0-9e25-6b7ea076d7b7/image/726519b844ec0f15e9de3617e20eb500.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-12-07T02:32:10+00:00",
   "owners": [
     "Seann Walsh"
   ],
@@ -26,6 +26,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "77452dfb5ed34ace3ef4e1e23fd3a9150c756baf",
+      "title": "MOST PLAYED: STEWART LEE Part 2",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "link": null,
+      "description": "Class Clown is back in Jan 2027 with all new episodes! Until then, we'll be uploading some of our most played older episodes of Class Clown. This week it is part 2 with comedy legend Stewart Lee! This episode is sponsored by Shopify - set up your shop and get started today AND Get Class Clown Merch below! https://classclownpodcast.myshopify.com/ Catch Seann Walsh On tour! https://www.seannwalsh.com/ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL9090437980.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2255",
+      "speakers": [
+        "Seann Walsh"
+      ],
+      "topics": [
+        "played",
+        "stewart"
+      ]
+    },
     {
       "key": "f953edc95ade89373225b810248fa9dbee1331ae",
       "title": "MOST PLAYED: Stewart Lee Part 1",
@@ -2144,6 +2163,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — MOST PLAYED: STEWART LEE Part 2 — speakers: Seann Walsh
 - 2026-11-30 — MOST PLAYED: Stewart Lee Part 1 — speakers: Stewart Lee, Seann Walsh
 - 2026-11-23 — MOST PLAYED: Jack Skipper — speakers: Jack Skipper, Seann Walsh
 - 2026-11-16 — MOST PLAYED: JAMIE HUTCHINSON Part 2 — speakers: Jamie Hutchinson, Seann Walsh

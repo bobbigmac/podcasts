@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- last_modified: `Thu, 03 Dec 2026 07:03:29 GMT`
+- fetched_at: `2026-12-07T02:32:10+00:00`
+- checked_at: `2026-12-07T02:32:10+00:00`
+- last_modified: `Mon, 07 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-07T02:32:10+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,26 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "a4e299fd351b1a36f3691057cc52b3976bac650d",
+      "title": "Lee Mack: Not Going Out, Would I Lie to You & The 1% Club",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "link": null,
+      "description": "How has Lee Mack kept Not Going Out going for 20 years? In this episode of The Romesh Ranganathan Show, Romesh is joined by comedian, writer and Would I Lie to You? team captain Lee Mack to mark two decades of Not Going Out. Lee explains what makes a sitcom a sitcom, how the show survived its own cancellation, why the gag rate matters, and how he finally found the nerve to start stand-up. There's also meditation, the UK version of Everyone Loves Raymond, a dog lead that changed his life and some very serious talk of gorilla walking. Plus the story of the time Lee was knocked over by a car. Twice... A Ranga Bee Production. Chapters: 00:00 Intro 02:10 Does Not Going Out get its flowers? 06:43 Meditation and mindfulness 12:02 Why Lee waited to start stand-up 15:55 What counts as a sitcom now? 22:34 Lee's flexibility and the dog lead that changed his life 29:35 Gorilla walking and animal movements 31:18 Amazon 32:19 Not Going Out 34:00 The day Not Going Out was cancelled 35:23 Everyone Loves Raymond: the UK version 45:40 Why Would I Lie to You works 48:12 Soccer Aid and beating Stephen Hendry at pool 51:16 Misquoted, first kisses and fame like fudge 1:00:25 Knocked over by a car, twice 1:03:40 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/15631384-efdf-11f1-91dd-7bc7757ba462/image/9fe2fe358f9447d10db97bd51ec07bb1.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT9463832795.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4033",
+      "speakers": [
+        "Lee Mack",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "mack",
+        "club"
+      ]
+    },
     {
       "key": "80a6f3ef92885c5847d7c5e084cf72cb34695d97",
       "title": "Shanthi's Best Man Rant, Romesh's Roast Advice & Shark Attack Dilemma",
@@ -2938,6 +2958,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Lee Mack: Not Going Out, Would I Lie to You & The 1% Club — speakers: Lee Mack, Romesh Ranganathan
 - 2026-12-03 — Shanthi's Best Man Rant, Romesh's Roast Advice & Shark Attack Dilemma — speakers: Best Man Rant, Romesh Ranganathan
 - 2026-11-30 — Saoirse-Monica Jackson: Derry Girls, This City Is Ours & Christmas Traditions — speakers: Monica Jackson, Derry Girls, Romesh Ranganathan
 - 2026-11-26 — Shanthi's Ribbon-Cutting, Romesh's Traitors Fluke & A Festive TV Debate — speakers: Traitors Fluke, Debate What, Romesh Ranganathan

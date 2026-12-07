@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `"djEuMi4wOjE3OTYzNDI1NTkzMzQ="`
+- fetched_at: `2026-12-07T02:32:10+00:00`
+- checked_at: `2026-12-07T02:32:10+00:00`
+- etag: `"djEuMi4wOjE3OTY2MDE3NTkyODQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-07T02:32:10+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "7ee72a8a6012ced7c823cfea733724543ad8d063",
+      "title": "Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea",
+      "published_at": "2026-12-07T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/ep-617-taj-atwal-bafta-nominated-actress-from-line-of-duty-h",
+      "description": "Two-time TV BAFTA-nominated Taj Atwal is a British actress best known for her roles as PC Tatleen in BBC's Line of Duty opposite Vicky McClure and Martin Compston, her leading role as Rana in Channel 4's Hullraisers, and as Cherry in BBC's Daddy Issues opposite Aimee Lou Wood and David Morrissey. She can currently be seen in the much-anticipated second series of Sky's Sweetpea alongside Ella Purnell, playing Freya, Rhiannon's formidable new boss at the Garnsham Gazette ( watch the trailer ), and in BBC's Riot Women with Joanna Scanlan and Tamsin Greig, Sally Wainwright's story of five women who form a makeshift punk-rock band to enter a local talent contest. On the big screen, Taj plays female lead FBI agent Linda Amistead alongside Liam Neeson and Guy Pearce in Martin Campbell's Memory, and has appeared in Lionsgate's The Protégé with Michael Keaton, Maggie Q and Samuel L. Jackson . Taj Atwal is our guest in episode 617 of My Time Capsule and chats to Michael Fenton Stevens about the five things she'd like to put in a time capsule; four she'd like to preserve and one she'd like to bury and never have to think about again . Follow Taj Atwal on Instagram: @tajatwal1 . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b131cc1ff179819d7e54c13/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53765140",
+      "itunes_duration": "44:48",
+      "speakers": [],
+      "topics": [
+        "atwal",
+        "bafta",
+        "actress",
+        "line",
+        "duty",
+        "hullraisers",
+        "sweetpea"
+      ]
+    },
     {
       "key": "9b0cff462cf9e2d57b750553b8b15b897fa30516",
       "title": "My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar)",
@@ -14047,6 +14069,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea
 - 2026-12-04 — My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar) — speakers: James Acaster, Sindhu Vee, Stuart Laws
 - 2026-11-30 — Ep. 616 - Dame Evelyn Glennie - Profoundly deaf solo percussionist and double Grammy winner
 - 2026-11-27 — My Time Capsule The Dig - Ep. 28 - With Rosie Holt (The Last Leg, The Russell Howard Hour, The News Quiz) — speakers: Howard Hour, Rosie Holt

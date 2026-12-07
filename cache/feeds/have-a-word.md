@@ -2,9 +2,9 @@
 
 - slug: `have-a-word`
 - source: `https://feeds.acast.com/public/shows/660d348bf844f70016bf5fd1`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- etag: `"djEuMi4wOjE3OTU4NDU2Mzk0NDc="`
+- fetched_at: `2026-12-07T02:32:10+00:00`
+- checked_at: `2026-12-07T02:32:10+00:00`
+- etag: `"djEuMi4wOjE3OTY0NTA0Mzk2MDM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://haveawordpod.com",
   "description": "The funniest podcast in the UK with comedians Adam Rowe and Dan Nightingale Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/660d348bf844f70016bf5fd1/show-cover.jpg",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-12-07T02:32:10+00:00",
   "owners": [
     "Dan Nightingale",
     "Adam Rowe"
@@ -27,6 +27,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "18493cdc78e5ac2706eea5965e05ca03abc11fd7",
+      "title": "#410 with Barry Dodds - Have A Word w/Adam, Dan & Carl",
+      "published_at": "2026-12-05T06:00:00+00:00",
+      "link": "https://shows.acast.com/have-a-word-with-adamrowe-and-dannightingale/episodes/410-with-barry-dodds-have-a-word-wadam-dan-carl",
+      "description": "Tickets, merch and loads more available on our website! https://haveawordpod.com Tickets for Have A Word Live shows as well as Adam and Dan's tours and previews: Adam's Tickets: https://www.adamrowe.co.uk Dan's Tickets: https://dannightingale.com Carl's Stream: https://twitch.tv/senseicarl_ MAD THAT w/ Harry & Carl: madthat.com Finn's Music & Merch: https://finnlayk.bandcamp.com/merch Finnlay K - Whole Again: https://FinnlayK.lnk.to/WHOLEAGAINLIVE As Adam and Dan said, don't miss out on all of our extra content, we've got one of the best value Patreons in the game. An extra 90+ minute episode every week plus loads of bonus content such as the now infamous Lockdown Lock-ins, the Nashville & Amsterdam specials and our Ghost Hunts! What are you waiting for? Sign up now at https://patreon.com/haveawordpod​ Get subscribed to Have A Word Highlights: https://youtube.com/haveawordhighlights Thanks to this week's sponsors: Saily | https://saily.com/haveaword Download SAILY in your app store and use our code HAVEAWORD at checkout to get an exclusive 15% off your first purchase or go to https://saily.com/haveaword 🌍 Lovehoney | https://lovehoney.co/word_podcast Love how you love and take 20% off sitewide to unlock sexual happiness and discover a happier you with promo code: AFF-WORD20 NordVPN | https://nordvpn.com/haveaword EXCLUSIVE NordVPN Deal ➼ https://nordvpn.com/haveaword Try it risk-free now with a 30-day money-back guarantee HEXCLAD | https://hexclad.co.uk/word15 Upgrade your kitchen today! 15% off sitewide Hello Fresh | https://www.hellofresh.co.uk/50HAWPOD Click the link to enjoy an exclusive offer of 50% off your first box, along with a 20% discount for the next 4 boxes plus free treats for 2 months. Alternatively, you can use our code 50HAWPOD. This special offer is available for new customers as well as those who cancelled their subscription twelve months ago or more. ADAM ROWE and DAN NIGHTINGALE are two award winning comedians from Liverpool & Preston, respectively. They are two of the UK's most highly regarded stand-ups and have both performed all over the world. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/660d348bf844f70016bf5fd1/1796419881463-8fc43342-e80c-4e39-918e-02fcd311df6e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/660d348bf844f70016bf5fd1/e/6b13250bd277d6381144e9e0/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "122855758",
+      "itunes_duration": "2:07:58",
+      "speakers": [
+        "Dan Nightingale",
+        "Adam Rowe"
+      ],
+      "topics": [
+        "barry",
+        "dodds",
+        "word",
+        "adam",
+        "carl"
+      ]
+    },
     {
       "key": "3f10406a29988997ed0a119c89c6a93ee2368b3c",
       "title": "#409 with Jason Cook & Ray Bradshaw - Have A Word w/Adam, Dan & Carl",
@@ -9463,6 +9486,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-05 — #410 with Barry Dodds - Have A Word w/Adam, Dan & Carl — speakers: Dan Nightingale, Adam Rowe
 - 2026-11-28 — #409 with Jason Cook & Ray Bradshaw - Have A Word w/Adam, Dan & Carl — speakers: Jason Cook, Ray Bradshaw, Dan Nightingale, Adam Rowe
 - 2026-11-21 — #408 with The Boys - Have A Word w/Adam, Dan & Carl — speakers: Dan Nightingale, Adam Rowe
 - 2026-11-19 — Have A Word FM | GTA VI Radio Companion — speakers: Dan Nightingale, Adam Rowe
