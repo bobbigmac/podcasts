@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-05T20:27:50+00:00`
-- checked_at: `2026-12-05T20:27:50+00:00`
-- etag: `"djEuMi4wOjE3OTY0ODA5MTU1MTI="`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- etag: `"djEuMi4wOjE3OTY2MTU4NTkzODI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-05T20:27:50+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "43aae5097926c173b1307f3fc270c900e7ccbaf8",
+      "title": "Peter Baynham (Retro) - \"Invisible Cereal\"",
+      "published_at": "2026-12-07T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "#466 Invisible Cereal - Richard has returned to Balham and made the mistake of looking up what his shitty little old flat is currently worth. His guest is another ex-resident of the South London borough, Peter “too gorgeous” Baynham. They discuss getting older, being 60, Richard’s eerily accurate prediction about the kindle, what you do with dead bodies at sea, how many mates you need on a yacht, the improv course where Pete rubbed shoulders with some of UK comedy’s future greats, how he managed to literally back out of sports at school, losing an Oscar in a train station, how Carry On and Weird Science gave a poor example of sexual relations and some somewhat disappointing accommodation. Plus Monsters in the attic, being followed by a rhino and Richard’s glasses break, giving him an incredible new gimmick. It’s a very good one. Come and see RHLSTP live - all dates and confirmed guests here http://richardherring.com/rhlstp SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Get an exclusive 15% discount on your first Saily data plans! Use code RHLSTP at checkout. Download Saily app or go to https://saily.com/rhlstp Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796480755511-ac54ff79-c4e2-46a5-8681-f381ad28cf20.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b141eb84ffd8682d0fe9928/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "32738324",
+      "itunes_duration": "1:08:12",
+      "speakers": [
+        "Peter Baynham",
+        "Richard Herring"
+      ],
+      "topics": [
+        "peter",
+        "baynham",
+        "retro",
+        "invisible",
+        "cereal"
+      ]
+    },
     {
       "key": "dfde312e70967d8260becca5d095a64a00e6b9ed",
       "title": "Rich and Ally's Craven Newsround Compilation - \"David’s Tiny Sling\"",
@@ -24944,6 +24967,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Peter Baynham (Retro) - "Invisible Cereal" — speakers: Peter Baynham, Richard Herring
 - 2026-12-05 — Rich and Ally's Craven Newsround Compilation - "David’s Tiny Sling" — speakers: Richard Herring
 - 2026-12-04 — Meera Syal on Vigilauntie - Book Club — speakers: Meera Syal, Richard Herring
 - 2026-12-02 — Brian Blessed (Part 1) - "Gordon’s Alive!" — speakers: Brian Blessed, Richard Herring

@@ -2,9 +2,9 @@
 
 - slug: `mom-cant-cook-a-dcom-podcast`
 - source: `https://rss.art19.com/mom-cant-cook`
-- fetched_at: `2026-11-23T12:34:33+00:00`
-- checked_at: `2026-11-23T12:34:33+00:00`
-- last_modified: `Mon, 23 Nov 2026 07:30:11 GMT`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- last_modified: `Mon, 07 Dec 2026 07:30:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://art19.com/shows/mom-cant-cook",
   "description": "Join Luke Westaway and Andy Farrant as they talk about cinema's greatest achievement: Disney Channel Original Movies. From X-TREME rollerblading, to Mermen, to homicidal smart homes, there's something for everyone in these brilliant, baffling films. Also, usually the mom character in the film is unable to cook, and this is considered richly comic. Hence the name.",
   "image_url": "https://content.production.cdn.art19.com/images/e4/ca/b6/4f/e4cab64f-78eb-431e-8f1e-0c2c8f6957dd/c3fac786ea2d92dde669c2e1995998695c29a0cb0464f61ec027c556b7f826aaae0bfb64b6db249d634733f2761628f2baecbcf78a1542a4466ae663a73dfc7d.jpeg",
-  "fetched_at": "2026-11-23T12:34:33+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "Luke Westaway",
     "Andy Farrant"
@@ -27,6 +27,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "9863e2482b32ddd087602a22540f8a6bbeaf84a6",
+      "title": "Haul Out the Holly: Lit Up",
+      "published_at": "2026-12-07T07:30:00+00:00",
+      "link": null,
+      "description": "Quick, what's the true meaning of Christmas? If you answered \"endless mandatory events, unbelievably regimented decorations and constant intrusive surveillance by a sort of Christmas boy king who has the power to fine you and seize your home if you don't come to his Christmas party\" then boy, do we have the residential street for you! That street is Evergreen Lane, home of the most insane HOA in America, who are somehow the heroes of this film. But when HOA president Jared and his arranged Christmas bride Emily get new neighbours in the form of festive reality TV stars the Jolly Johnsons, who have their own ideas about the holiday should be celebrated, Christmas on Evergreen Lane threatens to turn into all out war. Will Jared survive being yulemogged by his much better at Christmas neighbour? Can Emily triumph in the Christmas Games, an event that will surely happen in this film? And will any of these people experience a single moment of genuine hardship in their entire lives? Listen and find out! If you crave bonus episodes of Mom Can't Cook!, monthly livestream watchalongs, a shoutout at the end of the show, or now, the chance to propose a movie for us to watch, remember to check out our Patreon at Patreon.com/extrahelpings . If you've watched Haul Out the Holly: Lit Up and have your own thoughts, please email us at momcantcookpod@gmail.com for a chance to have your comments read out on the show. Next time on Mom Can't Cook! we'll be watching 2026's Holiday Ever After: A Disney World Wish Come True! See you then! This episode is sponsored by Incogni! Use code MOMCANTCOOK at the link below and get 60% off annual plans: https://incogni.com/momcantcook . Contact Multitude for Advertising Inquiries: multitude.productions/ads Check out the official Mom Can't Cook! store for sweet merch and check out Mom Can't Cook! Extra Helpings for bonus episodes, ad free episodes, monthly watchalongs and more! See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+      "image_url": "https://content.production.cdn.art19.com/images/e4/ca/b6/4f/e4cab64f-78eb-431e-8f1e-0c2c8f6957dd/c3fac786ea2d92dde669c2e1995998695c29a0cb0464f61ec027c556b7f826aaae0bfb64b6db249d634733f2761628f2baecbcf78a1542a4466ae663a73dfc7d.jpeg",
+      "enclosure_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/clrtpod.com/m/tracking.swap.fm/track/IVPmvUWSCISCVAzWNnnJ/rss.art19.com/episodes/d10369bc-e440-494f-9f44-f9981cb0b946.mp3?rss_browser=BAhJIhlzdGF0aWMtcG9kY2FzdC1pbmRleAY6BkVU--2656328431f62129a198f06ee2107dc20a8ea57e",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "159366164",
+      "itunes_duration": "02:46:00",
+      "speakers": [
+        "Haul Out",
+        "Lit Up Quick",
+        "Luke Westaway",
+        "Andy Farrant"
+      ],
+      "topics": [
+        "holly"
+      ]
+    },
     {
       "key": "26f75aae2586927891054c0d47ea4a7045ce060f",
       "title": "The Lizzie McGuire Movie",
@@ -2412,6 +2433,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Haul Out the Holly: Lit Up — speakers: Haul Out, Lit Up Quick, Luke Westaway, Andy Farrant
 - 2026-11-23 — The Lizzie McGuire Movie — speakers: Luke Westaway, Andy Farrant
 - 2026-11-09 — Return to Halloweentown — speakers: Luke Westaway, Andy Farrant
 - 2026-10-26 — Zombies — speakers: Luke Westaway, Andy Farrant

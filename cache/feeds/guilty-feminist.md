@@ -2,9 +2,9 @@
 
 - slug: `guilty-feminist`
 - source: `https://feeds.megaphone.fm/APL9072247766`
-- fetched_at: `2026-11-30T22:31:01+00:00`
-- checked_at: `2026-11-30T22:31:01+00:00`
-- last_modified: `Mon, 30 Nov 2026 12:00:00 GMT`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- last_modified: `Mon, 07 Dec 2026 12:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://guiltyfeminist.com/",
   "description": "Ever felt like you should be better at feminism? Join comedian Deborah Frances-White and her guests for this comedy podcast, recorded in front of a live audience. Each week they discuss our noble goals as 21st century feminists and the hypocrisies and insecurities that undermine them. Deborah Frances-White is the 2016 Writers' Guild Award Winner for Best Radio Comedy for her hit BBC Radio 4 series Deborah Frances-White Rolls the Dice. She is an Edinburgh Fringe regular, a screenwriter and is in huge demand for her corporate seminars.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/d99cbb24-9ac2-11f0-9a78-e30d634a0ac3/image/5b3984a0fe4720bbd8ad817f2787f65d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-11-30T22:31:01+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "Deborah Frances-White"
   ],
@@ -27,6 +27,49 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "cb6b678ea5e37fdf65f9ba6aab4a7bfba8138e6c",
+      "title": "512. Palantir and the NHS - What Happens Next?",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "link": null,
+      "description": "Guilty Feminist 512: Palantir and the NHS: What Happens Next? Presented by Deborah Frances-White with special guests Dr Matt Mahmoudi, Dr Rhiannon Osborne, Linnéa Freear and Tom Guha Recorded 1 December 2026 via Riverside. Released 7 December. The Guilty Feminist theme composed by Mark Hodge. This episode is sponsored by Babbel. Learn a new language and get up to 60% off your subscription at Babbel.com/guiltyfeminist Buy early access to Camp As Christmas for just £5. All proceeds go to Say It Loud Club and All Our Relations. Amazing comedy and music show featuring Deborah Frances-White, Daniel Foxx, David Tennant, Bash Croft, Jessica Fostekew, Desiree Burch, Grace Petrie and many, many more. https://www.patreon.com/guiltyfeminist/posts/early-release-as-176740158 More about Deborah Frances-White https://deborahfrances-white.com https://www.instagram.com/dfdubz https://www.virago.co.uk/titles/deborah-frances-white/six-conversations-were-scared-to-have/9780349015811 https://www.virago.co.uk/titles/deborah-frances-white/the-guilty-feminist/9780349010120 More about Palantir and the NHS https://guiltyfeminist.com/episode/?episode=730 https://www.amnesty.org.uk/issues/international-crisis/no-palantir-in-our-nhs https://www.amnesty.org.uk/get-involved/take-action/sign-a-petition/tell-the-health-secretary-no-palantir-in-our-nhs For more information about this and other episodes… visit https://www.guiltyfeminist.com tweet us https://www.twitter.com/guiltfempod like our Facebook page https://www.facebook.com/guiltyfeminist check out our Instagram https://www.instagram.com/theguiltyfeminist or join our mailing list http://www.eepurl.com/bRfSPT The Storytelling Leadership Academy is an eight-week online course for leaders who need to find their voice and tell their story. For more information and to register, click here. https://www.the-spontaneity-shop.com/storytelling-academy/ Come to a live show Australia / NZ tour. https://guiltyfeminist.com/australia-new-zealand-2027 Royal Albert Hall. https://www.royalalberthall.com/tickets/events/2027/the-guilty-feminist Thank you to our amazing Patreon supporters. To support the podcast yourself, go to https://www.patreon.com/guiltyfeminist You can also get an ad-free version of the podcast via Apple Podcasts. The Guilty Feminist is part of the AudioPlus Network. If you’d like to work with us, please get in touch at hello@weareaudioplus.com. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/512b71b6-f0e0-11f1-b2e7-5301de87375b/image/d4abe608828527d2695fb808c13ee26e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/APL6885794049.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3539",
+      "speakers": [
+        "Guilty Feminist",
+        "Deborah Frances-White"
+      ],
+      "topics": [
+        "palantir"
+      ]
+    },
+    {
+      "key": "458dd287c0780461c14c3b21764de606e3851aec",
+      "title": "Life Support with Daniele Rugo and Dr Khaled Dawas",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "link": null,
+      "description": "Guilty Feminist Bonus: Life Support Presented by Deborah Frances-White with special guests Daniele Rugo and Dr Khaled Dawas Recorded 28 October 2026 at Curzon Camden, London. Released 2 December 2026. The Guilty Feminist theme composed by Mark Hodge. Buy early access to Camp As Christmas for just £5. All proceeds go to Say It Loud Club and All Our Relations. Amazing comedy and music show featuring Deborah Frances-White, Daniel Foxx, David Tennant, Bash Croft, Jessica Fostekew, Desiree Burch, Grace Petrie and many, many more. https://www.patreon.com/guiltyfeminist/posts/early-release-as-176740158 More about Deborah Frances-White https://deborahfrances-white.com https://www.instagram.com/dfdubz https://www.virago.co.uk/titles/deborah-frances-white/six-conversations-were-scared-to-have/9780349015811 https://www.virago.co.uk/titles/deborah-frances-white/the-guilty-feminist/9780349010120 More about Life Support https://lifesupportfilm.co.uk https://homecinema.curzon.com/film/life-support https://www.youtube.com/watch?v=Si8lAPXrh38 For more information about this and other episodes… visit https://www.guiltyfeminist.com tweet us https://www.twitter.com/guiltfempod like our Facebook page https://www.facebook.com/guiltyfeminist check out our Instagram https://www.instagram.com/theguiltyfeminist or join our mailing list http://www.eepurl.com/bRfSPT The Storytelling Leadership Academy is an eight-week online course for leaders who need to find their voice and tell their story. For more information and to register, click here. https://www.the-spontaneity-shop.com/storytelling-academy/ Come to a live show Stand up for Gaza. https://www.komedia.co.uk/shows/stand-up-for-gaza/ The Museum of Comedy, 6 December. https://museumofcomedy.ticketsolve.com/ticketbooth/shows/873668406 Australia / NZ tour. https://guiltyfeminist.com/australia-new-zealand-2027 Royal Albert Hall. https://www.royalalberthall.com/tickets/events/2027/the-guilty-feminist Thank you to our amazing Patreon supporters. To support the podcast yourself, go to https://www.patreon.com/guiltyfeminist You can also get an ad-free version of the podcast via Apple Podcasts. The Guilty Feminist is part of the AudioPlus Network. If you’d like to work with us, please get in touch at hello@weareaudioplus.com. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/5c9db004-ee56-11f1-ae66-c355dcbb0dd1/image/c54c22a44739ec491f6aa7586186548f.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/APL7367392280.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2064",
+      "speakers": [
+        "Khaled Dawas",
+        "Deborah Frances-White"
+      ],
+      "topics": [
+        "life",
+        "support",
+        "daniele",
+        "rugo",
+        "khaled",
+        "dawas"
+      ]
+    },
     {
       "key": "5ef478046d64adedbc5cf51e25d35f825b9c8a66",
       "title": "511. Women on the Front Line with Bel Trew",
@@ -18887,6 +18930,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — 512. Palantir and the NHS - What Happens Next? — speakers: Guilty Feminist, Deborah Frances-White
+- 2026-12-02 — Life Support with Daniele Rugo and Dr Khaled Dawas — speakers: Khaled Dawas, Deborah Frances-White
 - 2026-11-30 — 511. Women on the Front Line with Bel Trew — speakers: Deborah Frances-White
 - 2026-11-23 — 510. The WriteIdea Festival with Professor Sos Eltis — speakers: Sos Eltis, Deborah Frances-White
 - 2026-11-16 — 509. How to Get Wet When You’re Dry with Anna Wolfe — speakers: Deborah Frances-White

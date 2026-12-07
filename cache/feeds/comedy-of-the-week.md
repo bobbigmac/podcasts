@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-04T20:48:25+00:00`
-- checked_at: `2026-12-04T20:48:25+00:00`
-- etag: `"5111551738da0aaf7b97441587a6472f"`
-- last_modified: `Tue, 01 Dec 2026 05:00:08 GMT`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- etag: `"0b19baacdaf6259516a4f2521ad7594a"`
+- last_modified: `Mon, 07 Dec 2026 06:00:05 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-04T20:48:25+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,22 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "12a3f711052a75f6c0131a4e5eef236866c2cde1",
+      "title": "Not My Problem",
+      "published_at": "2026-12-07T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pqscjb",
+      "description": "You know that magical thing where you type something into Google and an answer appears? Or ask AI to write a poem about your cat? Well, it turns out there's quite a lot of infrastructure involved. Enter the data centre: enormous, windowless warehouses packed with computers, guzzling electricity and water to keep our digital lives ticking over. Cody Dahler and Adrian Gray investigate why these buildings are multiplying, why communities are getting increasingly concerned about them, and whether asking ChatGPT to plan your dinner is really worth quite so much electricity. The cloud, it turns out, is not actually a cloud. Who knew? Not My Problem sees online satirists Cody Dahler and Adrian Gray investigate things that seem weird, distant or just plain disgusting. Things you thought had nothing to do with you... that are quietly changing your habits, culture, and the way you see the world. They uncover why the stuff happening 'over there' might just be... your problem. Producer: Sasha Bobak Executive Producer: Pete Strauss Vox Pops Hosted by: Eve Delaney A BBC Studios Production for Radio 4",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pqsc9c.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "25456000",
+      "itunes_duration": "1591",
+      "speakers": [],
+      "topics": [
+        "problem"
+      ]
+    },
     {
       "key": "ea701fdaa66b1d842b133f449e1891d6b2bcd6c9",
       "title": "BBC New Comedy Awards Grand Final",
@@ -1013,6 +1029,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Not My Problem
 - 2026-11-30 — BBC New Comedy Awards Grand Final
 - 2026-11-23 — The Naked Week — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-11-16 — Live from the UK — speakers: Angela Barnes

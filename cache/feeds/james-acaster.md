@@ -2,8 +2,8 @@
 
 - slug: `james-acaster`
 - source: `https://www.fubarradio.com/player/on-demand/james-acaster/`
-- fetched_at: `2026-12-07T02:32:10+00:00`
-- checked_at: `2026-12-07T02:32:10+00:00`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/james-acaster/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/james-acaster/",
   "image_url": "",
-  "fetched_at": "2026-12-07T02:32:10+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "accf9fd59529793e5708e6a7bfa7c036a5ad3e04",
+      "guid": "2d4a9638-c653-4438-9848-4b33b8c54bf4",
+      "title": "James Acaster (7th December)",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/james-acaster-7th-december/",
+      "description": "Hear James Acaster and his mates squirm as they defend the cringiest songs on their playlists in this hilarious music roast",
+      "image_url": "https://mmo.aiircdn.com/80/67bf35ded661e.jpg",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1796641472-james_acaster.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=2d4a9638-c653-4438-9848-4b33b8c54bf4&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "3c29bb08375d0d735969f84c53a42d055ecc6205",
       "guid": "642ab182-cbe3-48af-9d00-58ce82f638d5",
@@ -2891,6 +2904,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — James Acaster (7th December)
 - 2026-11-30 — James Acaster (30th November)
 - 2026-11-23 — James Acaster (23rd November)
 - 2026-11-16 — James Acaster (16th November)

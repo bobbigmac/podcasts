@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-12-07T02:32:10+00:00`
-- checked_at: `2026-12-07T02:32:10+00:00`
-- etag: `"djEuMi4wOjE3OTY2MDcwMTQ0ODE="`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- etag: `"djEuMi4wOjE3OTY2MTQyMzkzMTY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-12-07T02:32:10+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "c584aa6e4296e04fc85cf3c1be39a0fbc20ea59a",
+      "title": "652 Star Wars Starfighter, Voltron & Iron Man Game Trailers!",
+      "published_at": "2026-12-07T03:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/652-star-wars-starfighter-voltron-iron-man-game-trailers",
+      "description": "Well well well. If it isn't another big week in entertainment news. Starting with the death of an absolute legend of cinema, Michael Caine, at the age of 93. Plus, we talk Tarantino being a walk-back-on-his-word liar, Avengers: Secret Wars starts filming, an Italian penis controversy, teaser trailers for Spider-Man: Beyond the Spider-Verse, Vought Rising, Star Wars: Starfighter, our first look at 2027's Iron Man video game and more! Thanks for listening. New bonus Q&A episode with James & Maso out now! You can listen alongside the entire multi-year back catalogue exclusively on bigsandwich.co and patreon.com/mrsundaymovies PLEASE be aware time-codes below may shift due to any inserted ads. 00:00 The Start 03:17 Sir Michael Caine RIP 08:08 Tarantino Reverses 10 Movie Promise 14:06 Avengers: Secret Wars Starts Filming 17:40 Italy Sues Netflix Over Statue's Dong 24:23 Beyond the Spider-Verse Teaser 29:21 Vought Rising Trailer 32:14 Star Wars: Starfighter Trailer 49:58 Star Wars Episode 10 Movie Screen Tests 53:02 Iron Man Video Game Trailer 01:01:44 What We Reading inc. Blade Runner 2099 01:12:08 Letters, It's Time For Letters SUBSCRIBE HERE ►► http://goo.gl/pQ39jN James' Twitter ► http://twitter.com/mrsundaymovies Maso's Twitter ► http://twitter.com/wikipediabrown Patreon ► https://patreon.com/mrsundaymovies T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b1564d3211ae0db46b64831/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "85769404",
+      "itunes_duration": "1:29:20",
+      "speakers": [
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "star",
+        "wars",
+        "starfighter",
+        "voltron",
+        "iron",
+        "game",
+        "trailers"
+      ]
+    },
     {
       "key": "00866717fe23cfbd69d49390f71f7fb8b7ae7bb6",
       "title": "I, Robot - Caravan Of Garbage",
@@ -23618,6 +23643,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — 652 Star Wars Starfighter, Voltron & Iron Man Game Trailers! — speakers: James Clement, Nick Mason
 - 2026-12-03 — I, Robot - Caravan Of Garbage — speakers: Detective Del Spooner, James Clement, Nick Mason
 - 2026-11-30 — 651 Avengers: Doomsday Trailer, Cliff Booth Returns & You Can See Everything — speakers: James Clement, Nick Mason
 - 2026-11-26 — Bicentennial Man - Caravan Of Garbage — speakers: Bicentennial Man, James Clement, Nick Mason

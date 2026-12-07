@@ -12,8 +12,8 @@
       "last_modified": "Wed, 18 Feb 2026 19:12:20 GMT"
     },
     "taskmaster-peoples": {
-      "last_checked_at": "2026-11-30T22:31:01+00:00",
-      "last_checked_unix": 1796077874,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649599,
       "etag": "\"11fff8-6617d46b1651b\"",
       "last_modified": "Mon, 30 Nov 2026 12:09:05 GMT"
     },
@@ -110,9 +110,9 @@
       "etag": "\"djEuMi4wOjE3NzE0ODA4Mzk2NDY=\""
     },
     "guilty-feminist": {
-      "last_checked_at": "2026-11-30T22:31:01+00:00",
-      "last_checked_unix": 1796077879,
-      "last_modified": "Mon, 30 Nov 2026 12:00:00 GMT"
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649600,
+      "last_modified": "Mon, 07 Dec 2026 12:00:00 GMT"
     },
     "st-elwicks": {
       "last_checked_at": "2026-06-17T22:53:03+00:00",
@@ -135,9 +135,9 @@
       "last_modified": "Mon, 23 Nov 2026 01:06:05 GMT"
     },
     "matt-forde-political-party": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610747,
-      "etag": "\"djEuMi4wOjE3OTY0MDU4NTYyMjE=\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649603,
+      "etag": "\"djEuMi4wOjE3OTY2MTI2MTkzMDE=\""
     },
     "friday-night-comedy": {
       "last_checked_at": "2026-12-04T20:48:25+00:00",
@@ -157,8 +157,8 @@
       "last_modified": "Mon, 16 Nov 2026 15:01:19 GMT"
     },
     "a-woodturners-journey": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610738,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649589,
       "etag": "\"djEuMi4wOjE3OTU5MzkyMzk0Mzk=\""
     },
     "beyond-the-pixels": {
@@ -187,8 +187,8 @@
       "last_error_message": "Unauthorized"
     },
     "daily-politics-from-the-new-statesman": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610740,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649589,
       "etag": "\"djEuMi4wOjE3OTY0ODY0Mzk0NzU=\""
     },
     "firelink": {
@@ -197,8 +197,8 @@
       "etag": "W/\"44368-Mis9bQ9zHPZ9j7dXQywqbo7+inw\""
     },
     "irish-celtic-music-podcast": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610741,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649590,
       "etag": "\"0a2ea8a81e9a2253cd8e5288849c690a\"",
       "last_modified": "Fri, 04 Dec 2026 15:52:54 GMT",
       "consecutive_failures": 0
@@ -240,9 +240,9 @@
       "last_modified": "Fri, 04 Dec 2026 17:00:05 GMT"
     },
     "mom-cant-cook-a-dcom-podcast": {
-      "last_checked_at": "2026-11-23T12:34:33+00:00",
-      "last_checked_unix": 1795437281,
-      "last_modified": "Mon, 23 Nov 2026 07:30:11 GMT"
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649590,
+      "last_modified": "Mon, 07 Dec 2026 07:30:00 GMT"
     },
     "nature-podcast": {
       "last_checked_at": "2026-07-03T19:49:06+00:00",
@@ -250,9 +250,9 @@
       "etag": "\"djEuMi4wOjE3ODI5MDc4NDA5MTg=\""
     },
     "off-menu-with-ed-gamble-and-james-acaster": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610740,
-      "etag": "\"djEuMi4wOjE3OTY1NzQzMzE1MjU=\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649591,
+      "etag": "\"djEuMi4wOjE3OTY2MzkyMDk0NTE=\""
     },
     "oxventure-a-dungeons-dragons-podcast": {
       "last_checked_at": "2026-08-16T13:00:10+00:00",
@@ -268,8 +268,8 @@
       "disabled_reason": "3 consecutive failures"
     },
     "page-94-the-private-eye-podcast": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610740,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649593,
       "etag": "W/\"9d7c3bfa9dc561b7bc8b8b1e3a872ab9\"",
       "last_modified": "Tue, 24 Nov 2026 14:09:40 GMT"
     },
@@ -294,14 +294,14 @@
       "etag": "\"djEuMi4wOjE3NzgxMzYwNjA3Mjk=\""
     },
     "rhlstp-with-richard-herring": {
-      "last_checked_at": "2026-12-05T20:27:50+00:00",
-      "last_checked_unix": 1796502474,
-      "etag": "\"djEuMi4wOjE3OTY0ODA5MTU1MTI=\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649593,
+      "etag": "\"djEuMi4wOjE3OTY2MTU4NTkzODI=\""
     },
     "russell-howard-jon-richardson-devotee": {
-      "last_checked_at": "2026-12-06T11:51:46+00:00",
-      "last_checked_unix": 1796557917,
-      "etag": "W/\"70861-pXJfNVn2SbLnIxk3XVnVs4/dyOY\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649593,
+      "etag": "W/\"70861-+8YpzcNrP3P6I/ueIKcXnQfZ4a4\""
     },
     "russell-howards-five-brilliant-things": {
       "last_checked_at": "2026-12-02T15:06:43+00:00",
@@ -309,8 +309,8 @@
       "last_modified": "Wed, 02 Dec 2026 02:09:03 GMT"
     },
     "taskmaster-the-podcast": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610741,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649594,
       "etag": "\"e4e60-66134db462789\"",
       "last_modified": "Thu, 26 Nov 2026 21:45:05 GMT"
     },
@@ -372,9 +372,9 @@
       "disabled_reason": "3 consecutive failures"
     },
     "the-rewind-podcast": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610741,
-      "etag": "W/\"1cf98-iRT41/rgx7wfHwkzHtvjQfbwsBQ\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649594,
+      "etag": "W/\"1cf98-tezoBLMw65j7oau39gaJi+7DHLc\""
     },
     "the-romesh-ranganathan-show": {
       "last_checked_at": "2026-12-07T02:32:10+00:00",
@@ -383,9 +383,9 @@
       "consecutive_failures": 0
     },
     "the-weekly-planet": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610742,
-      "etag": "\"djEuMi4wOjE3OTY2MDcwMTQ0ODE=\""
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649595,
+      "etag": "\"djEuMi4wOjE3OTY2MTQyMzkzMTY=\""
     },
     "what-did-you-do-yesterday-with-max-rushden-david-odoherty": {
       "last_checked_at": "2026-12-06T20:29:34+00:00",
@@ -404,10 +404,10 @@
       "etag": "W/\"d0be2-ZsFzrHMba/40ICiSb5U+MKUgK28\""
     },
     "xbox-in-ten-an-xbox-podcast": {
-      "last_checked_at": "2026-11-30T08:17:16+00:00",
-      "last_checked_unix": 1796026652,
-      "etag": "\"00a84f3961cd05e3b6e2f36d2d5f97c5\"",
-      "last_modified": "Mon, 30 Nov 2026 05:15:12 GMT"
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649600,
+      "etag": "\"61be5f7b7a461a19d716a655dbe016a8\"",
+      "last_modified": "Mon, 07 Dec 2026 05:11:14 GMT"
     },
     "youre-dead-to-me": {
       "last_checked_at": "2026-12-04T09:40:22+00:00",
@@ -427,9 +427,9 @@
       "last_modified": "Fri, 04 Dec 2026 03:41:20 GMT"
     },
     "the-damage-guild-a-pathfinder-2e-podcast": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610750,
-      "last_modified": "Mon, 23 Nov 2026 05:01:00 GMT",
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649606,
+      "last_modified": "Mon, 07 Dec 2026 05:01:00 GMT",
       "consecutive_failures": 0
     },
     "david-tennant-does-a-podcast-with": {
@@ -448,8 +448,8 @@
       "etag": "\"djEuMi4wOjE3OTYxNzMyMzk0Njc=\""
     },
     "how-to-fail-with-elizabeth-day": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610750,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649608,
       "etag": "\"djEuMi4wOjE2ODIzNDAzODc3MTY=\""
     },
     "distraction-pieces": {
@@ -486,15 +486,15 @@
       "etag": "\"djEuMi4wOjE3NjkwOTUzMDkxMTc=\""
     },
     "the-rest-is-politics": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610752,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649608,
       "last_modified": "Fri, 04 Dec 2026 09:50:57 GMT"
     },
     "chatabix": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610752,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649609,
       "last_modified": "Wed, 13 May 2026 02:00:00 GMT",
-      "etag": "\"djEuMi4wOjE3OTY1NTM5NDI5OTQ=\"",
+      "etag": "\"djEuMi4wOjE3OTY2MTI0Mzk2MzI=\"",
       "consecutive_failures": 0
     },
     "skewer": {
@@ -510,10 +510,10 @@
       "consecutive_failures": 0
     },
     "comedy-of-the-week": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610752,
-      "etag": "\"5111551738da0aaf7b97441587a6472f\"",
-      "last_modified": "Tue, 01 Dec 2026 05:00:08 GMT"
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649610,
+      "etag": "\"0b19baacdaf6259516a4f2521ad7594a\"",
+      "last_modified": "Mon, 07 Dec 2026 06:00:05 GMT"
     },
     "early-work": {
       "last_checked_at": "2026-06-17T22:53:03+00:00",
@@ -542,8 +542,8 @@
       "etag": "\"djEuMi4wOjE3NjI3ODgxNDkzNjQ=\""
     },
     "drunk-women-solving-crime": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610752,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649610,
       "etag": "\"djEuMi4wOjE3OTYxNzMyMzk0NjE=\"",
       "consecutive_failures": 0
     },
@@ -593,8 +593,8 @@
       "last_modified": "Mon, 06 Jul 2026 12:24:26 GMT"
     },
     "the-richard-herring-show": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610737,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649593,
       "consecutive_failures": 0
     },
     "from-the-fringe": {
@@ -603,8 +603,8 @@
       "consecutive_failures": 0
     },
     "james-acaster": {
-      "last_checked_at": "2026-12-07T02:32:10+00:00",
-      "last_checked_unix": 1796610738,
+      "last_checked_at": "2026-12-07T13:19:45+00:00",
+      "last_checked_unix": 1796649594,
       "consecutive_failures": 0
     },
     "the-andy-parsons-show": {
@@ -638,5 +638,5 @@
       "consecutive_failures": 0
     }
   },
-  "updated_at": "2026-12-07T02:32:10+00:00"
+  "updated_at": "2026-12-07T13:19:45+00:00"
 }

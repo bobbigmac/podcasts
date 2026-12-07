@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-06T11:51:46+00:00`
-- checked_at: `2026-12-06T11:51:46+00:00`
-- etag: `"djEuMi4wOjE3OTY1NTM5NDI5OTQ="`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- etag: `"djEuMi4wOjE3OTY2MTI0Mzk2MzI="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-06T11:51:46+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,30 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "8c3445fda4ff98d8288cff1415636c223c218953",
+      "title": "S17 Ep 937 Vault Mondays: Feeling Old and Our Guest Rick Edwards",
+      "published_at": "2026-12-07T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-937-vault-mondays-feeling-old-and-our-guest-rick-edwa",
+      "description": "In this old show, we chatted about feeling old and irrelevant - and then spoke to our secret guest, Rick Edwards! First posted on 30th November 2021 FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b1536518bb2c8f3b0b05f2f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "38097815",
+      "itunes_duration": "39:41",
+      "speakers": [
+        "Rick Edwards",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "vault",
+        "mondays",
+        "guest",
+        "rick",
+        "edwards"
+      ]
+    },
     {
       "key": "8ca9505a839716eb8475eddc06befef932075bc4",
       "title": "S17 Ep 936 Listener’s Mailbag: Roald Dahl & Celebrity Kids",
@@ -17029,6 +17053,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — S17 Ep 937 Vault Mondays: Feeling Old and Our Guest Rick Edwards — speakers: Rick Edwards, Joe Wilkinson, David Earl
 - 2026-12-04 — S17 Ep 936 Listener’s Mailbag: Roald Dahl & Celebrity Kids — speakers: Listener’s Mailbag, Roald Dahl, Joe Wilkinson, David Earl
 - 2026-12-03 — S17 Ep 935: Joe’s Antigua? Part 2 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl
 - 2026-12-02 — S17 Ep 934: Joe’s Antigua? Part 1 — speakers: Joe’s Antigua, Joe Wilkinson, David Earl

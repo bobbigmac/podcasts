@@ -2,10 +2,10 @@
 
 - slug: `xbox-in-ten-an-xbox-podcast`
 - source: `https://rss.pdrl.fm/4538c2/feeds.libsyn.com/171749/rss/?redirect=false`
-- fetched_at: `2026-11-30T08:17:16+00:00`
-- checked_at: `2026-11-30T08:17:16+00:00`
-- etag: `"00a84f3961cd05e3b6e2f36d2d5f97c5"`
-- last_modified: `Mon, 30 Nov 2026 05:15:12 GMT`
+- fetched_at: `2026-12-07T13:19:45+00:00`
+- checked_at: `2026-12-07T13:19:45+00:00`
+- etag: `"61be5f7b7a461a19d716a655dbe016a8"`
+- last_modified: `Mon, 07 Dec 2026 05:11:14 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://xboxinten.com/",
   "description": "The Xbox In Ten Podcast is your weekly source of Xbox gaming news covered in around 10 minutes. Every Monday, this Xbox podcast covers new game releases, the previous week's Xbox gaming news and we all learn an Xbox related fun fact together.",
   "image_url": "https://static.libsyn.com/p/assets/9/0/3/d/903d3de3a0a357f0/Xbox_in_10_Podcast_-_Design_Project_-_Modfied_2.jpg",
-  "fetched_at": "2026-11-30T08:17:16+00:00",
+  "fetched_at": "2026-12-07T13:19:45+00:00",
   "owners": [
     "Brandon Rosa"
   ],
@@ -27,6 +27,35 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "0464937df7bfb01ffb17691ca5af58bf9cad1bdf",
+      "title": "Activision's New Studio Making The Next Halo Game...Methodical Games - (Xbox In Ten: An Xbox Podcast - Ep. 393)",
+      "published_at": "2026-12-07T05:05:00+00:00",
+      "link": "https://xboxinten.libsyn.com/activisions-new-studio-making-the-next-halo-gamemethodical-games-xbox-in-ten-an-xbox-podcast-ep-393",
+      "description": "Week of: 11-30-2026 Xbox Gaming News, Releases, and A Fun Fact",
+      "image_url": "https://static.libsyn.com/p/assets/4/a/d/2/4ad2ecd0d1a64aaca04421dee9605cbd/393.png",
+      "enclosure_url": "https://traffic.libsyn.com/secure/xboxinten/393.mp3?dest-id=1152644",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "19696096",
+      "itunes_duration": "13:42",
+      "speakers": [
+        "Next Halo Game",
+        "Methodical Games",
+        "Xbox Gaming News",
+        "Fun Fact",
+        "Brandon Rosa"
+      ],
+      "topics": [
+        "activision",
+        "studio",
+        "halo",
+        "game",
+        "methodical",
+        "games",
+        "xbox",
+        "podcast"
+      ]
+    },
     {
       "key": "344d50338bd2adfdfc8555a407d094b3fcac063e",
       "title": "Xbox's Original Plan For Project Helix Details Revealed - (Xbox In Ten: An Xbox Podcast - Ep. 392)",
@@ -9903,6 +9932,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Activision's New Studio Making The Next Halo Game...Methodical Games - (Xbox In Ten: An Xbox Podcast - Ep. 393) — speakers: Next Halo Game, Methodical Games, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-30 — Xbox's Original Plan For Project Helix Details Revealed - (Xbox In Ten: An Xbox Podcast - Ep. 392) — speakers: Helix Details Revealed, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-23 — GTA 6 Makes $3.79 Billion in First-Day Sales - (Xbox In Ten: An Xbox Podcast - Ep. 391) — speakers: Day Sales, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-16 — XBOX Celebrates 25 Years with Announcements & Reveals - (Xbox In Ten: An Xbox Podcast - Ep. 390) — speakers: Brandon Rosa
