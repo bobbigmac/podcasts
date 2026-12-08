@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-05T20:27:50+00:00`
-- checked_at: `2026-12-05T20:27:50+00:00`
-- etag: `"djEuMi4wOjE3OTY0ODY0Mzk0NzU="`
+- fetched_at: `2026-12-08T04:22:02+00:00`
+- checked_at: `2026-12-08T04:22:02+00:00`
+- etag: `"djEuMi4wOjE3OTY2NjEwMzkzODM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-05T20:27:50+00:00",
+  "fetched_at": "2026-12-08T04:22:02+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,27 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "fc4a17e3d7a42d6bf4de66deb98e440dcd942c40",
+      "title": "Take back control, ten years on",
+      "published_at": "2026-12-07T16:30:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/take-back-control-ten-years-on",
+      "description": "\"Take back control\" won the Brexit referendum. Ten years on, few voters feel they got it. Andy Burnham now says his plan for Britain will finally deliver that control, while campaigns to re-run Leave versus Remain are getting louder. Across Europe the left is losing ground: Pedro Sánchez's defeat in Spain leaves just three EU countries with centre-left heads of government, and Marine Le Pen is the favourite for the French presidency next year. So can Labour win back voters who feel the world is out of control, and how? Anoosh Chakelian is joined by Claire Ainsley, Keir Starmer's former director of policy in opposition and author of a new book making waves in Westminster: Control: How We Lost It and How to Take It Back . LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1796659554510-85c1621b-7a14-4be4-8b20-84cf294bec64.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b16d93e4b896e8a9bf61546/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "77274596",
+      "itunes_duration": "32:10",
+      "speakers": [
+        "Andy Burnh",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "control",
+        "year"
+      ]
+    },
     {
       "key": "051e098c62cd619b055ee445de0afbf434ddf1cc",
       "title": "Do we really need a film about Peter Mandelson?",
@@ -33196,6 +33217,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Take back control, ten years on — speakers: Andy Burnh, Anoosh Chakelian, Oli Dugmore
 - 2026-12-05 — Do we really need a film about Peter Mandelson? — speakers: Peter Mandelson, Anoosh Chakelian, Oli Dugmore
 - 2026-12-03 — Will Miatta Fahnbulleh approve Rosebank? — speakers: Will Miatta Fahnbulleh, Miatta Fahnbulleh, Anoosh Chakelian, Oli Dugmore
 - 2026-11-30 — How Britain’s cyber emergency will unfold — speakers: How Britain, Anoosh Chakelian, Oli Dugmore

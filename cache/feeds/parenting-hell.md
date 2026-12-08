@@ -2,9 +2,9 @@
 
 - slug: `parenting-hell`
 - source: `https://feeds.megaphone.fm/GLT9881106244`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- last_modified: `Fri, 04 Dec 2026 08:47:12 GMT`
+- fetched_at: `2026-12-08T04:22:02+00:00`
+- checked_at: `2026-12-08T04:22:02+00:00`
+- last_modified: `Tue, 08 Dec 2026 04:01:32 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://open.spotify.com/show/1Zuurv8AZFWti60lSXiDgz",
   "description": "Parenting... just not as you know it. Join Rob & Josh as they share their tales of parenting woe and chat to celebrity parents about how they're coping, or not coping. Parenting Hell is a Spotify Podcast, video episodes available on Tuesdays and Fridays every week.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/4327d72a-1a7b-11ed-9f8b-4ff495f6a5bd/image/e7b5e70b063b9ec38ffb7ffdbeb89ff0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-08T04:22:02+00:00",
   "owners": [
     "Rob Beckett",
     "Josh Widdicombe"
@@ -115,7 +115,7 @@
       "title": "⚽ This is all Alex Ferguson's fault⚽",
       "published_at": "2026-11-30T16:30:00+00:00",
       "link": null,
-      "description": "This episode we discuss another Manchester Unite capitulation as they get smasehd 4 - 0 by Brentford. Is Xavi Alonso rubbish? Who cares about local derbies? Elsewhere, Jason Wilcox has got a new coat. All this and more... enjoy! If you want to get in touch with the show you can; Email us: footballinghellpodcast@gmail.com And follow us on Instagram and Tiktok: @footballinghell FPL team - ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ join the Footballing / Parenting Hell mini league ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ LEAGUE CODE: 1a5fc7 Leave us a 5* review and subscribe to the podcast please. You know the score by now. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Footballing Hell ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is a Spotify Podcast, new video episodes available everywhere every Monday (don't worry - it's business as usual on Tuesday and Friday with the usual Parenting Hell episodes) A 'Keep It Light Media' Production Sales, advertising, and general enquiries: hello@keepitlightmedia.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "description": "This episode we discuss another Manchester United capitulation as they get smasehd 4 - 0 by Brentford. Is Xavi Alonso rubbish? Who cares about local derbies? Elsewhere, Jason Wilcox has got a new coat. All this and more... enjoy! If you want to get in touch with the show you can; Email us: footballinghellpodcast@gmail.com And follow us on Instagram and Tiktok: @footballinghell FPL team - ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ join the Footballing / Parenting Hell mini league ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ LEAGUE CODE: 1a5fc7 Leave us a 5* review and subscribe to the podcast please. You know the score by now. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Footballing Hell ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is a Spotify Podcast, new video episodes available everywhere every Monday (don't worry - it's business as usual on Tuesday and Friday with the usual Parenting Hell episodes) A 'Keep It Light Media' Production Sales, advertising, and general enquiries: hello@keepitlightmedia.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
       "image_url": null,
       "enclosure_url": "https://traffic.megaphone.fm/GLT9081200209.mp3",
       "enclosure_type": "audio/mpeg",
@@ -123,7 +123,7 @@
       "itunes_duration": "3436",
       "speakers": [
         "Alex Ferguson",
-        "Manchester Unite",
+        "Manchester United",
         "Rob Beckett",
         "Josh Widdicombe"
       ],
@@ -13556,7 +13556,7 @@
 - 2026-12-03 — S13 EP40: That's My Dojo — speakers: My Dojo Fancy, Rob Beckett, Josh Widdicombe
 - 2026-12-01 — ⚽ BREAKING NEWS: Jason Wilcox has been sacked⚽ — speakers: Jason Wilcox, Rob Beckett, Josh Widdicombe
 - 2026-12-01 — S13 EP39: Prohibited Slapstick — speakers: Prohibited Slapstick, Rob Beckett, Josh Widdicombe
-- 2026-11-30 — ⚽ This is all Alex Ferguson's fault⚽ — speakers: Alex Ferguson, Manchester Unite, Rob Beckett, Josh Widdicombe
+- 2026-11-30 — ⚽ This is all Alex Ferguson's fault⚽ — speakers: Alex Ferguson, Manchester United, Rob Beckett, Josh Widdicombe
 - 2026-11-27 — S13 EP38: Grand Theft Auto VI — speakers: Rob Beckett, Josh Widdicombe
 - 2026-11-24 — S13 EP37: Josh gets stuck behind a circus — speakers: Rob Beckett, Josh Widdicombe
 - 2026-11-23 — ⚽ I've always rated Florian Wirtz ⚽ — speakers: Manchester United, Rob Beckett, Josh Widdicombe

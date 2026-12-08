@@ -2,10 +2,10 @@
 
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
-- fetched_at: `2026-11-30T22:31:01+00:00`
-- checked_at: `2026-11-30T22:31:01+00:00`
-- etag: `"11fff8-6617d46b1651b"`
-- last_modified: `Mon, 30 Nov 2026 12:09:05 GMT`
+- fetched_at: `2026-12-08T04:22:02+00:00`
+- checked_at: `2026-12-08T04:22:02+00:00`
+- etag: `"120993-6620f30e5bde3"`
+- last_modified: `Mon, 07 Dec 2026 18:14:04 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://taskmaster.tv/",
   "description": "Introducing Taskmaster: The People’s Podcast, hosted by Series 15's beloved Jenny Eclair alongside Taskmaster aficionado, Jack Bernhardt. Each week, Jenny and Jack take a deep dive into the world of Taskmaster, talking to behind-the-scenes guests, superfans and some of the most beloved Taskmaster characters. This is the official fan podcast from the producers of the BAFTA-winning comedy show. If you want to share your Taskmaster obsession, whether it's talking about your favourite task, what you loved from the latest episode or that you love to whack on a pair of stilts and cosplay as Greg Davies we're all ears. Leave us a message on the Fanswering Machine by sending a voice note on WhatsApp to 07810 025570 or emailing us at fans@taskmaster.tv. Your time starts... NOW!",
   "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
-  "fetched_at": "2026-11-30T22:31:01+00:00",
+  "fetched_at": "2026-12-08T04:22:02+00:00",
   "owners": [
     "Jenny Eclair",
     "Jack Bernhardt"
@@ -28,6 +28,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2957facae49467bfb0cfe6d238554fc9f160060b",
+      "title": "I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "link": "https://taskmaster.tv/",
+      "description": "This week we're paying tribute to Dai Henwood of Taskmaster New Zealand, whom the world tragically lost last month. And it's also a great excuse to discuss the differences between Jeremy and Greg, discuss Bubbah’s unbelievable prize task, unpack Mel and Ray's team dynamics, admire Dai's weirdly beautiful and mesmeric life coaching moment, and point out the pedantry one COULD suggest in the candle flame task, if they wanted (which we don’t). Plus a. lab in St. Louis gets in touch with some Susie Dent level pedantry and another listener writes in to give tangible ways Taskmaster has changed her life in Tokyo. Send all your Taskmaster thoughts to fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/baa6e550-ca62-4630-be9d-1e9edce8f13b.mp3?aw_0_1st.showid=7e4e8d69-05dc-45a1-9d1b-7673e4f3b90e&aw_0_1st.episodeid=baa6e550-ca62-4630-be9d-1e9edce8f13b",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53417763",
+      "itunes_duration": "55:39",
+      "speakers": [
+        "Dai Henwood",
+        "Taskmaster New Zealand",
+        "Jenny Eclair",
+        "Jack Bernhardt"
+      ],
+      "topics": [
+        "genny",
+        "taskmaster",
+        "series"
+      ]
+    },
     {
       "key": "ae4ded9961813a9e595f5769b63317d3680c6ab6",
       "title": "Munya in the Middle - S14, Ep.9",
@@ -5113,6 +5136,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2 — speakers: Dai Henwood, Taskmaster New Zealand, Jenny Eclair, Jack Bernhardt
 - 2026-11-30 — Munya in the Middle - S14, Ep.9 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-11-23 — Fart in a Jar - S8, Ep.1 — speakers: Chloe Petts, Jenny Eclair, Jack Bernhardt
 - 2026-11-16 — *SERIES 22 DEBRIEF WITH CHLOE PETTS* — speakers: Chloe Petts, Jenny Eclair, Jack Bernhardt

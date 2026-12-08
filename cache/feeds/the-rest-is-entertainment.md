@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- last_modified: `Thu, 03 Dec 2026 02:19:53 GMT`
+- fetched_at: `2026-12-08T04:22:02+00:00`
+- checked_at: `2026-12-08T04:22:02+00:00`
+- last_modified: `Tue, 08 Dec 2026 00:15:02 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-08T04:22:02+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -27,6 +27,23 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "b24a16f0a942531ef673f7093a480c231831fa2f",
+      "title": "Who Should Pay to Save the BBC?",
+      "published_at": "2026-12-08T00:05:00+00:00",
+      "link": null,
+      "description": "Should Netflix viewers foot the bill for the BBC? Is the viral game Krillion a copycat of Richard's hard work? The BBC’s charter is up for renewal, and there’s a row brewing over the licence fee - especially the controversial policy that could see streaming subscriptions skyrocket. Can the BBC find a new financial model in time? Internet game Krillion has become a sensation, but seems to have borrowed inspiration from a familiar show. Should formats’ IP be protected? Richard and Marina have a play themselves to decide. On Christmas Day, Octopus Energy is offering up to two hours of free electricity as part of Happy Hours: their reward programme for using a little less when the grid is stressed. If you’re part of Octoplus, you can already join in, if you’re not yet, visit octopus.energy /happy to check if you’re eligible and find out more. Sign up before 20th December to enter. We’re always looking for ways to make your Goalhanger listening experience better, and the best people to tell us how are you, our listeners. It should take around 10 minutes to complete. Click this link Give the gift of The Rest Is Entertainment membership this Christmas. Treat yourself or a fellow fan to bonus episodes, ad-free listening, a members' newsletter, and more. Video Editor: Louis Mealing & Tom McCagherty Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Filmed at ⁠ www.westdigitalstudios.com⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/5b04f2d2-f263-11f1-9c15-e35b3834e414/image/2520b12706a7d18a9764d09b9bc763e2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8873638990.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3209",
+      "speakers": [
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": []
+    },
     {
       "key": "f67491d56993b22f4a71a1d34d8b5228f9a9edc3",
       "title": "Amelia Dimoldenberg: My DMs with Drake & Dumping Chicken Shop Date",
@@ -7488,6 +7505,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Who Should Pay to Save the BBC? — speakers: Richard Osman, Marina Hyde
 - 2026-12-03 — Amelia Dimoldenberg: My DMs with Drake & Dumping Chicken Shop Date — speakers: Amelia Dimoldenberg, Richard Osman, Chicken Sh, Marina Hyde
 - 2026-12-01 — Huw Edwards: Cancelled. — speakers: Gordon Ramsay, Top Gear, Richard Osman, Marina Hyde
 - 2026-11-26 — Dark Reality: The Real-Life Truman Show — speakers: Richard Osman, Marina Hyde
