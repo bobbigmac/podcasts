@@ -2,9 +2,9 @@
 
 - slug: `windbreaker`
 - source: `https://anchor.fm/s/fe088118/podcast/rss`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `W/"488f9-UuIBuVQaH/45EdnFDy9tg7Z9jxY"`
+- fetched_at: `2026-12-08T18:20:42+00:00`
+- checked_at: `2026-12-08T18:20:42+00:00`
+- etag: `W/"48ff3-78gJJpphXAXD9M4rMdV1QWSww+Y"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://secondwindgroup.com/",
   "description": "Windbreaker is Second Wind's premier gaming podcast hosted by Yahtzee Croshaw, Marty Sliva & JM8. Join the trio (and occasional guests) weekly to discuss everything industry wide from current news, to recent releases and wider trends.",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519702/5dec161699d2c450.png",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-08T18:20:42+00:00",
   "owners": [
     "Yahtzee Croshaw",
     "Marty Sliva"
@@ -27,6 +27,28 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "a5ddfeb8ea950167e3213d23bd38fe7a11151553",
+      "title": "Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast",
+      "published_at": "2026-12-08T13:00:01+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/windbreaker/episodes/Why-Isnt-Mobile-Gaming-Taken-Seriously---Windbreaker-Podcast-e3tph9t",
+      "description": "On this week’s episode of Windbreaker, Yahtzee, Marty, and JM8 discuss the highs and lows of mobile gaming. Second Wind is fully independent, employee-owned and fan-funded. Consider supporting us on Patreon for as little as $1/month at patreon.com/SecondWindGroup",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519702/5dec161699d2c450.png",
+      "enclosure_url": "https://traffic.megaphone.fm/APO4575652226.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "70256555",
+      "itunes_duration": "01:12:24",
+      "speakers": [
+        "Yahtzee Croshaw",
+        "Marty Sliva"
+      ],
+      "topics": [
+        "mobile",
+        "gaming",
+        "windbreaker",
+        "podcast"
+      ]
+    },
     {
       "key": "3d13f1d8a33b7ae5396253a144d8e91785f4997f",
       "title": "We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast",
@@ -3455,6 +3477,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Why Isn't Mobile Gaming Taken Seriously? | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva
 - 2026-12-01 — We Forced Yahtzee to Watch the New Resident Evil Movie | Windbreaker Podcast — speakers: Zach Cregger, Yahtzee Croshaw, Marty Sliva
 - 2026-11-24 — Early Stories From Our Time in Grand Theft Auto VI | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva
 - 2026-11-17 — Do Point-and-Click Adventure Games Hold Up? | Windbreaker Podcast — speakers: Yahtzee Croshaw, Marty Sliva

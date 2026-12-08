@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-07T13:19:45+00:00`
-- checked_at: `2026-12-07T13:19:45+00:00`
-- etag: `"0b19baacdaf6259516a4f2521ad7594a"`
-- last_modified: `Mon, 07 Dec 2026 06:00:05 GMT`
+- fetched_at: `2026-12-08T18:20:42+00:00`
+- checked_at: `2026-12-08T18:20:42+00:00`
+- etag: `"c3d502086aef0eee90a75a70114bbbb2"`
+- last_modified: `Tue, 08 Dec 2026 05:00:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-07T13:19:45+00:00",
+  "fetched_at": "2026-12-08T18:20:42+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -982,25 +982,6 @@
       ]
     },
     {
-      "key": "62c715216f3664a10e5e8806774f8f734b4922c0",
-      "title": "One Person Found This Helpful",
-      "published_at": "2025-12-08T05:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0mlsn4p",
-      "description": "Frank & guests Dee Allum, Hasan Al-Habib, Marcus Brigstocke & Bella Hull discuss the most fashionable way to wear a pizza, the most unfashionable way to wear a Tam o’Shanter and the tallest swimming trunks in the world This is the panel game based on what we all sit down and do at least once a day – shop online and leave a review, as an all-star panel celebrate the good, the bad & the baffling Everyone has an online life, and when the great British public put pen to keyboard to leave a review, they almost always write something hilarious. And our all-star panel have to work out just what they were reviewing – and maybe contribute a few reviews of their own... and more... So if you’re the person who went on Trip Advisor to review Ben Nevis as “Very steep and too high”, this show salutes you! This is the second episode of series three of One Person Found This Helpful. To hear more episodes, just search \"One Person Found This Helpful\" on BBC Sounds. Written by Frank Skinner, Catherine Brinkworth, Sarah Dempster, Jason Hazeley, Karl Minns, Katie Sayer & Peter Tellouche Devised by Jason Hazeley and Simon Evans with the producer David Tyler A Pozzitive Production for BBC Radio 4",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0mlsgr4.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "27616000",
-      "itunes_duration": "1726",
-      "speakers": [
-        "Dee Allum",
-        "Hasan Al-Habib"
-      ],
-      "topics": [
-        "person"
-      ]
-    },
-    {
       "key": "686f4b61a41fc0f4c64d509d2ad4e447407a0d7b",
       "title": "John Finnemore's Souvenir Programme: 2025 Special",
       "published_at": "2025-09-15T04:00:00+00:00",
@@ -1079,5 +1060,4 @@
 - 2025-12-29 — Time of the Week — speakers: Week Chloe Slack, Anniversary Special
 - 2025-12-22 — I Don’t Do… with Julian Clary — speakers: Julian Clary
 - 2025-12-15 — David Eagle: See No Eagle — speakers: David Eagle
-- 2025-12-08 — One Person Found This Helpful — speakers: Dee Allum, Hasan Al-Habib
 - 2025-09-15 — John Finnemore's Souvenir Programme: 2025 Special — speakers: John Finnemore

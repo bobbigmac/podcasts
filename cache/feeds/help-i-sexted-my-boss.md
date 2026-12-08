@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RZek5qUXdNems1TURRPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-08T18:20:42+00:00`
+- checked_at: `2026-12-08T18:20:42+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1RZM05EWTVPVE0xT0RZPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-08T18:20:42+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "5dbabb548c4948dd82b14167477e40ceb2821056",
+      "title": "Help There’s Bollocks On My Book | And Jordan’s Living A Lie?!",
+      "published_at": "2026-12-08T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/help-theres-bollocks-on-my-book-and-jordans-living-a-lie",
+      "description": "Jordan North’s childhood is in CRISIS this week as he discovers that a story his mum Wendi has been telling him for years might actually be one big fat LIE. William Hanson is also causing a stir as he declares the humble pig in blanket to be UNBELIEVABLY common. And Producer Ben finds himself in the spotlight after being compared to Jacob Elordi. We’ll let you decide if that’s a compliment... PLUS, one G&diva is bringing back the lost art of drawing a cock and bollocks on a mate’s notebook, much to Jordan’s DELIGHT!! While another can’t seem to keep her hands off her ex-wife. Who said romance was dead?! -- G&Divas! We’re playing a live show at the Gramercy Theatre in Manhattan on Tuesday 30 March 2027. It’s Sexted and the City! For tickets and all the details, go to sextedmyboss.com/live. -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1796665609593-555c5c8e-e301-4734-bbe5-e3d78700c505.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b16db8b8030c8d96b4590e2/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=DKEY4-Mjc1Fji8qn7XnZQH7LOl6lFrnUWwfUXurV-6U",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49405701",
+      "itunes_duration": "51:27",
+      "speakers": [
+        "Jordan North",
+        "William Hanson"
+      ],
+      "topics": [
+        "bollock",
+        "book",
+        "jordan",
+        "living"
+      ]
+    },
     {
       "key": "843de57df849cc7c753a4fa35965ae7b51529f76",
       "title": "Fart and Pee Special | And We’re The New Love Island Hosts?!",
@@ -15575,6 +15597,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Help There’s Bollocks On My Book | And Jordan’s Living A Lie?! — speakers: Jordan North, William Hanson
 - 2026-12-04 — Fart and Pee Special | And We’re The New Love Island Hosts?! — speakers: Jordan North, William Hanson
 - 2026-12-01 — Help I Found Out We’re Related | And Dancing In Downing Street — speakers: Jordan North, William Hanson
 - 2026-11-27 — Posh AND Common Things!? | And Jordan's Judges Pâté! — speakers: William Hanson, Jordan North

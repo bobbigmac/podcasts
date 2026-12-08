@@ -2,10 +2,10 @@
 
 - slug: `page-94-the-private-eye-podcast`
 - source: `https://audioboom.com/channels/5112392.rss`
-- fetched_at: `2026-11-24T23:53:34+00:00`
-- checked_at: `2026-11-24T23:53:34+00:00`
-- etag: `W/"9d7c3bfa9dc561b7bc8b8b1e3a872ab9"`
-- last_modified: `Tue, 24 Nov 2026 14:09:40 GMT`
+- fetched_at: `2026-12-08T18:20:42+00:00`
+- checked_at: `2026-12-08T18:20:42+00:00`
+- etag: `W/"dfef130a5272105ebd66db3b7717cac0"`
+- last_modified: `Tue, 08 Dec 2026 16:43:23 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.private-eye.co.uk",
   "description": "Ian Hislop and Private Eye magazine venture into the world of audio with Page 94, hosted by Andrew Hunter Murray. Available from Private Eye at www.private-eye.co.uk as well as on Apple, YouTube, Spotify, Amazon and many other audio platforms.",
   "image_url": "https://audioboom.com/i/43072560.png",
-  "fetched_at": "2026-11-24T23:53:34+00:00",
+  "fetched_at": "2026-12-08T18:20:42+00:00",
   "owners": [
     "Andrew Hunter Murray",
     "Ian Hislop"
@@ -29,6 +29,30 @@
     "news"
   ],
   "episodes": [
+    {
+      "key": "400351b331ede25a8edc7741619d65517587eb67",
+      "title": "197: The Huang Trousers",
+      "published_at": "2026-12-08T16:42:06+00:00",
+      "link": "https://audioboom.com/posts/8990151",
+      "description": "Andy, Helen, Richard Brooks and Saba Salman discuss Jensen Huang, AKA ‘Boris Jensen’, the tech boss who’s been sharing his chips a bit too widely. Plus Richard’s indispensable guide to the continuing Post Office scandal and Saba’s rundown of the glitzy Rotten Boroughs awards 2026.",
+      "image_url": "https://audioboom.com/i/43988277/s=1400x1400/el=1/rt=fill.png",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990151.mp3?modified=1796748209&sid=5112392&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2393",
+      "speakers": [
+        "Richard Brooks",
+        "Saba Salman",
+        "Jensen Huang",
+        "Boris Jensen",
+        "Andrew Hunter Murray",
+        "Ian Hislop"
+      ],
+      "topics": [
+        "huang",
+        "trousers"
+      ]
+    },
     {
       "key": "3360d7deaf483c36cc0e36c1f6002cdd2af80d04",
       "title": "196: Stephen Miller: The ICE Man Cometh",
@@ -4186,6 +4210,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — 197: The Huang Trousers — speakers: Richard Brooks, Saba Salman, Jensen Huang, Boris Jensen, Andrew Hunter Murray, Ian Hislop
 - 2026-11-24 — 196: Stephen Miller: The ICE Man Cometh — speakers: Stephen Miller, Andrew Hunter Murray, Ian Hislop
 - 2026-11-10 — 195: Branded — speakers: Justine Smith, Russell Brand, Andrew Hunter Murray, Ian Hislop
 - 2026-10-27 — 194: Hot Cheeks and Cheesecake — speakers: Barack Obama, Andrew Hunter Murray, Ian Hislop

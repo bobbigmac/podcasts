@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-05T02:54:27+00:00`
-- checked_at: `2026-12-05T02:54:27+00:00`
-- last_modified: `Fri, 04 Dec 2026 09:50:57 GMT`
+- fetched_at: `2026-12-08T18:20:42+00:00`
+- checked_at: `2026-12-08T18:20:42+00:00`
+- last_modified: `Tue, 08 Dec 2026 11:11:26 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-05T02:54:27+00:00",
+  "fetched_at": "2026-12-08T18:20:42+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -89,12 +89,12 @@
       "title": "Inside JD Vance Country With Rory Stewart",
       "published_at": "2026-11-27T00:05:00+00:00",
       "link": null,
-      "description": "This week, Rory sits down to re-visit his discussion on JD Vance, following his Midterm trip through the factory towns of Ohio to the Appalachian Hills, where JD Vance was raised. He reflects on how these regions shaped the possible future President, what went wrong for the communities there and why it’s more important now than ever to understand Vance’s worldview, motivations and ambitions. You can listen to The Real JD Vance miniseries (recorded in June 2025) by joining the TRIP+ Club at therestispolitics.com . Find the rest of the series below: Episode One Episode Two Episode Three Episode Four Episode Five Episode Six _______________________________________ Executive Producer: Bella Soames Producer: India Dunkley Assistant Producer: Evie Townend Video Editor: Kieron Leslie _______________________________________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "description": "This week, Rory sits down to re-visit his discussion on JD Vance, following his Midterm trip through the factory towns of Ohio to the Appalachian Hills, where JD Vance was raised. He reflects on how these regions shaped the possible future President, what went wrong for the communities there and why it’s more important now than ever to understand Vance’s worldview, motivations and ambitions. You can listen to The Real JD Vance miniseries (recorded in June 2025) by joining the TRIP+ Club at therestispolitics.com . Find the other episodes in this series, and explore our other TRIP+ series, here . _______________________________________ Executive Producer: Bella Soames Producer: India Dunkley Assistant Producer: Evie Townend Video Editor: Kieron Leslie _______________________________________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
       "image_url": "https://megaphone-images.spotifycdn.com/podcasts/007fa478-e9b3-11f1-b2f6-ffe3428430b9/image/5e352fb13098c9290f2f145b562751ef.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5697205698.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "684",
+      "itunes_duration": "819",
       "speakers": [
         "Rory Stewart",
         "JD Vance"
