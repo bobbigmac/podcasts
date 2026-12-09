@@ -2,9 +2,9 @@
 
 - slug: `wolf-owl`
 - source: `https://feeds.megaphone.fm/GLT9487939818`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- last_modified: `Wed, 02 Dec 2026 00:04:12 GMT`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- last_modified: `Tue, 08 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,8 +16,8 @@
   "title": "Wolf & Owl",
   "link": "https://feeds.megaphone.fm/GLT9487939818",
   "description": "Tom Davis and Romesh Ranganathan host the comedy podcast with no format whatsoever. Every Tuesday and Friday, Tom (The Wolf) and Romesh (The Owl) shoot the breeze about parenting, food and whatever is annoying them that week, then tackle your listener problems with advice that’s funny, occasionally useful and never qualified. Contains swearing because it’s really cool. “As shooting the breeze goes, Tom and Romesh are as good as it gets” - Evening Standard For questions or comments please email us at wolfowlpod@gmail.com - we’d love to hear from you. Instagram - @wolfowlpod TikTok - @wolfowlpodcast YouTube - www.youtube.com/WolfandOwlPodcast Merch & Mailing List - https://wolfandowlpod.com/ A Ranga Bee Production in partnership with Platform Media",
-  "image_url": "https://megaphone-images.spotifycdn.com/podcasts/fc5755b2-4830-11ed-b0f6-a3f90ece2954/image/00ccac4f2c3d596a3a023b7724038d3d.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "image_url": "https://megaphone-images.spotifycdn.com/podcasts/fc5755b2-4830-11ed-b0f6-a3f90ece2954/image/34abeb9dff2734eb807ff8c73851b7fa.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [
     "Romesh Ranganathan",
     "Tom Davis"
@@ -27,6 +27,54 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "9d963e980b1eac914a37c3ae3b152df8961487d5",
+      "title": "Bunker Survival, Gym Maintenance And A Rom-Com Roleplay",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "link": null,
+      "description": "What three luxury items would Romesh and Tom take into a bunker? The government wants every household stocked with three days of food and water, so Rom and Tom are suddenly very nervous. Between them they have a gas barbecue, a lot of bottled water, a worrying amount of soup, and one of them is about to buy a wind-up radio. Before the apocalypse, Tom tells a Sam Ryder story from a Christmas film he worked on, Romesh recalls an audition he never expected to get, and the boys have strong views on Mike Tyson doing stand-up. A Ranga Bee Production. Chapters 00:00 Intro 02:08 Race Across the World 03:13 Tom's Sam Ryder story 05:12 Auditioning for a Tom Cruise film 05:47 Mike Tyson's stand-up special 07:30 Casting the rom-com 16:11 Who plays the leading lady? 19:16 \"You look exactly the same\" 22:52 The government's emergency kit advice 26:36 Three luxury items in a bunker 29:40 Colouring books versus the PlayStation 33:55 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/78b531ee-f22b-11f1-98f3-8f9bd9a05440/image/d0f71a418b11de4e78aa4c8b45804952.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/GLT4866084358.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2189",
+      "speakers": [
+        "Bunker Survival",
+        "Gym Maintenance",
+        "Romesh Ranganathan",
+        "Tom Davis"
+      ],
+      "topics": [
+        "bunker",
+        "survival",
+        "maintenance",
+        "roleplay"
+      ]
+    },
+    {
+      "key": "222581856d263f1ea89349e4421bb976950770a5",
+      "title": "Wedding Costs, Stag Do Etiquette And Heartbreak Advice",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "link": null,
+      "description": "Is It Okay To Skip A Friend's Wedding Because You Can't Afford It? Rom and Tom have thoughts on who should pay for the stag or hen do, whether a second wedding gets a second one, and why being honest is easier said than done. Tom also looks back on a wedding in Cyprus that did not go to plan, and the time he moved his own wedding day because of a football testimonial. They give advice to a listener six months on from a breakup, and engage in a bath debate that ends with Tom finding out you can pull the plug out. There is also a haunted mansion invitation, if you're feeling brave... Send your emails to wolfandowlpod@gmail.com A Ranga Bee Production. Chapters: 00:00 Intro 02:25 The boys' bath habits 07:40 Why don't you just pull the plug out? 10:48 Weddings abroad are getting expensive 11:35 Who pays for stag and hen dos? 15:00 A wedding in Cyprus 17:58 The wedding that moved for a testimonial 18:41 Heartbreak six months on 23:37 Is there beauty in heartbreak? 26:38 A haunted mansion invitation 30:02 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/8eeadc54-ed97-11f1-b7e0-27058d891b84/image/b824e1c160af368030a4ff02a8db4cdf.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/GLT4181260298.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1966",
+      "speakers": [
+        "Romesh Ranganathan",
+        "Tom Davis"
+      ],
+      "topics": [
+        "wedding",
+        "cost",
+        "stag",
+        "etiquette",
+        "heartbreak",
+        "advice"
+      ]
+    },
     {
       "key": "6f4faf9e7aca76aa02398b619c31c6cb3e55ffd8",
       "title": "Tour Life, Bono And The Great Bread Debate",
@@ -8105,6 +8153,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-08 — Bunker Survival, Gym Maintenance And A Rom-Com Roleplay — speakers: Bunker Survival, Gym Maintenance, Romesh Ranganathan, Tom Davis
+- 2026-12-04 — Wedding Costs, Stag Do Etiquette And Heartbreak Advice — speakers: Romesh Ranganathan, Tom Davis
 - 2026-12-01 — Tour Life, Bono And The Great Bread Debate — speakers: Romesh Ranganathan, Tom Davis
 - 2026-11-27 — Surprise Parties, Christmas Memories and A Guildford Show — speakers: Guildford Show, Romesh Ranganathan, Tom Davis
 - 2026-11-24 — Inside The Mind Of Romesh, Christmas Catalogue Memories and Why Johnny Vegas Is A Genius — speakers: Tom Made, Romesh Ranganathan, Tom Davis

@@ -45770,6 +45770,28 @@
     ],
     "david-mitchell": [
       {
+        "feed_slug": "external:apple:71ef7733a8cf",
+        "feed_title": "Hugos There Podcast",
+        "source_rss_url": "https://hugospodcast.com/feed/podcast/hugos",
+        "dedupe_key": "f84dc4acf45c8c3e2d4b9b208aef6d0c6e94d2be",
+        "episode_key": "f84dc4acf45c8c3e2d4b9b208aef6d0c6e94d2be",
+        "title": "The Bone Clocks, by David Mitchell, with guest Michael Simms",
+        "published_at": "2026-12-01T13:49:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "What’s this? A normal episode? This time it’s the World Fantasy Award-winner, The Bone Clocks, by David Mitchell, with guest Michael Simms (OldManSimms from the discord). This book isn’t terribly vulnerable to spoilers. In fact, when I was re-reading it, I was enjoying it more because I knew what was going on. 🙂",
+        "audio_url": "https://hugospodcast.com/wp-content/uploads/2026/11/htp-119-the-bone-clocks-by-david-mitchell-with-michael-simms.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/the-bone-clocks-by-david-mitchell-with-guest-michael-simms/id1214652745?i=1000805082503&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "David Mitchell"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:cc24b36acf6c",
         "feed_title": "STAGES with Peter Eyers",
         "source_rss_url": "https://anchor.fm/s/a53b9d2c/podcast/rss",

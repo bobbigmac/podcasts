@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-08T04:22:02+00:00`
-- checked_at: `2026-12-08T04:22:02+00:00`
-- etag: `"djEuMi4wOjE3OTY2OTg4Mzk2MTk="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3ODUyMzk3NzU="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-08T04:22:02+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,27 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "edf514603303cdbc03cfce0e3d346fbecb30407e",
+      "title": "S17 Ep 939: Car Parks, Arguments and Aging",
+      "published_at": "2026-12-09T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-939-car-parks-arguments-and-aging",
+      "description": "For some reason, David’s sat in his car at a Sainsbury’s car park trying to decide if he needs a wee or not. But that doesn’t stop him and Joe recoding today’s pod. And the very varied subjects they discuss include divorces and arguments, swearing in texts, 90’s comedy culture, dealing with becoming an aging comedian and slowing down in life generally. That’s Chatabix for you! FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b15374e211ae0db46a5574c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "48865280",
+      "itunes_duration": "50:54",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "parks",
+        "arguments",
+        "aging"
+      ]
+    },
     {
       "key": "bdd3e7c28827ec27aae6844fc467dfa39b8bc516",
       "title": "S17 Ep 938: Car Podding and Joe at Strictly",
@@ -17072,6 +17093,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — S17 Ep 939: Car Parks, Arguments and Aging — speakers: Joe Wilkinson, David Earl
 - 2026-12-08 — S17 Ep 938: Car Podding and Joe at Strictly — speakers: Joe Wilkinson, David Earl
 - 2026-12-07 — S17 Ep 937 Vault Mondays: Feeling Old and Our Guest Rick Edwards — speakers: Rick Edwards, Joe Wilkinson, David Earl
 - 2026-12-04 — S17 Ep 936 Listener’s Mailbag: Roald Dahl & Celebrity Kids — speakers: Listener’s Mailbag, Roald Dahl, Joe Wilkinson, David Earl

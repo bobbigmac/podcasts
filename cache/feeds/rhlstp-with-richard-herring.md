@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-07T13:19:45+00:00`
-- checked_at: `2026-12-07T13:19:45+00:00`
-- etag: `"djEuMi4wOjE3OTY2MTU4NTkzODI="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3ODg2NTk0NjA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-07T13:19:45+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "22a1bb9f9456cc5e58c160cb09284494ae847cdd",
+      "title": "Brian Blessed (Part 2) - \"Cats!\"",
+      "published_at": "2026-12-09T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "RHLSTP #639 - Cats! - Brian Blessed’s 90th Birthday celebrations continues with Richard playing an even smaller role in the evening than he did in the first half. Brian discusses the financial difficulties that nearly sank the musical Cats and how he bagged the role of Old Deuteronomy, plus his interactions with the director and actresses in the film “The Trojan Women”, his experiences working on Blackadder and find out what his favourite swear word is. Plus what has he learned in his 90 years! An unmissable coup de theatre! Do see him live if you can! SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Photos from David Chandler @davedfb on Instagram Get an exclusive 15% discount on your first Saily data plans! Use code RHLSTP at checkout. Download Saily app or go to https://saily.com/rhlstp Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796401200784-85c17b2c-6392-4d3f-86b7-612d4803015c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b12e83e4bdd874553b1b38f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "23610096",
+      "itunes_duration": "49:11",
+      "speakers": [
+        "Brian Blessed",
+        "Richard Herring"
+      ],
+      "topics": [
+        "brian",
+        "blessed"
+      ]
+    },
     {
       "key": "43aae5097926c173b1307f3fc270c900e7ccbaf8",
       "title": "Peter Baynham (Retro) - \"Invisible Cereal\"",
@@ -24967,6 +24987,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Brian Blessed (Part 2) - "Cats!" — speakers: Brian Blessed, Richard Herring
 - 2026-12-07 — Peter Baynham (Retro) - "Invisible Cereal" — speakers: Peter Baynham, Richard Herring
 - 2026-12-05 — Rich and Ally's Craven Newsround Compilation - "David’s Tiny Sling" — speakers: Richard Herring
 - 2026-12-04 — Meera Syal on Vigilauntie - Book Club — speakers: Meera Syal, Richard Herring

@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `"djEuMi4wOjE3OTYzNTgwMzk0ODk="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3OTAwMzkzOTk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "dfa40f453c07c1931dfa835a4925d3764d997a1d",
+      "title": "JAMES BERTIE • your new chief of clip comedy has arrived (The People Files) #699",
+      "published_at": "2026-12-09T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "Welcome, welcome, welcome to the Distraction Pieces Podcast with Scroobius Pip! This week Pip is joined by the up and coming master of short-form comedy bits JAMES BERTIE ! Having grown up on a diet of little to no TV, it's a wonder that James has absorbed so much comedy of modern and past times. Not only that but he's managed to filter it into something completely his own and gather a very respectable audience in doing so. As Pip mentions in the ep, there are a lot of bits and pieces that you would do very well to have a look at if you haven't already, which will definitely support your listening - or check the ep first and dive in backwards - either way, have fun with James! Loads of behind the scenes goodies for anyone involved in or dipping their toe into this kind of world, which will prove very helpful indeed. PIP'S PATREON PAGE if you're of a supporting nature TIMBERLAKE OLLY MURS TIM BAG SPEECH DEVELOPMENT WEBSTORE PIP TWITCH • (music stuff) PIP INSTAGRAM PIP TWITTER PIP PATREON PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796652258171-9df4f875-b96c-4d0c-a1be-24321192deda.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b16bed875ec06d437ae99c0/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "155911529",
+      "itunes_duration": "1:04:52",
+      "speakers": [
+        "James Bertie"
+      ],
+      "topics": [
+        "james",
+        "bertie",
+        "chief",
+        "clip",
+        "comedy",
+        "people",
+        "files"
+      ]
+    },
     {
       "key": "6b5d85d53fa86e7ca3de0aabf0f2a2800f8f8c48",
       "title": "JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind",
@@ -20127,6 +20151,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — JAMES BERTIE • your new chief of clip comedy has arrived (The People Files) #699 — speakers: James Bertie
 - 2026-12-04 — JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind
 - 2026-12-02 — An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698
 - 2026-11-27 — MICHAEL VENOM PAGE (MMA free agent) • Friday Rewind

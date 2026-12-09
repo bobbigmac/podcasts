@@ -2,9 +2,9 @@
 
 - slug: `drunk-women-solving-crime`
 - source: `https://feeds.acast.com/public/shows/580adc7a-3ec4-4ee1-a811-02ba70ad9aad`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxNzMyMzk0NjE="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3NzgwMzk1OTE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://drunkwomensolvingcrime.komi.io/",
   "description": "Drunk Women Solving Crime is a true crime podcast with a twist...of lime. Join writer/comedian hosts Hannah George and Taylor Glenn as they welcome top guests from comedians to crime writers to test out their drunk detective skills. Each episode sees the boozed up panel tackle personal crime stories, solve true crime cases, and seek justice for your listener crimes. When women sit around and drink we try to solve the world’s problems. So we’re taking back the night and putting our inebriation to good use. You’re welcome. Find us on other platforms here - https://drunkwomensolvingcrime.komi.io/ If you're interested in sponsorship and advertising in Drunk Women Solving Crime, then we'd love to hear from you. Just email sales@audioalways.com and we'll tell you more! Lovehoney are having their biggest Black Friday sale ever, with up to 70% off EVERYTHING! Visit lovehoney.co.uk for your discounted pleasure! Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/611e74f306c05ebf76f40924/1714394817564-619b19c6a973b981f04c69758dac0997.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [
     "Hannah George",
     "Taylor Glenn"
@@ -28,6 +28,28 @@
     "true-crime"
   ],
   "episodes": [
+    {
+      "key": "347b9b60aeed0f9a0b5bc84caea9cb77e5c6ee93",
+      "title": "DWSC LIVE: With Annie McGrath",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "link": "https://shows.acast.com/drunkwomen/episodes/dwsc-live-with-annie-mcgrath",
+      "description": "We're back at The Pleasance with out wonderous guest Annie McGrath who shares an artful way of getting justice, before giving our hosts a hand to solve a case which has been baffling most men for a millennia. We then hear from an audience member who had a birthday they would rather forget - but never can! Come and see Hannah and Taylor LIVE in 2027! Don't miss out on your only chance to see them live in London, on 9th April at The Pleasance Theatre. Tickets and info here ! Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e74f306c05ebf76f40924/1714394817564-619b19c6a973b981f04c69758dac0997.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/drunkwomen/e/6b186b9177818589a198cd85/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "50328833",
+      "itunes_duration": "57:07",
+      "speakers": [
+        "Annie McGrath",
+        "Hannah George",
+        "Taylor Glenn"
+      ],
+      "topics": [
+        "dwsc",
+        "annie",
+        "mcgrath"
+      ]
+    },
     {
       "key": "6e0c1cc1edbba464fd1241c3c8dc345dafd0f462",
       "title": "DWSC LIVE: With Matt Forde",
@@ -11833,6 +11855,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — DWSC LIVE: With Annie McGrath — speakers: Annie McGrath, Hannah George, Taylor Glenn
 - 2026-12-02 — DWSC LIVE: With Matt Forde — speakers: Matt Forde, Hannah George, Taylor Glenn
 - 2026-11-25 — DWSC LIVE: With Drea Valls — speakers: who shared, Hannah George, Taylor Glenn
 - 2026-11-18 — DWSC LIVE: With Mark Steel — speakers: Mark Steel, Hannah George, Taylor Glenn

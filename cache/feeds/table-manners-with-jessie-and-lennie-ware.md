@@ -2,9 +2,9 @@
 
 - slug: `table-manners-with-jessie-and-lennie-ware`
 - source: `https://feeds.acast.com/public/shows/tablemanners`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxNzMyMzk0Njc="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3NzgwMzk2MTA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.acast.com/tablemanners",
   "description": "Jessie Ware hosts a podcast about food, family, and everything in between, with a bit of help from her chef extraordinaire mum Lennie. Each week guests from music, culture and politics drop by for a bite and a bit of a natter.",
   "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1759243684460-725c2b42-a8c7-4e1c-9782-a4e2932242be.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,11 +26,30 @@
   ],
   "episodes": [
     {
+      "key": "06f725ee880b730bee67f96c1ef77503490c1af6",
+      "title": "Jack Lowden",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "link": "https://shows.acast.com/tablemanners/episodes/jack-lowden",
+      "description": "This week we have the talented Jack Lowden popping round for dinner. You may know him as River Cartwright in Slow Horses but he’s now taking on one of the most iconic roles of all time as Mr Darcy in the new adaptation of Pride & Prejudice on Netflix. We chatted about following in Colin Firth’s footsteps, growing up in Scotland, his early days in theatre, his love of horse riding and the very elaborate Traitors-style games he and his friends get up to every New Year! We also heard about his childhood favourites from mince and tatties to macaroni cheese pie sandwiches(!), plus I learn the hard way what ‘strimming’ means…! Such a lovely evening with our new Mr Darcy - thank you Jack. Pride & Prejudice is available to watch now on Netflix. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1796756876539-53da4b29-1c2f-4103-a828-0fb78399aed5.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b1853b655747374e21dc97a/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "51109302",
+      "itunes_duration": "53:14",
+      "speakers": [
+        "Jack Lowden"
+      ],
+      "topics": [
+        "jack",
+        "lowden"
+      ]
+    },
+    {
       "key": "a0a272531a1fd34f471ecdd3e8ae6e19a282b5b9",
       "title": "Suzy Eddie Izzard",
       "published_at": "2026-12-02T01:00:00+00:00",
       "link": "https://shows.acast.com/tablemanners/episodes/suzy-eddie-izzard",
-      "description": "This week we’re joined by the brilliant Suzy Eddie Izzard for lunch! One of the world’s most celebrated comedians, Suzy is an actor, performer and also takes her shows around the world performing in French, German and Spanish - there’s no end to her talents! We chatted about her extraordinary career, from street performing at Covent Garden, to playing Hamlet around the world, growing up in Northern Ireland, and the lovely food memories with her late mum. We also shared some of the stories of our recent humanitarian trips with the incredible UNICEF. This year, I visited schools in Uttar Pradesh, India, to discover how the Dove Self-Esteem project is helping young girls boost their confidence, and Suzy shared stories of her trips from visiting refugee camps around the world and even running 43 marathons in 51 days to raise money for the charity. We’re both incredibly proud to be ambassadors for UNICEF, celebrating the vital work they do around the world. Listen & watch Table Manners here - https://tablemanners.komi.io/ Follow Table Manners on: Instagram - https://www.instagram.com/tablemannerspodcast/ TikTok - https://www.tiktok.com/@tablemannerspodcast Facebook - https://www.facebook.com/tablemannerspodcast YouTube - https://www.youtube.com/@TableMannersPodcast Hosted on Acast. See acast.com/privacy for more information.",
+      "description": "This week we’re joined by the brilliant Suzy Eddie Izzard for lunch! One of the world’s most celebrated comedians, Suzy is an actor, performer and also takes her shows around the world performing in French, German and Spanish - there’s no end to her talents! We chatted about her extraordinary career, from street performing at Covent Garden, to playing Hamlet around the world, growing up in Northern Ireland, the lovely food memories with her late mum, and even running 43 marathons in 51 days to raise money for charity. We also shared some of the stories of our recent humanitarian trips with the incredible UNICEF. This year, I visited schools in Uttar Pradesh, India, to discover how the Dove Self-Esteem project is helping young girls boost their confidence, and Suzy shared stories of her trips from visiting refugee camps around the world too. We’re both incredibly proud to be ambassadors for UNICEF, celebrating the vital work they do around the world. Listen & watch Table Manners here - https://tablemanners.komi.io/ Follow Table Manners on: Instagram - https://www.instagram.com/tablemannerspodcast/ TikTok - https://www.tiktok.com/@tablemannerspodcast Facebook - https://www.facebook.com/tablemannerspodcast YouTube - https://www.youtube.com/@TableMannersPodcast Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1796141276532-a0141f97-202b-4360-99d3-2e5bbb9b87fc.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b0ee1e0fbd4d83703d8d56f/media.mp3",
       "enclosure_type": "audio/mpeg",
@@ -7632,6 +7651,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Jack Lowden — speakers: Jack Lowden
 - 2026-12-02 — Suzy Eddie Izzard — speakers: Suzy Eddie Izzard
 - 2026-11-25 — Mo Gilligan — speakers: Mo Gilligan
 - 2026-11-18 — Celia Imrie — speakers: Celia Imrie

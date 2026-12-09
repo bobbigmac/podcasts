@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-06T02:19:32+00:00`
-- checked_at: `2026-12-06T02:19:32+00:00`
-- etag: `"djEuMi4wOjE3OTY1MTU2NTk0MTg="`
+- fetched_at: `2026-12-09T05:42:06+00:00`
+- checked_at: `2026-12-09T05:42:06+00:00`
+- etag: `"djEuMi4wOjE3OTY3NzQ4NTk0MjM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-06T02:19:32+00:00",
+  "fetched_at": "2026-12-09T05:42:06+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,28 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "619ba1612ea5956972a428075353e8e9e3ca8a9a",
+      "title": "Sheep In, Boards Out, Let’s Go!",
+      "published_at": "2026-12-09T00:07:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/sheep-in-boards-out-lets-go",
+      "description": "After 340 previous episodes of The Socially Distant Sports Bar , a fairly reliable format has emerged. Mike Bubbins, Elis James and Steff Garrero turn up, have a chat, watch some clips and occasionally discuss a documentary. Sometimes somebody has even read a book. But there's one thing that almost guarantees a cracking start to an episode. Mike Bubbins turning up absolutely furious. This week, the source of his anger is a shiny new camera. A camera that Elis and Steff have already been using for four months. A camera that Mike has finally decided to set up. And whose idea was it to get these cameras in the first place? Well, we'll give you three guesses. And it wasn't Elis or Steff. Eventually, things begin to settle down. Until Steff makes an entirely innocent comment about Neath and the whole conversation goes spectacularly off course again. At some point, we even get around to sport. Mike brings in Just Say Yes , Steff returns to Charlie and Max from what's been described as the best show on radio — although Elis and John might have something to say about that — and Elis has a lovely clip featuring former Olympic sprinter Danny Everett . And, because this is Distant Pod, somehow Cilla Black gets involved too. Clips Mike: Just Say Yes https://www.instagram.com/reel/DgDnV7JPP_k/?jplx=MWJsOGsyb2hwM2QwYg== Steff: Charlie and Max Again https://www.facebook.com/share/v/1J8er1tWNj/?mibextid=wwXIfr Elis: Danny Everett https://www.instagram.com/reel/Df0MQonhnYn/?knvt=dGF4eHJvajJ2dG1o https://www.instagram.com/reel/Df2xGg2BvNH/?avpt=Ym1zb3lvM2pncDR0 New cameras. Old grudges. Neath. Olympic sprinters. And Mike Bubbins discovering the consequences of his own decisions. Part 2 will be out on Friday, featuring a glorious trip into the BBC's 1970s golf archives and a book celebrating 150 years of Cardiff Rugby. And if you want the entire episode early and advert-free, including Part 3, subscribe to Distant Pod Bonus Club on Apple Podcasts . Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b16ed8026baed146f894767/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67321103",
+      "itunes_duration": "1:10:07",
+      "speakers": [
+        "Boards Out",
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "sheep",
+        "boards"
+      ]
+    },
     {
       "key": "7aed031cc50571a471619e21258e6f364a12c4d7",
       "title": "What Does Daddy Love? Pint Size",
@@ -16743,6 +16765,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Sheep In, Boards Out, Let’s Go! — speakers: Boards Out, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-06 — What Does Daddy Love? Pint Size — speakers: Pint Size, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-04 — More Bubbins than Bubbins — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-02 — Don’t Worry, Mike’s Had The All Clear — speakers: Elis James, Mike Bubbins, Steff Garrero
