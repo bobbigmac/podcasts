@@ -2,6 +2,29 @@
   "by_speaker": {
     "james-acaster": [
       {
+        "feed_slug": "external:apple:e98148c65d8c",
+        "feed_title": "Off Menu with Ed Gamble and James Acaster",
+        "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
+        "dedupe_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
+        "episode_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
+        "title": "Bill Bailey (Christmas Special)",
+        "published_at": "2026-12-09T04:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Merry Christmas! We’re back for two festive specials of the Off Menu podcast, and this week we welcome British comedy royalty Bill Bailey to the Dream Restaurant. That’s right, we’re back in National Treasure territory. \nSee Bill Bailey live in London’s West End. ‘Bill Bailey: Vaudevillean’ is at the Theatre Royal Haym",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b0436102e1921ea66cdb3ef/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/bill-bailey-christmas-special/id1442950743?i=1000806490071&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster",
+          "Ed Gamble"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:3e536c52b853",
         "feed_title": "My Time Capsule",
         "source_rss_url": "https://feeds.acast.com/public/shows/e524e6f9-e52d-4fde-83a6-236625eaafaa",
@@ -7117,6 +7140,29 @@
       }
     ],
     "ed-gamble": [
+      {
+        "feed_slug": "external:apple:e98148c65d8c",
+        "feed_title": "Off Menu with Ed Gamble and James Acaster",
+        "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
+        "dedupe_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
+        "episode_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
+        "title": "Bill Bailey (Christmas Special)",
+        "published_at": "2026-12-09T04:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Merry Christmas! We’re back for two festive specials of the Off Menu podcast, and this week we welcome British comedy royalty Bill Bailey to the Dream Restaurant. That’s right, we’re back in National Treasure territory. \nSee Bill Bailey live in London’s West End. ‘Bill Bailey: Vaudevillean’ is at the Theatre Royal Haym",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b0436102e1921ea66cdb3ef/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/bill-bailey-christmas-special/id1442950743?i=1000806490071&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster",
+          "Ed Gamble"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
@@ -25036,6 +25082,28 @@
       }
     ],
     "lou-sanders": [
+      {
+        "feed_slug": "external:apple:680432c6a051",
+        "feed_title": "Sh**ged Married Annoyed",
+        "source_rss_url": "https://feeds.megaphone.fm/sma",
+        "dedupe_key": "ec4b7451027a6eb26a6acad92b4ce7cfaa3aa1ab",
+        "episode_key": "ec4b7451027a6eb26a6acad92b4ce7cfaa3aa1ab",
+        "title": "Please Keep Me Anonymous with Lou Sanders",
+        "published_at": "2026-12-09T04:45:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "This week, Chris and Rosie are joined by comedian and writer Lou\nSanders. If you need a healer, or witches night, Lou’s\nyour girl! \n\nRosie isn’t sure about natural swimming ponds, and Chris is thinking\nabout getting a cat. Plus, someone POPS! them an anonymous letter…\n\n Lou has a new comedy special out No Kissing in th",
+        "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR7947197109.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/please-keep-me-anonymous-with-lou-sanders/id1451489585?i=1000806496834&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Lou Sanders"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:8620936bd7b7",
         "feed_title": "Elis James and John Robins",

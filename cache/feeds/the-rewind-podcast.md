@@ -2,9 +2,9 @@
 
 - slug: `the-rewind-podcast`
 - source: `https://anchor.fm/s/fe089f90/podcast/rss`
-- fetched_at: `2026-12-08T18:20:42+00:00`
-- checked_at: `2026-12-08T18:20:42+00:00`
-- etag: `W/"1cf98-tezoBLMw65j7oau39gaJi+7DHLc"`
+- fetched_at: `2026-12-09T20:53:56+00:00`
+- checked_at: `2026-12-09T20:53:56+00:00`
+- etag: `W/"1d7e7-Cyqwi68FgrSJPRb6dPmaVIvb38k"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://secondwindgroup.com/",
   "description": "Welcome to The Rewind, Second Wind's premiere entertainment podcast. Join Darren Mooney, Jack Packard, and Marty Sliva as they chat everything movies and TV.",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519780/72ddaa403b9f2079.png",
-  "fetched_at": "2026-12-08T18:20:42+00:00",
+  "fetched_at": "2026-12-09T20:53:56+00:00",
   "owners": [
     "Darren Mooney",
     "Jack Packard",
@@ -28,6 +28,32 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "c8cc391b8766dc92641760fbb656944fb159bd5d",
+      "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
+      "published_at": "2026-12-09T13:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/sw-the-rewind/episodes/Remembering-Michael-Caine--Catching-Up-on-What-Weve-Been-Watching--The-Rewind-Podcast-e3tslcs",
+      "description": "This week on The Rewind, Jack, Darren, and Marty chat about the remarkable career of Michael Caine, and discuss what they've been watching over the past few weeks. Second Wind is fully independent, employee-owned and fan-funded. Consider supporting us on Patreon for as little as $1/month at ⁠⁠⁠⁠⁠⁠⁠ patreon.com/SecondWindGroup⁠⁠",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519780/72ddaa403b9f2079.png",
+      "enclosure_url": "https://anchor.fm/s/fe089f90/podcast/play/131011420/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F85d12d23-26ee-0475-29f5-ae2ae6272616.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "267918368",
+      "itunes_duration": "03:06:03",
+      "speakers": [
+        "Michael Caine Catching",
+        "Michael Caine",
+        "Darren Mooney",
+        "Jack Packard",
+        "Marty Sliva"
+      ],
+      "topics": [
+        "remembering",
+        "michael",
+        "caine",
+        "rewind",
+        "podcast"
+      ]
+    },
     {
       "key": "2870995c7dd92a60b91ae114c594a4a1b351de91",
       "title": "Temperature Check on Robert Pattinson as James Bond | The Rewind Podcast",
@@ -1497,6 +1523,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast — speakers: Michael Caine Catching, Michael Caine, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-11-18 — Temperature Check on Robert Pattinson as James Bond | The Rewind Podcast — speakers: Robert Pattinson, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-11-04 — Remembering Patrick Stewart + the Wonder of Wildwood | The Rewind Podcast — speakers: Patrick Stewart, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-10-14 — Digger, Carrie, and the Lanterns Finale | The Rewind Podcast — speakers: Tom Cruise, Mike Flanagan, Darren Mooney, Jack Packard, Marty Sliva

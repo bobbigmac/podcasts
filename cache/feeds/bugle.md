@@ -2,9 +2,9 @@
 
 - slug: `bugle`
 - source: `https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYyMjAzNjg3OTc="`
+- fetched_at: `2026-12-09T20:53:56+00:00`
+- checked_at: `2026-12-09T20:53:56+00:00`
+- etag: `"djEuMi4wOjE3OTY4Mjg1NTYxOTk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://thebuglepodcast.com/",
   "description": "Audio Newspaper for a Visual World",
   "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-09T20:53:56+00:00",
   "owners": [
     "Andy Zaltzman"
   ],
@@ -27,6 +27,27 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "76bf2d7d183d7533be4f6df0c47a91f08d2cbb68",
+      "title": "Too Volcanically Unstoppable for our Regular Broadcast!",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "link": "https://shows.acast.com/thebugle/episodes/too-volcanically-unstoppable-for-our-regular-broadcast",
+      "description": "Join us for issue 4400A of The Bugle, the first sub-episode of the 400s since the relaunch! Producer Harry has selected a hand full of clips deemed too spicy, too true, and too volcanically unstoppable for our regular broadcast. From Reaching 400 episodes, the recent Microsoft outage and men complementing their wives to continent wide European strops and an update on Zelensky and the war in Russia. Andy is joined by regular hosts Nish Kumar, Alice Fraser, Hari Kondabolu, Anuvab Pal, Sami Shah, Sara Barron as we go behind the curtain of another Bugle Uncut. Thank you for listening, and we’ll be back next week, and remember you can help us stay alive by donating at thebuglepodcast.com if you liked this why not check out The Bugle's sister podcasts The Gargle and Realms Unknown. 🎧 Support The Bugle! Become a Team Bugle subscriber for bonus episodes, exclusive video editions, and the righteous satisfaction of funding satire: http://thebuglepodcast.com Produced by Chris Skinner, Laura Turner and Harry Gordon. Get Bugle merch, including mugs, Christmas T Shirts and our exclusive 12\" vinyl record NOW! https://www.thebuglepodcast.com/store Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/5e7b777ba085cbe7192b0607/e/6b195b11de06c3145c3eeb14/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "31912437",
+      "itunes_duration": "33:14",
+      "speakers": [
+        "Too Volcanically Unstoppable",
+        "Regular Broadcast",
+        "Andy Zaltzman"
+      ],
+      "topics": [
+        "regular",
+        "broadcast"
+      ]
+    },
     {
       "key": "26dbd30385c7de24f09e798ee88a23e815ec47a2",
       "title": "The Longest Sentence in Bugle History! (400 episodes and still breaking new records)",
@@ -14821,6 +14842,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — Too Volcanically Unstoppable for our Regular Broadcast! — speakers: Too Volcanically Unstoppable, Regular Broadcast, Andy Zaltzman
 - 2026-12-02 — The Longest Sentence in Bugle History! (400 episodes and still breaking new records) — speakers: Bugle History, Andy Zaltzman
 - 2026-11-26 — With Friends like Putin who Needs Enemies? — speakers: Sami Shah, Anuvab Pal, Andy Zaltzman
 - 2026-11-18 — Functioning Planet or Total F*cking Chaos? — speakers: Joining Andy, Sara Barron, Josie Long, Andy Zaltzman

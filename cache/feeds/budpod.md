@@ -2,9 +2,9 @@
 
 - slug: `budpod`
 - source: `https://feeds.acast.com/public/shows/3509b226-d1c6-482f-a3f0-dc31f304a183`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxOTMxNDgyNDQ="`
+- fetched_at: `2026-12-09T20:53:56+00:00`
+- checked_at: `2026-12-09T20:53:56+00:00`
+- etag: `"djEuMi4wOjE3OTY3OTYwOTk0MTU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/budpodofficial/",
   "description": "Top stand ups and all-round great buds Glenn Moore and Pierre Novellie join forces to bring you hilarious conversation and funny little chunks they have found or made.",
   "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-09T20:53:56+00:00",
   "owners": [
     "Phil Wang",
     "Pierre Novellie"
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "b62e6b8b4cbb1cc0e949559881a1b249f92ca6e5",
+      "title": "S2E76 | Shed-Yun",
+      "published_at": "2026-12-09T06:01:00+00:00",
+      "link": "https://shows.acast.com/budpod/episodes/s2e76-shed-yun",
+      "description": "This week the buds discuss IKEA, Christmas presents, 'Toilet Holidays, The Office UK and Michael Caine. Email or Dm us your correspondence to thebudpod@gmail.com or @budpodofficial on Instagram. KOJI! Pierre is on tour in 2027! Get your tickets here - https://www.pierrenovellie.com Vote here for BudPod for this year's Golden Lobes, Listeners' Lobe award! Thank you guys! KOJI Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/budpod/e/6b18a8e519ad8002ab1237e4/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "64270789",
+      "itunes_duration": "44:31",
+      "speakers": [
+        "Michael Cai",
+        "Phil Wang",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "shed"
+      ]
+    },
     {
       "key": "ae2fb69120b5361151fe51085dfe5a6525844204",
       "title": "S2E75 | Angry Knee",
@@ -8326,6 +8346,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-09 — S2E76 | Shed-Yun — speakers: Michael Cai, Phil Wang, Pierre Novellie
 - 2026-12-02 — S2E75 | Angry Knee — speakers: Hooligan Hea, Phil Wang, Pierre Novellie
 - 2026-11-25 — S2E74 | Medicinal Pork — speakers: Phil Wang, Pierre Novellie
 - 2026-11-18 — S2 GeorgePod 2 - Thumping Goof — speakers: Snl UK's Geo, Phil Wang, Pierre Novellie
