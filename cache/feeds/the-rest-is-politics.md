@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- last_modified: `Wed, 09 Dec 2026 05:32:56 GMT`
+- fetched_at: `2026-12-10T09:33:20+00:00`
+- checked_at: `2026-12-10T09:33:20+00:00`
+- last_modified: `Thu, 10 Dec 2026 00:00:15 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-10T09:33:20+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,8 +26,27 @@
   ],
   "episodes": [
     {
+      "key": "5d36806675f61ec8b2f272717d994e252350c7ae",
+      "title": "596. Should We Abolish Private Schools and Can We Prevent AI Catastrophe?",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "link": null,
+      "description": "Can Lucy Powell's education reforms finally fix the UK’s broken education system, or are they tinkering around the edges while leaving the biggest problems untouched? Should we abolish private schools altogether, or is Rory right that state schools should look to schools like Eton for inspiration? As AI capabilities rapidly accelerate and warnings from experts become deafening, is humanity on the brink of losing control of AI to catastrophic ends, and what can we do to prevent this? Join Rory, Alastair, and education journalist and campaigner, Fiona Millar, as they answer all these questions and more in this week’s edition of Question Time. __________ Enjoy Rory and Alastair’s interview with Kaja Kallas by searching ‘Leading’ on Spotify, Apple, or YouTube. Give The Rest Is Politics Plus this Christmas. Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access, a members' newsletter, and more. Annual gifts come with a special edition T-shirt. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Celine Charles Video Editor: Lorcan Moullier, Alice Poole Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/bf682e78-f3cc-11f1-a392-1bf26fe77847/image/bafbea2adf3868ebfac2e448f7b2b69e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT3304237003.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4205",
+      "speakers": [
+        "Lucy Powell"
+      ],
+      "topics": [
+        "schools",
+        "catastrophe"
+      ]
+    },
+    {
       "key": "9f1b6877ce128637278d20d8ec98de158885c7b1",
-      "title": "595. Is This Putin’s Next Target?",
+      "title": "595. Can Europe Fight Putin Without America?",
       "published_at": "2026-12-09T00:00:00+00:00",
       "link": null,
       "description": "As Estonia closes its border with Russia, Zelensky warns of threats to Britain’s financial systems, and Russian sabotage spreads across Europe, are we already at war with Russia? As attacks on Ukraine’s energy infrastructure by Russia ratchet up, can Europe keep the country going as another brutal winter bites? Can Iran and its Gulf neighbours prevent the Middle East from spiralling into an even more dangerous chapter of conflict? Join Rory and Alastair as they answer all these questions and more. __________ Enjoy Rory and Alastair’s interview with Kaja Kallas by searching ‘Leading’ on Spotify, Apple, or YouTube. Join The Rest Is Politics Plus. Start your free trial at therestispolitics.com to unlock exclusive bonus content – including Rory and Alastair’s miniseries – plus ad-free listening, early access to episodes and live show tickets, exclusive newsletters, discounted book prices, and a private chatroom on Discord. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Celine Charles Video Editor: Caroline Kaye, Oli Ortega Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
@@ -38,8 +57,10 @@
       "itunes_duration": "2825",
       "speakers": [],
       "topics": [
+        "europe",
+        "fight",
         "putin",
-        "target"
+        "america"
       ]
     },
     {
@@ -13662,7 +13683,8 @@
 
 ## Episodes (newest first)
 
-- 2026-12-09 — 595. Is This Putin’s Next Target?
+- 2026-12-10 — 596. Should We Abolish Private Schools and Can We Prevent AI Catastrophe? — speakers: Lucy Powell
+- 2026-12-09 — 595. Can Europe Fight Putin Without America?
 - 2026-12-04 — How Do We Fix The Education System? | The Gen Z Story
 - 2026-12-03 — 594. The Burnham Influencer Backlash and the End of Netanyahu? — speakers: Andy Burnham
 - 2026-12-02 — 593. The Return of the Far Right in Spain: Are France and Australia Next?

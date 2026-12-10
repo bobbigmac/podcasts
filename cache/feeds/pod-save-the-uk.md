@@ -2,10 +2,10 @@
 
 - slug: `pod-save-the-uk`
 - source: `https://feeds.megaphone.fm/CROOKEDMEDIAINC1721577053`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- etag: `W/"e2b1962471f99c46298559bb2dd4d4b9"`
-- last_modified: `Thu, 03 Dec 2026 11:02:12 GMT`
+- fetched_at: `2026-12-10T09:33:20+00:00`
+- checked_at: `2026-12-10T09:33:20+00:00`
+- etag: `W/"b97d6e843454f8d4dfe2458d1e68b281"`
+- last_modified: `Thu, 10 Dec 2026 02:04:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://crooked.com/podcast-series/pod-save-the-uk/",
   "description": "Pod Save the UK is your weekly fix of political news, big ideas and a shot of inspiration. Each week hosts, comedian Nish Kumar and journalist Coco Khan are joined by politicians, experts, and famous friends to unpick the latest news, look for solutions, and inspire action. From Crooked Media – the creators of Pod Save America – tune in to new episodes of Pod Save the UK every Thursday wherever you pod.",
   "image_url": "https://audioboom.com/i/43625311/s=1400x1400/el=1/rt=fill.png",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-10T09:33:20+00:00",
   "owners": [
     "Nish Kumar",
     "Coco Khan"
@@ -29,6 +29,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "5112422830539d0e9b01b96894632d3d559b489f",
+      "title": "The Full English: prisons, proper grub, and public service broadcasting",
+      "published_at": "2026-12-10T02:04:00+00:00",
+      "link": "https://audioboom.com/posts/8990945",
+      "description": "This week, the future of the BBC’s funding hangs in the balance as the government considers new measures– universal household levy, or streaming “poll tax”? Nish & Coco discuss the cultural and artistic significance of the public service broadcaster, and what we might miss if it’s gone. Then, with the latest tranche of prisoners released this week under the Sentencing Act’s new measures to prevent overcrowding, we’re joined by the Minister for Prisons, Probation and Reducing Reoffending, Catherine McKinnell. Nish & Coco ask: if early release is addressing the symptom of prison overcrowding, what is the government also doing to tackle the cause? Plus, chef and author Lewis Bassett argues for a new national cuisine and the democratisation of ‘posh’ food amidst alarming statistics around Britain’s ultra-processed diet. There’s also a lot of nostalgia for Turkey twizzlers… USEFUL LINKS Buy Lewis’ book: https://shorturl.at/ImwDL Chefs in Schools: https://chefsinschools.org.uk/ Prison Reform Trust’s statistics on people in prison: https://prisonreformtrust.org.uk/prison-the-facts/people-in-prison/ CHECK OUT THESE DEALS FROM OUR SPONSORS AURA FRAMES: https://auraframes.co.uk/pdp/PSTUK CODE: PSTUK SHOPIFY: https://www.shopify.co.uk BETTERHELP: https://www.betterhelp.com/psuk Pod Save the UK is an Intelligence Squared production for Crooked Media. Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
+      "image_url": "https://audioboom.com/i/43991139/s=1400x1400/el=1/rt=fill.jpg",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990945.mp3?modified=1796858108&sid=5166011&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4525",
+      "speakers": [
+        "Nish Kumar",
+        "Coco Khan"
+      ],
+      "topics": [
+        "english",
+        "prison",
+        "grub",
+        "service",
+        "broadcasting"
+      ]
+    },
     {
       "key": "680b78baa2b6eed85ff59b1c275decc582adbd43",
       "title": "Huw’s hubris, anti-SLAPP laws, and Spain’s far-right victory. Are we doomed to repeat history?",
@@ -679,10 +702,10 @@
       "link": "https://audioboom.com/posts/8914988",
       "description": "This week, as the far-right continues to fan the flames of violence and division, Coco and Nish are joined by Hasan Piker: Twitch streamer, influencer, and left-wing political commentator who was recently blocked from entering the UK. They dig into what makes him “not conducive to the public good”, and why it’s important to speak the truth–however that comes across. They also talk about political allegiances, the future of progressive politics, and the worrying rise of far-right MAGA movements across the world. Does a Labour government have the answer? GUESTS Hasan Piker CHECK OUT THESE DEALS FROM OUR SPONSORS AURA FRAMES: https://www.auraframes.co.uk Code: PSTUK WISE: https://www.wise.com BT: Search ‘Why BT’ to find out more. Pod Save the UK is an Intelligence Squared production for Crooked Media. Get in touch - contact us via email: podsavetheuk@crooked.com Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43691359/s=1400x1400/el=1/rt=fill.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8914988.mp3?modified=1781189525&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8914988.mp3?modified=1796706284&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3858",
+      "itunes_duration": "3606",
       "speakers": [
         "Hasan Piker",
         "Nish Kumar",
@@ -4519,6 +4542,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — The Full English: prisons, proper grub, and public service broadcasting — speakers: Nish Kumar, Coco Khan
 - 2026-12-03 — Huw’s hubris, anti-SLAPP laws, and Spain’s far-right victory. Are we doomed to repeat history? — speakers: Nish Kumar, Coco Khan
 - 2026-11-26 — The Timms Review and TikTok troublemakers…Plus: who’s making a killing from war? w/ Andrew Feinstein — speakers: Andrew Feinstein, Nish Kumar, Coco Khan
 - 2026-11-19 — “It’s a goldrush of bullsh!t”: truth and lies w/ Oobah Butler. Plus, scaling the ‘Preston Model’ — speakers: Oobah Butler, Alan Milburn, Nish Kumar, Coco Khan

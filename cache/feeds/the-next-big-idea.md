@@ -2,9 +2,9 @@
 
 - slug: `the-next-big-idea`
 - source: `https://feeds.megaphone.fm/LI1683199352`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- last_modified: `Thu, 03 Dec 2026 10:30:00 GMT`
+- fetched_at: `2026-12-10T09:33:20+00:00`
+- checked_at: `2026-12-10T09:33:20+00:00`
+- last_modified: `Mon, 07 Dec 2026 10:30:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://nextbigideaclub.com/",
   "description": "The Next Big Idea is a weekly series of in-depth interviews with the world’s leading thinkers. Join hosts Rufus Griscom and Caleb Bissinger — along with our curators, Malcolm Gladwell, Adam Grant, Susan Cain, and Daniel Pink — for conversations that might just change the way you see the world. New episodes every Monday and Thursday. For ad inquiries, please reach out to: Network+NBI@yapmedia.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/a6ab495a-883e-11ec-8c25-c7992afe5f38/image/09bc0267e5751affd95e56450e5e5d5b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-10T09:33:20+00:00",
   "owners": [
     "Rufus Griscom",
     "Caleb Bissinger"
@@ -27,6 +27,28 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "6393730a31c394285e6641da20121e44a79dc91f",
+      "title": "Why You Should Do an Annual Life Review",
+      "published_at": "2026-12-07T10:30:00+00:00",
+      "link": null,
+      "description": "For nearly 20 years, Tiago Forte has carved out time each year to look back, take stock, and plan what comes next. He writes honestly about his disappointments, asks himself uncomfortable questions like \"Who do I envy?\", and charts the things that excite him most about the future. Now he's turned that private ritual into a system anyone can follow, including our guest host, Michael Kovnat. Tiago's new book, Life in Perspective: The Art and Power of the Annual Life Review , is out now. 🎥 The Next Big Idea is on YouTube! You can find our episodes ⁠here⁠ . 📱 Follow Rufus on ⁠LinkedIn⁠ , subscribe to our ⁠Substack⁠ , or send us an email at ⁠podcast@nextbigideaclub.com⁠ . 🤝 Support us by supporting our sponsors: Airwallex — Automate how your company receives, spends, and manages money. Get started at airwallex.com/goglobal Granola — If meetings are eating up your day, Granola is a no-brainer. You can try it totally free for three months — just head to granola.ai/idea Northwest Registered Agent — Don't pay hundreds or thousands of dollars for what you can get from Northwest for free. Start using free resources to build something amazing at northwestregisteredagent.com/NBIFree",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/YAP5307098752.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3785",
+      "speakers": [
+        "Tiago Forte",
+        "Rufus Griscom",
+        "Caleb Bissinger"
+      ],
+      "topics": [
+        "annual",
+        "life",
+        "review"
+      ]
+    },
     {
       "key": "489053df443d6c7502099e5accb106122c081cce",
       "title": "Flash Briefing: Dario Calls for an AI Slowdown, Elon Gets a Million Satellites and a New Pill May Reverse Aging",
@@ -8930,6 +8952,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-07 — Why You Should Do an Annual Life Review — speakers: Tiago Forte, Rufus Griscom, Caleb Bissinger
 - 2026-12-03 — Flash Briefing: Dario Calls for an AI Slowdown, Elon Gets a Million Satellites and a New Pill May Reverse Aging — speakers: Flash Briefing, Dario Calls, Rufus Griscom, Caleb Bissinger
 - 2026-11-30 — Best Of: Accomplish Your Goals Without Burning Out — speakers: Burning Out What, Rufus Griscom, Caleb Bissinger
 - 2026-11-26 — Best Of: The Art and Science of Feeling Alive — speakers: Daniel Coyle, Rufus Griscom, Caleb Bissinger

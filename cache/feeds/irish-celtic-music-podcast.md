@@ -2,10 +2,10 @@
 
 - slug: `irish-celtic-music-podcast`
 - source: `http://bellobard.libsyn.com/rss`
-- fetched_at: `2026-12-04T20:48:25+00:00`
-- checked_at: `2026-12-04T20:48:25+00:00`
-- etag: `"0a2ea8a81e9a2253cd8e5288849c690a"`
-- last_modified: `Fri, 04 Dec 2026 15:52:54 GMT`
+- fetched_at: `2026-12-10T09:33:20+00:00`
+- checked_at: `2026-12-10T09:33:20+00:00`
+- etag: `"b730c7bbd3b31d147369d4da6b9612ae"`
+- last_modified: `Thu, 10 Dec 2026 08:37:56 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://celticmusicpodcast.com",
   "description": "If you love Celtic music, then welcome to Irish & Celtic Music Podcast. Each week, you'll receive an hour-long award-winning Celtic radio show featuring some of the best independent Irish & Celtic music, and all 100% FREE! It is one of the top music podcasts on iTunes and receives over 10,000 downloads of each show each and every week. You can subscribe to have it automatically download through your favorite podcast player. Did I mention, it was FREE? All songs are used with permission of the artists and copyrights holders.",
   "image_url": "https://static.libsyn.com/p/assets/5/4/b/a/54ba288a757b7f70e55e3c100dce7605/ICMP-iTunes-1400-20221011-nlx81b37rd.jpg",
-  "fetched_at": "2026-12-04T20:48:25+00:00",
+  "fetched_at": "2026-12-10T09:33:20+00:00",
   "owners": [
     "Marc Gunn"
   ],
@@ -27,6 +27,31 @@
     "music"
   ],
   "episodes": [
+    {
+      "key": "b92c0936ddbccaf1680acc39f16e11dfd472fae2",
+      "title": "Isle of Man Interview w/ Ruth Keggin & Rachel Hair #785",
+      "published_at": "2026-12-10T08:30:00+00:00",
+      "link": "https://celticmusicpodcast.com/isle-of-man-interview-w-ruth-keggin-rachel-hair-785",
+      "description": "In 2024, I led a Celtic Invasion of the Isle of Man. It was a brilliant visit to one of the lesser known of the seven Celtic nations. Fortunately, we had some musical guides. Ruth Keggin and Rachel Hair joined us for a concert and stories. Today, you get to step into the living room and hear this concert. It's the Irish & Celtic Music Podcast #784. -- Subscribe now at CelticMusicPodcast.com ! GET CELTIC MUSIC NEWS IN YOUR INBOX The Celtic Music Magazine is a quick and easy way to plug yourself into more great Celtic culture. Enjoy seven weekly news items with what's happening with Celtic music and culture online. Subscribe now and get 34 Celtic MP3s for Free . THIS WEEK IN CELTIC MUSIC Find out more about Ruth Keggin . Learn more about Rachel Hair . Support for this program comes from International speaker, Joseph Dumond, teaching the ancient roots of the Gaelic people. Learn more about their origins at Sightedmoon.com Support for this program comes from John Sharkey White, II. Support for this program comes from Cascadia Cross Border Law Group, Creating Transparent Borders for more than twenty five years, serving Alaska and the world. Find out more at www.CascadiaLawAlaska.com Support for this program comes from Dr. Annie Lorkowski of Centennial Animal Hospital in Corona, California. Support for this program comes from Hank Woodward. The Irish & Celtic Music Podcast was produced by Marc Gunn, The Celtfather and our Patrons on Patreon. The show was edited by Mitchell Petersen with Graphics by Miranda Nelson Designs . Visit our website to follow the show. You'll find links to all of the artists played in this episode. Todd Wiley is the editor of the Celtic Music Magazine. Subscribe to get 34 Celtic MP3s for Free. Plus, you'll get 7 weekly news items about what's happening with Celtic music and culture online. Best of all, you will connect with your Celtic heritage. Please tell one friend about this podcast. Word of mouth is the absolute best way to support any creative endeavor. Promote Celtic culture through music at http://celticmusicpodcast.com/ . WELCOME THE IRISH & CELTIC MUSIC PODCAST * Helping you celebrate Celtic culture through music. I am Marc Gunn. I'm a Celtic songwriter and musician and also host of Pub Songs & Stories, your backstage pass to Celtic songwriters and the stories they'd only tell you after a few pints. Every artist on this show is an independent voice, sharing their music from a kitchen, a studio, or a little stage near you. When a song or a tune moves you, tell them. Send an email and say you're listening to the Irish & Celtic Music Podcast. A few kind words can fuel a musician all season long. This is more than a radio show. It's a gathering of people who love Celtic music and culture, and like any good gathering, it thrives when everyone brings something. Support the musicians you love. Buy a CD, an Album Pin, a shirt, or a digital download. Or join their community on Patreon. You can find a link to all of the artists in the shownotes, along with show times, when you visit our website at celticmusicpodcast.com . CELTIC CHRISTMAS MUSIC It's not too early for Celtic Christmas. The Celtic Christmas Music podcast is back for a brand-new season. The first all-new episode is a holiday interview with Kinnfolk, where you'll hear their music and their story, straight from them. And there's plenty more to come. Every episode brings Christmas music from Celtic musicians, to carry you through the season. Find Celtic Christmas Music wherever you get your podcasts, or visit celticchristmaspodcast.com. Subscribe today , so each new episode lands in your player the moment it's released. CELTIC PODFEST AND NERDY ARTS MARKET Picture this. It's a winter afternoon in Avondale Estates, Georgia. There's a fiddle in the air, a pint in your hand, and a table of wonderfully nerdy art right in front of you. That's Celtic PodFest and Nerdy Arts Market, back for its second year at The Lost Druid Brewery this February. Live music from The BorderCollies, Olivia Bradley, May Will Bloom, and yours truly, Marc Gunn, The Celtfather. Bring a friend. Bring your kilt, your cosplay, or just your curiosity. Celtic PodFest and Nerdy Arts Market. Find your tribe at the brewery. Get all the details at celticmusic.org THANK YOU PATRONS OF THE PODCAST! Every episode of the Irish & Celtic Music Podcast is made possible by our patrons. Your pledge pays the audio engineer who makes each show sound its best, and the graphic designer behind our artwork. It supports the time I spend finding, listening to, and sharing this music. And it helps me promote the podcast, so more people can discover independent Celtic artists from around the world. The holiday season is a hard time for this. Budgets get tight, calendars fill up, and patronage tends to dip just when everyone is busiest. I understand that completely. If you are already a patron, thank you. Your steady support is what keeps these shows coming through the slower months, and I am grateful for every single one of you. Here is some of what patrons enjoy. You can download the Emerald Wave field guide, 2026 edition, a free guide to the best new Celtic songs and tunes of the year, with the stories of the artists behind them. It is perfect reading for a cold winter evening with the music playing, and it is our way of saying thank you for keeping independent Celtic music on the air. You also get a place in a friendly community of fellow Celtic music lovers who enjoy discovering new bands as much as you do. Every pledge, large or small, helps me keep the music flowing into the new year. When the days are short and the schedule is full, your support means the next show is already on its way. That community has a home, and it is called SongHenge. Thanks to our Celtic Legends: Alan Schindler, Brian McReynolds, Bruce, Dan mcDade, Daniel Ide, Dave and Rosie Donnelly, Fuzzy, Gerald F Boyle, Jeff Adelsberger, Kelly Garrod, Lynda MacNeil, Margreta Silverstone, Marti Meyers, Mike Schock, Miranda Nelson, Rick Boyce, Round Rock Image Creators, Shawn Cali HERE IS YOUR THREE STEP PLAN TO SUPPORT THE PODCAST Go to our Patreon page. Decide how much you want to pledge every month, $4, $12, $30. Keep listening to the Irish & Celtic Music Podcast to celebrate Celtic culture through music. You can become a generous Patron of the Podcast on Patreon at SongHenge.com . TRAVEL WITH CELTIC INVASION VACATIONS Every year, I take a small group of Celtic music fans on the relaxing adventure of a lifetime. We don't see everything. Instead, we stay in one area. We get to know the region through its culture, history, and legends. You can join us with an auditory and visual adventure through podcasts and videos. In 2027, we're hiking the Isle of Skye. Head on over to http://celticinvasion.com/ . #celticmusic #irishmusic #celticmusicpodcast I WANT YOUR FEEDBACK What are you doing today while listening to the podcast? Send me a photo. If you're in a Celtic band, send me an audio recording of you performing live. Just audio. I'll use it in a podcast episode later this year. Email me at follow@bestcelticmusic.",
+      "image_url": "https://static.libsyn.com/p/assets/a/7/7/0/a7700400dfd549ada04421dee9605cbd/785-Ruth_Keggin__Rachel_Hair_Live_with_Songs__Stories-1400.jpg",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/bellobard/IrishCelticMusic-785.mp3?dest-id=17757",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "90907710",
+      "itunes_duration": "01:34:42",
+      "speakers": [
+        "Ruth Keggin",
+        "Rachel Hair",
+        "Celtic Invasion",
+        "Marc Gunn"
+      ],
+      "topics": [
+        "isle",
+        "ruth",
+        "keggin",
+        "rachel",
+        "hair"
+      ]
+    },
     {
       "key": "3f11f507cd5b1c2b60836f8e26814ff0ec2904b7",
       "title": "Welcome the Winter Sun #784",
@@ -16793,6 +16818,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Isle of Man Interview w/ Ruth Keggin & Rachel Hair #785 — speakers: Ruth Keggin, Rachel Hair, Celtic Invasion, Marc Gunn
 - 2026-11-26 — Welcome the Winter Sun #784 — speakers: Winter Sun, Great Ocean, Marc Gunn
 - 2026-11-19 — Shadowfax Along the North Strand #783 — speakers: Hannah Rarity, Marc Gunn
 - 2026-11-12 — Tan & Sober Gentlemen Interview #782 — speakers: Marc Gunn

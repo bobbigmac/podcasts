@@ -2,9 +2,9 @@
 
 - slug: `button-boys`
 - source: `https://feeds.megaphone.fm/buttonboys`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- last_modified: `Thu, 03 Dec 2026 00:09:22 GMT`
+- fetched_at: `2026-12-10T09:33:20+00:00`
+- checked_at: `2026-12-10T09:33:20+00:00`
+- last_modified: `Thu, 10 Dec 2026 00:08:39 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,8 +16,8 @@
   "title": "Button Boys",
   "link": "https://www.instagram.com/buttonboyspod",
   "description": "Friends, comedians and avid gamers Glenn Moore, Sarah Keyworth and Pierre Novellie sit down each week to discuss gaming. Button Boys offers unheard of recommendations, their worst gripes, nostalgia and much more in each episode plus bonus content for their dedicated Patreon supporters. If you love gaming and comedy you've come to the right place.",
-  "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched_at": "2026-12-10T09:33:20+00:00",
   "owners": [
     "Glenn Moore",
     "Sarah Keyworth",
@@ -30,11 +30,33 @@
   ],
   "episodes": [
     {
+      "key": "a95dbfe8034e19bf65e664961adcb745719bafd5",
+      "title": "Friends With Benefits: The Games We Loved But Never Owned",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "link": null,
+      "description": "It's another nostalgia episode here at Button Boys HQ as we turn our attention to games we could only dream of owning. Friends, neighbours, even cousins would have the latest and greatest, and the precious few hours you got to spend with those games made them all the sweeter. We've got Nintendo classics, age-inappropriate dungeons, Mormon family games and so much more for you this week. But before that, Sarah and Glenn have been sinking their teeth into GTA VI and have so much to say about their first week of living in Leonida. If you're expecting heavy criticism and negativity, you're looking in the wrong place as they regale us with tales of their crime-ridden adventures. Also Pierre's been playing a game but nobody seems to care much. To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Games Mentioned in this week's episode: Grand Theft Auto VI Grand Theft Auto III Cyberpunk 2077 DOOM Grand Theft Auto: Vice City Red Dead Redemption 2 Call of Duty: Modern Warfare 4 GoldenEye 007 Mario Kart 64 Quake II Unreal Tournament Super Smash Bros. Kingdom Hearts Dungeon Keeper Theme Park World Crash Bandicoot Age of Empires Command & Conquer ESPN International Track & Field Commandos: Behind Enemy Lines Tenchu: Stealth Assassins Army Men Total Annihilation Medal of Honor Guitar Hero SingStar Rock Band Heavy Rain Produced and edited by Ben Drayton TEST AFTER Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR8020414132.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3041",
+      "speakers": [
+        "Glenn Moore",
+        "Sarah Keyworth",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "friend",
+        "benefit",
+        "games"
+      ]
+    },
+    {
       "key": "a35af46fe016e8b83918e7f1d2f4b9e0a5006861",
       "title": "The Rest Is Still Unwritten: Emergent Gameplay",
       "published_at": "2026-12-03T00:00:00+00:00",
       "link": null,
-      "description": "Welcome back for the first episode in the new Button Boys studio, painstakingly handcrafted and bereft of any awards to fill its vast trophy cabinets. This week the Boys go off script as they tackle the unpredictable topic of emergent gameplay. For those of you not up on the lingo, this is when multiple game mechanics come together to create experiences never envisaged by the game's authors. We've cult-like experiences in the wilderness, mass chassis graveyards on the frontline and turncoat stalkers haunting your every move. What more could you expect? But before that, we catch up with what they've been playing. Sarah's been going hard on the House House back catalogue and flopping their way through a cooperative classic, Pierre's been laying siege with his infernal contraptions and Glenn's been collecting cards in his latest detective puzzler. Thank you all so much for supporting the podcast since its inception. We're fully independent and thanks to you, our listeners and watchers, we have, like a failed failson, finally moved out of the shed at the bottom of the garden. If you have any suggestion for decorations for the new studio, please let us know via our Discord! To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Games Mentioned in this week's episode: Untitled Goose Game Big Walk Bloodborne Human: Fall Flat Baby Steps Overcooked! Hell Let Loose Angry Birds Unpacking Gears of War: E-Day Phantom Blade Zero Black Myth: Wukong Onimusha Dark Souls The Legend of Zelda: Ocarina of Time Hillthorn Blue Prince The Séance of Blake Manor Disco Elysium SOCOM U.S. Navy SEALs The Elder Scrolls V: Skyrim Kingdom Come: Deliverance Dragon's Dogma Crimson Desert Kingdom Come: Deliverance II Fallout 4 Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "description": "Welcome back for the first episode in the new Button Boys studio, painstakingly handcrafted and bereft of any awards to fill its vast trophy cabinets. This week the Boys go off script as they tackle the unpredictable topic of emergent gameplay. For those of you not up on the lingo, this is when multiple game mechanics come together to create experiences never envisaged by the game's authors. We've cult-like experiences in the wilderness, mass chassis graveyards on the frontline and turncoat stalkers haunting your every move. What more could you expect? But before that, we catch up with what they've been playing. Sarah's been going hard on the House House back catalogue and flopping their way through a cooperative classic, Pierre's been laying siege with his infernal contraptions and Glenn's been collecting cards in his latest detective puzzler. Link to Fallout 4 stalker article on Kotaku - https://kotaku.com/the-fallout-4-survival-permadeath-run-that-turned-prest-1776289180 Thank you all so much for supporting the podcast since its inception. We're fully independent and thanks to you, our listeners and watchers, we have, like a failed failson, finally moved out of the shed at the bottom of the garden. If you have any suggestion for decorations for the new studio, please let us know via our Discord! To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Games Mentioned in this week's episode: Untitled Goose Game Big Walk Bloodborne Human: Fall Flat Baby Steps Overcooked! Hell Let Loose Angry Birds Unpacking Gears of War: E-Day Phantom Blade Zero Black Myth: Wukong Onimusha Dark Souls The Legend of Zelda: Ocarina of Time Hillthorn Blue Prince The Séance of Blake Manor Disco Elysium SOCOM U.S. Navy SEALs The Elder Scrolls V: Skyrim Kingdom Come: Deliverance Dragon's Dogma Crimson Desert Kingdom Come: Deliverance II Fallout 4 Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
       "image_url": null,
       "enclosure_url": "https://traffic.megaphone.fm/NSR8618911791.mp3",
       "enclosure_type": "audio/mpeg",
@@ -1486,7 +1508,7 @@
       "enclosure_url": "https://traffic.megaphone.fm/NSR7969896360.mp3?updated=1758760104",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3207",
+      "itunes_duration": "2701",
       "speakers": [
         "Button Boys",
         "Glenn Moore",
@@ -1509,7 +1531,7 @@
       "enclosure_url": "https://traffic.megaphone.fm/NSR5413578404.mp3?updated=1758153283",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3906",
+      "itunes_duration": "3384",
       "speakers": [
         "Hype Train",
         "Glenn Moore",
@@ -1533,7 +1555,7 @@
       "enclosure_url": "https://traffic.megaphone.fm/NSR5995595234.mp3?updated=1757540605",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3469",
+      "itunes_duration": "3309",
       "speakers": [
         "Imposed Rules",
         "Mistake Another",
@@ -1559,7 +1581,7 @@
       "enclosure_url": "https://traffic.megaphone.fm/NSR5328165975.mp3?updated=1757540995",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "4040",
+      "itunes_duration": "3881",
       "speakers": [
         "Autumn Edition Dear Button",
         "Boys Listeners",
@@ -1647,7 +1669,7 @@
       "published_at": "2025-08-07T12:29:00+00:00",
       "link": null,
       "description": "This week the Button Boys will be visited by ghosts of video games past as they confess the games that they gave up on but never forgot. The itches that were never scratched. The ones they left behind... They'll also be planning the launch of their first game under the Button Boys label, and Glenn has perhaps the smallest gripe that has ever been grippen. You can find the video of each week's podcast on ⁠⁠⁠YouTube⁠⁠⁠ . Follow along with the Button Boys on ⁠⁠⁠Instagram⁠⁠⁠ or ⁠⁠⁠TikTok⁠⁠⁠ for highlights, behind the scenes and future podcast announcements. Don't forget to join our Discord server through Patreon and head over to our Hidden Cache episode to catch up with the Boys' Dark Souls progress and hear more gripes and recommendations! Games Mentioned in this week's episode: Dark Souls James Bond: First Light Call of Duty: Warzone Unpacking Star Wars: Jedi Survivor Stasis: Bone Totem Katamari Damacy Wallace and Gromit: Project Zoo Spyro the Dragon Kelly Slater's Pro Surfer Getting Over It with Bennet Foddy Baby Steps QWOP Steel Division Crusader Kings South Park Garfield Dizzy Shinobi Golden Axe Streets of Rage Subnautica Metroid Prime Sekiro Famous Five: Treasure Island Discworld Matrix Awakens A Bug's Life Muppets Inside Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/55cdbc04-7311-11f0-a7bf-d3abb823d716/image/9329758ccf22958d28056453864d313e.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/55cdbc04-7311-11f0-a7bf-d3abb823d716/image/9329758ccf22958d28056453864d313e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/NSR5401133256.mp3?updated=1754521467",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -1735,6 +1757,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Friends With Benefits: The Games We Loved But Never Owned — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-03 — The Rest Is Still Unwritten: Emergent Gameplay — speakers: Emergent Gameplay Welcome, Button Boys, Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-11-26 — Gameception: Minigames, Maxi Distractions — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-11-19 — Grand Theft Auto: A Button Boys Special — speakers: Grand Theft Auto, Glenn Moore, Sarah Keyworth, Pierre Novellie
