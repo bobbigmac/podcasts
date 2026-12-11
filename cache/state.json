@@ -18,9 +18,9 @@
       "last_modified": "Mon, 07 Dec 2026 18:14:04 GMT"
     },
     "parenting-hell": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968287,
-      "last_modified": "Thu, 10 Dec 2026 11:24:22 GMT"
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031602,
+      "last_modified": "Fri, 11 Dec 2026 12:48:08 GMT"
     },
     "films-to-be-buried-with": {
       "last_checked_at": "2026-08-19T07:05:07+00:00",
@@ -94,9 +94,9 @@
       "etag": "\"djEuMi4wOjE3OTM2NTEwMDc1NzE=\""
     },
     "help-i-sexted-my-boss": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968292,
-      "etag": "\"ZGpFdU1pNHdPakUzT1RZNU1qQTNOVFEyTmpjPTo6c2F4ZXNz\"",
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031604,
+      "etag": "\"ZGpFdU1pNHdPakUzT1RZNU5qZzROREF4TVRnPTo6c2F4ZXNz\"",
       "consecutive_failures": 0
     },
     "have-a-word": {
@@ -140,10 +140,10 @@
       "etag": "\"djEuMi4wOjE3OTY2MTI2MTkzMDE=\""
     },
     "friday-night-comedy": {
-      "last_checked_at": "2026-12-04T20:48:25+00:00",
-      "last_checked_unix": 1796417316,
-      "etag": "\"405aae1468b45c62d9d8b95f37179e76\"",
-      "last_modified": "Fri, 04 Dec 2026 19:00:11 GMT"
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031605,
+      "etag": "\"13c61409b50e6fda1b4008fa59e4e14d\"",
+      "last_modified": "Fri, 11 Dec 2026 19:00:08 GMT"
     },
     "adventure-is-nigh": {
       "last_checked_at": "2026-06-17T22:53:03+00:00",
@@ -157,8 +157,8 @@
       "last_modified": "Mon, 16 Nov 2026 15:01:19 GMT"
     },
     "a-woodturners-journey": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968275,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031591,
       "etag": "\"djEuMi4wOjE3OTU5MzkyMzk0Mzk=\""
     },
     "beyond-the-pixels": {
@@ -187,14 +187,14 @@
       "last_error_message": "Unauthorized"
     },
     "daily-politics-from-the-new-statesman": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968275,
-      "etag": "\"djEuMi4wOjE3OTY5Mjc0MzQxODA=\""
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031592,
+      "etag": "\"djEuMi4wOjE3OTY5ODg5MzcyMjI=\""
     },
     "firelink": {
-      "last_checked_at": "2026-12-04T20:48:25+00:00",
-      "last_checked_unix": 1796417308,
-      "etag": "W/\"44368-Mis9bQ9zHPZ9j7dXQywqbo7+inw\""
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031591,
+      "etag": "W/\"44368-YTv8+WKcpmQYMVG00vp5SQSjAR0\""
     },
     "irish-celtic-music-podcast": {
       "last_checked_at": "2026-12-10T09:33:20+00:00",
@@ -235,9 +235,9 @@
       "etag": "\"djEuMi4wOjE3OTY3NjAwMzk3ODA=\""
     },
     "mystery-quest": {
-      "last_checked_at": "2026-12-04T20:48:25+00:00",
-      "last_checked_unix": 1796417313,
-      "last_modified": "Fri, 04 Dec 2026 17:00:05 GMT"
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031593,
+      "last_modified": "Fri, 11 Dec 2026 17:18:46 GMT"
     },
     "mom-cant-cook-a-dcom-podcast": {
       "last_checked_at": "2026-12-07T13:19:45+00:00",
@@ -299,9 +299,9 @@
       "etag": "\"djEuMi4wOjE3OTY5NjE0NTkzODU=\""
     },
     "russell-howard-jon-richardson-devotee": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968281,
-      "etag": "W/\"715d3-pvVrHaNPoDRzT1ToJrQishnLFtQ\""
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031597,
+      "etag": "W/\"71a44-VmvII8+XVYO9siFc2RUV1kHSVm4\""
     },
     "russell-howards-five-brilliant-things": {
       "last_checked_at": "2026-12-09T05:42:06+00:00",
@@ -347,8 +347,8 @@
       "etag": "\"djEuMi4wOjE3NjgwNjczMjU5Mzg=\""
     },
     "the-next-big-idea": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968286,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031602,
       "last_modified": "Mon, 07 Dec 2026 10:30:00 GMT"
     },
     "the-rest-is-entertainment": {
@@ -383,8 +383,8 @@
       "consecutive_failures": 0
     },
     "the-weekly-planet": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968286,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031602,
       "etag": "\"djEuMi4wOjE3OTY5MDU4Mzk3MTg=\""
     },
     "what-did-you-do-yesterday-with-max-rushden-david-odoherty": {
@@ -410,10 +410,10 @@
       "last_modified": "Mon, 07 Dec 2026 05:11:14 GMT"
     },
     "youre-dead-to-me": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968297,
-      "etag": "\"3d60961da024a6fb2896f31d238fe80b\"",
-      "last_modified": "Fri, 04 Dec 2026 06:00:07 GMT"
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031608,
+      "etag": "\"4db2ce510be0c53135178030ee86002e\"",
+      "last_modified": "Fri, 11 Dec 2026 06:00:07 GMT"
     },
     "the-damage-guild-a-d-d-podcast": {
       "last_checked_at": "2026-06-17T22:53:03+00:00",
@@ -448,8 +448,8 @@
       "etag": "\"djEuMi4wOjE3OTY3NzgwMzk2MTA=\""
     },
     "how-to-fail-with-elizabeth-day": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968297,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031608,
       "etag": "\"djEuMi4wOjE2ODIzNDAzODc3MTY=\""
     },
     "distraction-pieces": {
@@ -486,8 +486,8 @@
       "etag": "\"djEuMi4wOjE3NjkwOTUzMDkxMTc=\""
     },
     "the-rest-is-politics": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968299,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031612,
       "last_modified": "Fri, 11 Dec 2026 00:15:03 GMT"
     },
     "chatabix": {
@@ -542,8 +542,8 @@
       "etag": "\"djEuMi4wOjE3NjI3ODgxNDkzNjQ=\""
     },
     "drunk-women-solving-crime": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968306,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031612,
       "etag": "\"djEuMi4wOjE3OTY3NzgwMzk1OTE=\"",
       "consecutive_failures": 0
     },
@@ -628,8 +628,8 @@
       "consecutive_failures": 0
     },
     "peacock-and-gamble": {
-      "last_checked_at": "2026-12-11T05:51:12+00:00",
-      "last_checked_unix": 1796968281,
+      "last_checked_at": "2026-12-11T23:26:27+00:00",
+      "last_checked_unix": 1797031597,
       "consecutive_failures": 0
     },
     "best-of-fubar": {
@@ -638,5 +638,5 @@
       "consecutive_failures": 0
     }
   },
-  "updated_at": "2026-12-11T05:51:12+00:00"
+  "updated_at": "2026-12-11T23:26:27+00:00"
 }

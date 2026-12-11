@@ -2,10 +2,10 @@
 
 - slug: `youre-dead-to-me`
 - source: `https://podcasts.files.bbci.co.uk/p07mdbhg.rss`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `"3d60961da024a6fb2896f31d238fe80b"`
-- last_modified: `Fri, 04 Dec 2026 06:00:07 GMT`
+- fetched_at: `2026-12-11T23:26:27+00:00`
+- checked_at: `2026-12-11T23:26:27+00:00`
+- etag: `"4db2ce510be0c53135178030ee86002e"`
+- last_modified: `Fri, 11 Dec 2026 06:00:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p07mdbhg",
   "description": "The comedy podcast that takes history seriously. In each episode of You’re Dead to Me from BBC Radio 4, Greg Jenner is joined by a comedian and an expert historian to learn and laugh about the past. History isn’t just about dates and textbooks – it’s about extraordinary characters, amazing stories, and some very questionable fashion choices. How long did it take to build an Egyptian pyramid? What does the Bayeux Tapestry reveal about medieval life? Why did it take nearly half a millennium for Joan of Arc to become a saint? And was Catherine the Great really all that great? Whether you want to explore ancient landmarks like Stonehenge and Machu Picchu, dance through the history of Broadway and Bollywood, or find out how the Tudors rose to power, Greg and his guests promise to teach you something new that you won’t have heard in history lessons. Previous episodes of You’re Dead To Me have covered everything from royals to revolutionaries, actors to activists and divas to dictators. Take a stroll through the history of high-heeled shoes or get the scoop on the history of ice cream. Maybe you’d like to paint like the cave artists of the Palaeolithic era, work out like a Victorian bodybuilder, or fight like a Spartan? We’ve even hosted a special, live episode with the BBC Concert Orchestra to explore the dramatic life of Wolfgang Amadeus Mozart. Whatever your historical interests, Greg and his guests make even the trickiest topics easy to follow. Join them for a history lesson that’s as entertaining as it is enlightening - with no homework required.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0nr577g.jpg",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-11T23:26:27+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,6 +27,28 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "e32e2b0c39f3fbb9634805b731c5fb8643215f04",
+      "title": "History of Tea (Radio Edit)",
+      "published_at": "2026-12-11T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pm97q4",
+      "description": "Greg Jenner is joined by Professor Yangwen Zheng and comedian Hugh Dennis to learn about the global history of tea, and how it became Britain’s national drink. Despite its popularity in the UK, much of our tea is grown in India and Kenya, while the tea plant itself is native to China. The story of how it made its way into Britain’s kitchens – and the nation’s hearts – is surprisingly bloody, encompassing war, colonialism, and even botanical theft. This episode charts the global history of tea from its Chinese origins, taking in the Mongol invasions, the contested role of a Portuguese princess in bringing the drink to Britain, the devastation wrought by the Opium Wars, and the theft of tea plants from China to India. Along the way, it also looks at how it moved from the tables of the rich in Britain to become the fuel of the workers, and the moment tea became a matter of national security. This is a radio edit of the original podcast episode. For the full-length version, please look further back in the feed. Hosted by: Greg Jenner Research by: Siobhan-Michelle Smith and Naomi Weaver Written by: Siobhan-Michelle Smith, Dr Emmie Rose Price-Goodfellow, Dr Emma Nagouse, and Greg Jenner Produced by: Dr Emmie Rose Price-Goodfellow and Greg Jenner Audio Producer: Steve Hankey Production Coordinator: Gill Huggett Senior Producer: Dr Emma Nagouse Executive Editor: Philip Sellars",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p2ynk7.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk9dyx.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27040000",
+      "itunes_duration": "1690",
+      "speakers": [
+        "Greg Jenner",
+        "Yangwen Zheng",
+        "Hugh Dennis"
+      ],
+      "topics": [
+        "history",
+        "radio",
+        "edit"
+      ]
+    },
     {
       "key": "5d92fec4a1d298120109960af5706dc2190c75d0",
       "title": "Emperor Constantine the Great (Radio Edit)",
@@ -6484,6 +6506,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — History of Tea (Radio Edit) — speakers: Greg Jenner, Yangwen Zheng, Hugh Dennis
 - 2026-12-04 — Emperor Constantine the Great (Radio Edit) — speakers: Greg Jenner, Lucy Grig, Ivo Graham
 - 2026-11-27 — History of Underwear (Radio Edit) — speakers: Greg Jenner, Serena Dyer, Vic Micha
 - 2026-11-20 — Akhenaten and Nefertiti (Radio Edit) — speakers: Greg Jenner

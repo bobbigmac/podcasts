@@ -2,10 +2,10 @@
 
 - slug: `friday-night-comedy`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9pj.rss`
-- fetched_at: `2026-12-04T20:48:25+00:00`
-- checked_at: `2026-12-04T20:48:25+00:00`
-- etag: `"405aae1468b45c62d9d8b95f37179e76"`
-- last_modified: `Fri, 04 Dec 2026 19:00:11 GMT`
+- fetched_at: `2026-12-11T23:26:27+00:00`
+- checked_at: `2026-12-11T23:26:27+00:00`
+- etag: `"13c61409b50e6fda1b4008fa59e4e14d"`
+- last_modified: `Fri, 11 Dec 2026 19:00:08 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9pj",
   "description": "Topical comedy from the sharpest satirical minds in the business. Listen first on BBC Sounds, every Friday. Is the news driving you up the wall? You’re not alone. Let the comedians take the strain and work out what’s been funny this week. Features BBC Radio 4’s The News Quiz, Dead Ringers, The Naked Week and Too Long; Didn’t Read. Listen on BBC Sounds, seven days earlier than anywhere else, and subscribe to make sure that you don’t miss an episode.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-  "fetched_at": "2026-12-04T20:48:25+00:00",
+  "fetched_at": "2026-12-11T23:26:27+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,29 @@
     "radio"
   ],
   "episodes": [
+    {
+      "key": "13a363868b6437571c18398f89aa9ec3c79aee43",
+      "title": "The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0prh0gw",
+      "description": "From host Andrew Hunter Murray and The Skewer's Jon Holmes, The Naked Week team are back with their satirically mischievous machinations on the week's news. This week, they're joined by Guest Correspondent Stevie Martin who has since blocked us on every platform. This week - News-nonce, Far Right Spanish Duolingo, and The Naked Week's new school curriculum. Host: Andrew Hunter Murray Guest Correspondent: Stevie Martin Guest Advertising Executive: Tommy Hurst Investigations Lead: Cat Neilan Written by: Jon Holmes Katie Sayer Gareth Ceredig James Kettle Jason Hazeley Additional Material: Karl Minns Sophie Dickson Molly Punshon Alice Gregg Helen Brooks Pete Redfern Tony Churnside Joe Topping Kevin Smith Darren Phillips Clip Wrangler: David Riffkin Production Coordinator: Molly Punshon Assistant Producer: Katie Sayer Executive Producer: Richard Danbury Live Sound: Jerry Peal Post Sound: Tony Churnside Produced and Directed by Jon Holmes An unusual production for BBC Radio 4.",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0prk1b0.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26816000",
+      "itunes_duration": "1676",
+      "speakers": [
+        "Andrew Hunter Murray",
+        "Jon Holmes"
+      ],
+      "topics": [
+        "naked",
+        "week",
+        "repeat",
+        "grand",
+        "designs"
+      ]
+    },
     {
       "key": "1d2deeade28cc03f50bee1b2e83cf77567f72f56",
       "title": "The Naked Week 4. Brejoining the Brexit Brouhaha",
@@ -5470,27 +5493,6 @@
         "christmas",
         "specials"
       ]
-    },
-    {
-      "key": "346e62ca48c69c8df5b29ffdbb1bda04f397aa22",
-      "title": "Dead Ringers - Christmas Specials 2021 - Episode 1",
-      "published_at": "2021-12-10T19:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0b99j8v",
-      "description": "The team delve into what really happened at Downing Street last Christmas, the real source of the Omicron variant, and follow Boris and Carrie’s baby’s first day at her new job. Performed by Jon Culshaw, Lewis Macleod, Jan Ravens, Debra Stephenson and Duncan Wisbey. Written by Nev Fountain & Tom Jamieson, Laurence Howarth, Ed Amsden & Tom Coles, Edward Tew, Rob Darke, Natasha Dhanraj and Cody Dahler. Producer: Bill Dare Production Coordinator: Caroline Barlow A BBC Studios Production for Radio 4",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0jy3tlk.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "24048000",
-      "itunes_duration": "1503",
-      "speakers": [
-        "Dead Ringers Christmas Specials"
-      ],
-      "topics": [
-        "dead",
-        "ringers",
-        "christmas",
-        "specials"
-      ]
     }
   ]
 }
@@ -5499,6 +5501,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-12-04 — The Naked Week 4. Brejoining the Brexit Brouhaha — speakers: Brexit Brouhaha, Andrew Hunter Murray, Jon Holmes
 - 2026-11-27 — The Naked Week 3. Milburn's Mines and a Shenzhen Shindig — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-11-20 — The Naked Week 2. I'm A Celebrity Get Me Into Jail — speakers: Andrew Hunter Murray, Jon Holmes
@@ -5759,4 +5762,3 @@
 - 2021-12-31 — News Quiz: Best of 2021 — speakers: Andy Zaltzman
 - 2021-12-24 — Dead Ringers - Christmas Specials 2021 - The Multiverse Special — speakers: Dead Ringers Christmas Specials
 - 2021-12-17 — Dead Ringers - Christmas Specials 2021 - Episode 2 — speakers: Dead Ringers Christmas Specials
-- 2021-12-10 — Dead Ringers - Christmas Specials 2021 - Episode 1 — speakers: Dead Ringers Christmas Specials

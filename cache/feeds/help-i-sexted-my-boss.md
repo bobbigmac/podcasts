@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RZNU1qQTNOVFEyTmpjPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-11T23:26:27+00:00`
+- checked_at: `2026-12-11T23:26:27+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1RZNU5qZzROREF4TVRnPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-11T23:26:27+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "bd58ab2bbf606c2b9bb775f93905ee5b051ccfc9",
+      "title": "We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street…",
+      "published_at": "2026-12-11T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/we-got-pranked-and-wendis-potato-peeler-goes-to-downing-stre",
+      "description": "There's mischief afoot in the studio this week as the team turn on Jordan and William with a VERY cheeky and weird prank! But did they see through it? PLUS, Wendi's potato peeler gets a shoutout on Downing Street, and the boys spill the tea on their negative thoughts about the latest series of The Traitors. YIKES! -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1796920485702-7473834c-48c3-42d3-8869-77cda6e08c57.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b1983f8905fd9cd6f7c3e6d/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=IVn2cqd1LZEy0anJvAdJhbDMNRaJc62ZF6TEokOmEws",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "23627232",
+      "itunes_duration": "24:36",
+      "speakers": [
+        "William Hanson",
+        "Jordan North"
+      ],
+      "topics": [
+        "pranked",
+        "wendi",
+        "potato",
+        "peeler",
+        "downing",
+        "street"
+      ]
+    },
     {
       "key": "5dbabb548c4948dd82b14167477e40ceb2821056",
       "title": "Help There’s Bollocks On My Book | And Jordan’s Living A Lie?!",
@@ -15597,6 +15621,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street… — speakers: William Hanson, Jordan North
 - 2026-12-08 — Help There’s Bollocks On My Book | And Jordan’s Living A Lie?! — speakers: Jordan North, William Hanson
 - 2026-12-04 — Fart and Pee Special | And We’re The New Love Island Hosts?! — speakers: Jordan North, William Hanson
 - 2026-12-01 — Help I Found Out We’re Related | And Dancing In Downing Street — speakers: Jordan North, William Hanson
