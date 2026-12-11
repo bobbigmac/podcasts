@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-07T02:32:10+00:00`
-- checked_at: `2026-12-07T02:32:10+00:00`
-- etag: `"djEuMi4wOjE3OTY2MDE3NTkyODQ="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NDczNTkzNzk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-07T02:32:10+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,33 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "cbfb6a48dd8506df2ce86cbed438a13f94744a58",
+      "title": "My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show)",
+      "published_at": "2026-12-11T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/my-time-capsule-the-dig-ep-30-with-pierre-novellie-live-at-t",
+      "description": "Pierre Novellie was our guest in episode 310 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Pierre Novellie is a stand-up comedian and writer who features in the final series of Live at the Apollo , has his own BBC Radio 4 series, Why in the Name of Pierre Novellie? , and co-hosted The Frank Skinner Show on Absolute Radio. He has written for Spitting Image and Mock the Week , co-hosts the BudPod podcast and is the author of Why Can't I Just Enjoy Things?: A Comedian's Guide to Autism . Also, Mike and his producer and son John discuss the Taj Atwal episode and interact with listeners via email and voice memos . Tickets for Pierre Novellie's 2027 UK tour, Okay, One More Then Bedtime , are available here - https://www.pierrenovellie.com . For everything Pierre Novellie, visit - https://www.pierrenovellie.com . Listen to Pierre Novellie's original episode - https://mytimecapsulepodcast.com/episodes?q=310 . Follow Pierre Novellie on Instagram: @pierrenovellie . Get involved! Send The Dig an email or voice memo via https://mytimecapsulepodcast.com/dig . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1796918575098-995f862a-43e9-409f-a05e-d0d27003214a.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b1ace40418afd86e0cd8374/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "77817646",
+      "itunes_duration": "1:04:50",
+      "speakers": [
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "time",
+        "capsule",
+        "pierre",
+        "novellie",
+        "apollo",
+        "spitting",
+        "image",
+        "writer",
+        "frank",
+        "skinner"
+      ]
+    },
     {
       "key": "7ee72a8a6012ced7c823cfea733724543ad8d063",
       "title": "Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea",
@@ -14069,6 +14096,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show) — speakers: Pierre Novellie
 - 2026-12-07 — Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea
 - 2026-12-04 — My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar) — speakers: James Acaster, Sindhu Vee, Stuart Laws
 - 2026-11-30 — Ep. 616 - Dame Evelyn Glennie - Profoundly deaf solo percussionist and double Grammy winner

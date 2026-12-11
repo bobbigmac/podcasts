@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-08T04:22:02+00:00`
-- checked_at: `2026-12-08T04:22:02+00:00`
-- etag: `"djEuMi4wOjE3OTY2NjEwMzkzODM="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5Mjc0MzQxODA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-08T04:22:02+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "761a7ae24f91f2890bdb496c2b9e7c31af824102",
+      "title": "Is Kemi Badenoch back on track?",
+      "published_at": "2026-12-10T18:30:33+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/is-kemi-badenoch-back-on-track",
+      "description": "A year ago, Kemi Badenoch seemed to be heading for oblivion. Her own MPs doubted her, her party was stuck in third place, and Westminster's attention was on Nigel Farage. Things look different going into 2027. Badenoch has become one of the strongest performers in the Commons, and the Conservatives are again competing with Reform to lead the British right. So has the Tory leader turned a corner? Ailbhe Rea is joined by Ethan Croft to discuss. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1796927238636-b46be655-8f77-4ea5-b820-94bc24828e4c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b1aeb1e5404edb527278f0a/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "131082806",
+      "itunes_duration": "54:34",
+      "speakers": [
+        "Kemi Badenoch",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "kemi",
+        "badenoch",
+        "track"
+      ]
+    },
     {
       "key": "fc4a17e3d7a42d6bf4de66deb98e440dcd942c40",
       "title": "Take back control, ten years on",
@@ -33217,6 +33239,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Is Kemi Badenoch back on track? — speakers: Kemi Badenoch, Anoosh Chakelian, Oli Dugmore
 - 2026-12-07 — Take back control, ten years on — speakers: Andy Burnh, Anoosh Chakelian, Oli Dugmore
 - 2026-12-05 — Do we really need a film about Peter Mandelson? — speakers: Peter Mandelson, Anoosh Chakelian, Oli Dugmore
 - 2026-12-03 — Will Miatta Fahnbulleh approve Rosebank? — speakers: Will Miatta Fahnbulleh, Miatta Fahnbulleh, Anoosh Chakelian, Oli Dugmore

@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- etag: `"djEuMi4wOjE3OTY3NzQ4NTk0MjM="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NDc1OTk0Mzk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,27 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "a3773b464ad3965ff7b4071ff48a42235760e354",
+      "title": "The World According To Golf",
+      "published_at": "2026-12-11T00:06:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/the-world-according-to-golf",
+      "description": "Welcome to the second half of this week's Socially Distant Sports Bar with Mike Bubbins, Elis James and Steff Garrero. This week we're taking a trip back to the 1970s, when golf was enjoying something of a boom and the BBC was making the sort of sporting documentaries that are worth watching for the clothes and hairstyles alone. Then it's back to Wales for a celebration of 150 years of one of the country's great rugby clubs. Unfortunately for Elis and Steff, it's Cardiff. Documentary of the Week Elis: The World According to Golf — BBC Archive, 1973 Elis has unearthed another absolute gem from the BBC archives. Originally broadcast in 1973 as part of The Philpott File , this documentary explores the world of golf at a time when the game was becoming increasingly popular. It's a wonderful snapshot of British sporting life in the seventies, complete with extraordinary fashion, marvellous characters and some gloriously old-fashioned attitudes to the game. There's something genuinely wonderful about watching the BBC take a subject like golf and spend the best part of an hour exploring the people who play it, why they play it and what it says about the society around them. And, naturally, there's plenty for Elis, Mike and Steff to get stuck into. https://m.youtube.com/watch?v=SDe3XIxg4Ec&pp=iggUQAFKEGJFWXQwejBzTGRnTU13ako%3D&ra=m Book of the Week Mike: Cardiff Rugby Club 1876–2026: 150 Years Mike has brought a book. Again. This time it's the official history of Cardiff Rugby Club, celebrating 150 years of one of the most famous institutions in Welsh sport. Written by David Allen and Gwyn Prescott, the book charts the club's history from its formation in 1876 through its glory years, legendary players, famous victories and the arrival of the professional era. It's a fascinating celebration of rugby history, Welsh sporting culture and the people who helped make Cardiff one of the game's most recognisable clubs. Unfortunately, neither Elis nor Steff supports Cardiff Rugby. Which makes Mike's enthusiasm for the subject rather more difficult for them to share. Still, 150 years of Cardiff Rugby is quite an achievement. And judging by this episode, Mike appears determined to tell us about a substantial proportion of it. https://www.cardiffrugby.wales/news/cardiff-rugby-club-1876-2026-150-years/ 1970s golf. 150 years of Cardiff Rugby. And Mike Bubbins reviewing another book. We're genuinely not sure which is the most surprising. That's it for the regular feed this week. But if you want more, Part 3 is available exclusively to Distant Pod Bonus Club subscribers on Apple Podcasts , along with early and advert-free episodes every Tuesday. Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b16eded211ae0db464c6a5d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "37020734",
+      "itunes_duration": "38:33",
+      "speakers": [
+        "Mike Bubbins",
+        "Elis James",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "world",
+        "golf"
+      ]
+    },
     {
       "key": "619ba1612ea5956972a428075353e8e9e3ca8a9a",
       "title": "Sheep In, Boards Out, Let’s Go!",
@@ -16765,6 +16786,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — The World According To Golf — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-09 — Sheep In, Boards Out, Let’s Go! — speakers: Boards Out, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-06 — What Does Daddy Love? Pint Size — speakers: Pint Size, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-04 — More Bubbins than Bubbins — speakers: Mike Bubbins, Elis James, Steff Garrero

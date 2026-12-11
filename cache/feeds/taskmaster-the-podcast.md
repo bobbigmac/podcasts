@@ -2,10 +2,10 @@
 
 - slug: `taskmaster-the-podcast`
 - source: `https://feeds.captivate.fm/taskmaster-the-podcast/`
-- fetched_at: `2026-11-27T01:43:49+00:00`
-- checked_at: `2026-11-27T01:43:49+00:00`
-- etag: `"e4e60-66134db462789"`
-- last_modified: `Thu, 26 Nov 2026 21:45:05 GMT`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"e5820-6625027536a83"`
+- last_modified: `Thu, 10 Dec 2026 23:44:16 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://taskmaster.tv",
   "description": "This is the official Taskmaster podcast, hosted by former champion and chickpea lover, Ed Gamble. Each week, released straight after the show is broadcast on Channel 4, Ed will be joined by a special guest to dissect and discuss the latest episode. Past contestants, little Alex Horne, and even the Taskmaster himself will feature in this brand-new podcast from the producers of the BAFTA-winning comedy show.",
   "image_url": "https://artwork.captivate.fm/b3daecc3-dfc4-4216-b18d-7335b0390801/show-cover.jpg",
-  "fetched_at": "2026-11-27T01:43:49+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Ed Gamble"
   ],
@@ -27,6 +27,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "73b35b6aed38fe5d1bb110fb3686d771e0044df0",
+      "title": "Taskmaster: The People's Podcast - Taskmaster NZ Series 4, Ep.2",
+      "published_at": "2026-12-10T21:00:00+00:00",
+      "link": "https://taskmaster.tv",
+      "description": "This week we're hopping over to Taskmaster: The People's Podcast, where Jenny and Jack pay tribute to Dai Henwood of Taskmaster New Zealand, whom the world tragically lost last month. And it's also a great excuse to discuss the differences between Jeremy and Greg, relive Bubbah’s unbelievable prize task, unpack Mel and Ray's team dynamics, admire Dai's weirdly beautiful and mesmeric life coaching moment, and point out the pedantry one COULD suggest in the candle flame task, if they wanted (which we don’t). Plus a lab in St. Louis gets in touch with some Susie Dent level pedantry and another listener writes in to give tangible ways Taskmaster has changed her life in Tokyo. Send all your Taskmaster thoughts to Jenny and Jack over at fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/b3daecc3-dfc4-4216-b18d-7335b0390801/show-cover.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/0d90c873-8bd6-4224-b28b-5c1ec28cb5e6.mp3?aw_0_1st.showid=0fabcf2a-33fb-4368-8a52-38fcfe82c2ad&aw_0_1st.episodeid=0d90c873-8bd6-4224-b28b-5c1ec28cb5e6",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53417763",
+      "itunes_duration": "55:39",
+      "speakers": [
+        "Ed Gamble"
+      ],
+      "topics": [
+        "taskmaster",
+        "people",
+        "podcast",
+        "series"
+      ]
+    },
     {
       "key": "5ecf1e857d66310c6db66775bafec352951bd821",
       "title": "Taskmaster the Podcast *Best of Series 22* Part Two",
@@ -5880,6 +5901,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Taskmaster: The People's Podcast - Taskmaster NZ Series 4, Ep.2 — speakers: Ed Gamble
 - 2026-11-26 — Taskmaster the Podcast *Best of Series 22* Part Two — speakers: Ed Gamble
 - 2026-11-19 — Taskmaster the Podcast *Best of Series 22* Part One — speakers: Ed Gamble
 - 2026-11-12 — Taskmaster: The People's Podcast: Falling Into the Trap of Fun - S22, Ep. 10 — speakers: Ed Gamble

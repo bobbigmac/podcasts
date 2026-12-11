@@ -2,9 +2,9 @@
 
 - slug: `jokes-with-mark-simmons`
 - source: `https://feeds.acast.com/public/shows/0f386567-f3ee-4361-b55e-1c405f3af733`
-- fetched_at: `2026-11-30T00:10:51+00:00`
-- checked_at: `2026-11-30T00:10:51+00:00`
-- etag: `"djEuMi4wOjE3OTU5OTI4NDU5NDQ="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NjE2Mzk2MDE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/jokes",
   "description": "How do you make a joke funny?Every week Mark Simmons and a guest share jokes they've written that just haven't worked - because they're too long, too stupid, too clever, too groanworthy or just too rubbish.Follow Mark on Twitter | ...",
   "image_url": "https://assets.pippa.io/shows/611e9c2f06c05e8e4ef40b72/1664885315727-fcd4041dfa9b310e3cf9f7b252039b47.jpeg",
-  "fetched_at": "2026-11-30T00:10:51+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Mark Simmons"
   ],
@@ -26,6 +26,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "0d1020a63f8408ce889be849d02b70f884ee442c",
+      "title": "Jamie D'Souza",
+      "published_at": "2026-12-11T04:00:00+00:00",
+      "link": "https://shows.acast.com/jokes/episodes/jamie-dsouza",
+      "description": "Tradiotnal episode this week, brilliant joke writer, Jamie D'Souza, brings 3 jokes that don't quite work well enough. Then over on pattern you can find out his favourite joke from a movie, tv show & fellow comedian. Sign up at www.patreon.com/jokeswithmark Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c2f06c05e8e4ef40b72/1664885315727-fcd4041dfa9b310e3cf9f7b252039b47.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/jokes/e/6b1b2fe3c291d40ae0d67f21/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "56463744",
+      "itunes_duration": "39:09",
+      "speakers": [
+        "Jamie D'Souza",
+        "Mark Simmons"
+      ],
+      "topics": [
+        "jamie"
+      ]
+    },
     {
       "key": "23b8670bcc33f285ac49ef6df217feff88e08617",
       "title": "Tour Talk - New York Part 2",
@@ -7708,6 +7727,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — Jamie D'Souza — speakers: Jamie D'Souza, Mark Simmons
 - 2026-11-29 — Tour Talk - New York Part 2 — speakers: Tour Talk New York, Mark Simmons
 - 2026-11-17 — Eli Mathewson — speakers: Mark Simmons
 - 2026-11-10 — Tour Talk - New York Part 1 — speakers: Tour Talk New York, Mark Simmons

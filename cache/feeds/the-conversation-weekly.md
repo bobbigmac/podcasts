@@ -2,10 +2,10 @@
 
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
-- fetched_at: `2026-12-03T17:17:13+00:00`
-- checked_at: `2026-12-03T17:17:13+00:00`
-- etag: `"2744c5-661bcdaa32172"`
-- last_modified: `Thu, 03 Dec 2026 16:00:10 GMT`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"275177-66249ab5ac37d"`
+- last_modified: `Thu, 10 Dec 2026 16:00:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
   "description": "A show for curious minds, from The Conversation. Each week, host Gemma Ware speaks to an academic expert about a topic in the news to understand how we got here.",
   "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
-  "fetched_at": "2026-12-03T17:17:13+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Gemma Ware"
   ],
@@ -27,6 +27,29 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "cb02e8b945c511ebfbd6a65fac4767e5b6b4ef24",
+      "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a telescope",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
+      "description": "Deep beneath the South Pole, a massive telescope looks for flashes of blue light produced when elusive particles from space, called neutrinos, interact with the ice. In this episode, Belgian physicist Francis Halzen - who won the 2026 Nobel Prize in Physics for his work on the IceCube neutrino telescope - explains what these elusive particles can tell us about the universe. This episode was written and produced by Gemma Ware. Our executive producer of podcasts is Grace Jennings-Edquist. Sound mixing is by Dave Collins, and our theme music is by Neeta Sarl. Ashlynne McGhee is our head of editorial innovation, and Misha Ketchell and Stephen Khan are our editors-in-chief. The Conversation is a nonprofit news outlet dedicated to sharing the work of academic experts with a wider audience. You can read more about this year's Nobel Prize winners at https://theconversation.com/topics/nobel-prize . If you like what we do, please consider supporting us. Donation",
+      "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/8995dc8a-a76e-4c87-a1b0-68d185f873ab.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "51312814",
+      "itunes_duration": "21:24",
+      "speakers": [
+        "Francis Halzen",
+        "Gemma Ware"
+      ],
+      "topics": [
+        "nobel",
+        "laureate",
+        "francis",
+        "halzen",
+        "telescope"
+      ]
+    },
     {
       "key": "82131bf55c6a66adb3d7e33cd335d34cce1233b1",
       "title": "AI poses existential questions for scientists",
@@ -6548,6 +6571,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Nobel laureate Francis Halzen on turning Antarctic ice into a telescope — speakers: Francis Halzen, Gemma Ware
 - 2026-12-03 — AI poses existential questions for scientists — speakers: Gemma Ware
 - 2026-11-25 — Can the International Criminal Court survive Trump's attacks? — speakers: Rodrigo Duterte, Gemma Ware
 - 2026-11-19 — The men taking strange and extreme measures to boost their sperm quality — speakers: Gemma Ware

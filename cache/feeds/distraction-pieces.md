@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- etag: `"djEuMi4wOjE3OTY3OTAwMzkzOTk="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NjI4MzkzNjA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "74d9d4b9e24f83fb40f2e9fadec4900f422190af",
+      "title": "LIANNE LA HAVAS (Blood / Disarray / At Last I Am Free) • Friday Rewind",
+      "published_at": "2026-12-11T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "emocleW, emocleW, emocleW to the Distraction Pieces Podcast with Scroobius Pip! This is your bonus FRIDAY REWIND episode! Today, we catch up with LIANNE LA HAVAS , originally episode 319 from 2020-04-01. Original writeup: This one was recorded pre-apocalypse so it was a real life face to face interaction... Lianne is a beautiful presence and it’s a joy to hear her talk about her experiences in the music game, along with the wisdom she’s gained along the way. Everything from being on a label as opposed to being indie, the weird stage between writing and performing, emotions and process behind the record, unconventional family setups, being a shy kid and keeping her skills behind closed doors for a good chunk of her childhood years, being raised by her Jamaican grandparents as well as her education and interests, oh and also - I mean take this with a grain of salt and act all aloof or whatever but she was also really good mates with Prince. Enjoy! PIP'S PATREON PAGE if you're of a supporting nature LIANNE BANDCAMP HOMEPAGE PIP TWITCH • (music stuff) PIP INSTAGRAM SPEECH DEVELOPMENT WEBSTORE PIP TWITTER PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1796653085754-96b7295e-2df5-421a-b768-8635b78346ef.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b16c1a4211ae0db4639f425/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "149090538",
+      "itunes_duration": "1:02:01",
+      "speakers": [],
+      "topics": [
+        "lianne",
+        "havas",
+        "blood",
+        "disarray",
+        "friday",
+        "rewind"
+      ]
+    },
     {
       "key": "dfa40f453c07c1931dfa835a4925d3764d997a1d",
       "title": "JAMES BERTIE • your new chief of clip comedy has arrived (The People Files) #699",
@@ -20151,6 +20172,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — LIANNE LA HAVAS (Blood / Disarray / At Last I Am Free) • Friday Rewind
 - 2026-12-09 — JAMES BERTIE • your new chief of clip comedy has arrived (The People Files) #699 — speakers: James Bertie
 - 2026-12-04 — JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind
 - 2026-12-02 — An Unruly History of Christmas w/ Dr EMMA NAGOUSE & Dr GILLIAN KENNY! (Unruly History / You're Dead To Me / Unruly Ireland) #698

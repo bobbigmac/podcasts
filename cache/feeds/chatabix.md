@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
-- etag: `"djEuMi4wOjE3OTY4NzE2Mzk3MjM="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NTgwMzk1MjQ="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,30 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "a5fb0b9cd89a7db3bdd68decd94cf3c87fee6aeb",
+      "title": "S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows",
+      "published_at": "2026-12-11T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-941-listeners-mailbag-estate-agents-and-gameshows",
+      "description": "In today’s mailbag - there’s some advice from an estate agent, an enquiry about Joe’s MMUs, double espresso cafes, impressions and sound effects, a lose two stone offer, a gameshow idea and a lovely grandparents memory. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b15381374e9ebcc866f91fe/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "33713423",
+      "itunes_duration": "35:07",
+      "speakers": [
+        "Listener’s Mailbag",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "listener",
+        "mailbag",
+        "estate",
+        "agents",
+        "gameshow"
+      ]
+    },
     {
       "key": "de9bfa094566e693a9bd8263f74aaf2e287c3b3c",
       "title": "S17 Ep 940: David’s Very Quiet New Office",
@@ -17115,6 +17139,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows — speakers: Listener’s Mailbag, Joe Wilkinson, David Earl
 - 2026-12-10 — S17 Ep 940: David’s Very Quiet New Office — speakers: David’s Very Quiet, Joe Wilkinson, David Earl
 - 2026-12-09 — S17 Ep 939: Car Parks, Arguments and Aging — speakers: Joe Wilkinson, David Earl
 - 2026-12-08 — S17 Ep 938: Car Podding and Joe at Strictly — speakers: Joe Wilkinson, David Earl

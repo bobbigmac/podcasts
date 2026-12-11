@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- etag: `"djEuMi4wOjE3OTY3ODg2NTk0NjA="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5NjE0NTkzODU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "b55dec6ef776c078097e2fad7c4fe171fd2e65c5",
+      "title": "Alexei Sayle on How I've Tried to Change the World - Book Club",
+      "published_at": "2026-12-11T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "RHLSTP Book Club #205 - How I've Tried to Change the World - Rich is joined by stand-up legend Alexei Sayle to chat about his book How I Tried To Change The World. They discuss the original title for his third memoir and why he decided not to write it, his lifetime of political campaigning and protesting and how he has failed to get more right wing as he gets older, the annoying in-fighting of the left and the alternative life he might have led as a media studies tutor, his attempt to crack Hollywood and why the sitcom The Golden Palace was doomed to fail, his surprising knowledge of firearms, being under surveillance by the authorities and Ae half-hearted Fatwa that was declared against him and why comedy rarely changes anything and probably shouldn’t! Buy the book here - https://uk.bookshop.org/p/books/how-i-ve-tried-to-change-the-world-by-walking-down-the-middle-of-the-street-shouting-alexei-sayle/b7416a6278a3927b SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) Get an exclusive 15% discount on your first Saily data plans! Use code RHLSTP at checkout. Download Saily app or go to https://saily.com/rhlstp Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796401711086-dce5f165-d80f-4ab4-81c5-43f9f520d089.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b12ea378bb2c8f3b0d5e7ce/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "22122161",
+      "itunes_duration": "46:05",
+      "speakers": [
+        "Richard Herring"
+      ],
+      "topics": [
+        "alexei",
+        "sayle",
+        "world",
+        "book",
+        "club"
+      ]
+    },
     {
       "key": "22a1bb9f9456cc5e58c160cb09284494ae847cdd",
       "title": "Brian Blessed (Part 2) - \"Cats!\"",
@@ -24987,6 +25009,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — Alexei Sayle on How I've Tried to Change the World - Book Club — speakers: Richard Herring
 - 2026-12-09 — Brian Blessed (Part 2) - "Cats!" — speakers: Brian Blessed, Richard Herring
 - 2026-12-07 — Peter Baynham (Retro) - "Invisible Cereal" — speakers: Peter Baynham, Richard Herring
 - 2026-12-05 — Rich and Ally's Craven Newsround Compilation - "David’s Tiny Sling" — speakers: Richard Herring

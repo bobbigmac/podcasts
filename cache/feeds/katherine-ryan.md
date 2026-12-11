@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-12-02T15:06:43+00:00`
-- checked_at: `2026-12-02T15:06:43+00:00`
-- etag: `"djEuMi4wOjE3OTYxNjIyNjQ4NDY="`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- etag: `"djEuMi4wOjE3OTY5MTg0MDI4NTE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-12-02T15:06:43+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "67bd5ed1c84bcba860f3ab8e2193585bbd802adb",
+      "title": "Anthony Joshua and The Lobster Salad",
+      "published_at": "2026-12-10T16:00:02+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/anthony-joshua-and-the-lobster-salad",
+      "description": "This week, Katherine's Telling Everybody Everything about how British boxing champ, Anthony Joshua speaking before his upcoming fight against Tyson Fury on Netflix tomorrow, reveals that he hasn't yet met his four week old daughter. This has melted the internet, but where do we stand? In billionairess-being-an-asshole news, Nicky Hilton misses her own point as she casually shares her opinion that staff should stick to soup. Katherine and Bobby take Violet to the London premiere of Dune III this week. Plus, your dilemmas on alcoholic dads, siblings from an affair, losing your mind as a SAHM, and having your sister's boyfriend arrested. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1796917884675-579bfdcc-b8f4-44d6-80ea-1696b6e59f2e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b1acc82b2a4554b8c454821/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "87565501",
+      "itunes_duration": "1:00:48",
+      "speakers": [
+        "Anthony Joshua",
+        "Lobster Salad",
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "anthony",
+        "joshua",
+        "lobster",
+        "salad"
+      ]
+    },
     {
       "key": "c6a4871452090e3e46a725e6d4453f83cef51d98",
       "title": "Who Edwards? (Doc Pulled)",
@@ -6686,6 +6709,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-10 — Anthony Joshua and The Lobster Salad — speakers: Anthony Joshua, Lobster Salad, Katherine Ryan
 - 2026-12-01 — Who Edwards? (Doc Pulled) — speakers: Doc Pulled, Katherine Ryan
 - 2026-11-25 — You Can See Everything — speakers: Katherine Ryan
 - 2026-11-19 — Low-Budget V — speakers: Telling Everybody Everything, Katherine Ryan

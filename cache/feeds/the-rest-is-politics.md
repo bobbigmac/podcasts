@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
-- last_modified: `Thu, 10 Dec 2026 00:00:15 GMT`
+- fetched_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-11T05:51:12+00:00`
+- last_modified: `Fri, 11 Dec 2026 00:15:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-11T05:51:12+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "a3423a5c713b95f4814a58fe7646544ce4888cb7",
+      "title": "The Future of Work: Hustle Culture vs Wellness Wednesdays",
+      "published_at": "2026-12-11T00:05:00+00:00",
+      "link": null,
+      "description": "Why are so many young people unemployed? Are Gen Z work-shy? Or are workplaces not set up the right way for them? Are bosses getting it wrong? Or are young people's expectations too high? And, the million-dollar question, will the jobs people are being trained to do even exist in the future? These are the questions at the heart of today's episode of The Gen Z Story. This week, Vicky Spratt is joined by Sir Charlie Mayfield, former chair of the John Lewis Partnership and author of the government's Keep Britain Working review, and Amelia Christie Miller, founder of Bold Bean Co., a fast-growing start-up where 90% of the workforce are under 40. So how should we work? What do employers want? And what will it take to kickstart Britain’s productivity? To hear this week's workplace episode and the rest of The Gen Z Story, ⁠sign up and become a member here.⁠ You can also explore more TRIP+ miniseries here . Other episodes include: The Gen Z Money Story with Eliza Filby The Gen Z Politics Story with Angela Rayner The Gen Z Work Story with Bobby Duffy The Gen Z Mental Health Story with Freya India and Shuaib Gamote The Gen Z Education Story with Geoff Barton and Dan Lawes Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dc27c14e-f4a9-11f1-bd8a-27292bf42468/image/e4eb8b1ce69ac5ca855da242eead0f62.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1431305787.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "563",
+      "speakers": [
+        "Hustle Culture",
+        "Wellness Wednesdays Why"
+      ],
+      "topics": [
+        "future",
+        "work",
+        "hustle",
+        "culture",
+        "wellness",
+        "wednesday"
+      ]
+    },
     {
       "key": "5d36806675f61ec8b2f272717d994e252350c7ae",
       "title": "596. Should We Abolish Private Schools and Can We Prevent AI Catastrophe?",
@@ -35,7 +59,7 @@
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT3304237003.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "4205",
+      "itunes_duration": "4125",
       "speakers": [
         "Lucy Powell"
       ],
@@ -13683,6 +13707,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-11 — The Future of Work: Hustle Culture vs Wellness Wednesdays — speakers: Hustle Culture, Wellness Wednesdays Why
 - 2026-12-10 — 596. Should We Abolish Private Schools and Can We Prevent AI Catastrophe? — speakers: Lucy Powell
 - 2026-12-09 — 595. Can Europe Fight Putin Without America?
 - 2026-12-04 — How Do We Fix The Education System? | The Gen Z Story
