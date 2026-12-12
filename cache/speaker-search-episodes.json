@@ -39270,6 +39270,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:d07373912565",
+        "feed_title": "Comfort Eating with Siobhán McSweeney",
+        "source_rss_url": "https://feeds.acast.com/public/shows/c724f78c-8484-5e91-ab3f-7b530b4240dc",
+        "dedupe_key": "2049a9c6800024ecc4053c8c52a9b97e8c79a259",
+        "episode_key": "2049a9c6800024ecc4053c8c52a9b97e8c79a259",
+        "title": "S1 E2: Nish Kumar, comedian",
+        "published_at": "2021-06-22T04:00:48Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "In this episode of Comfort Eating with Grace Dent, comedian Nish Kumar tells Grace about some of the most important moments in his life - and the comfort food that has seen him through them. They lament the ‘golden years’ of Pizza Hut, discuss the ‘spicy’ period during his twenties, and Nish tells Grace how it feels to",
+        "audio_url": "https://sphinx.acast.com/p/open/s/c724f78c-8484-5e91-ab3f-7b530b4240dc/e/60d0b2358f08d468da92e75d/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/s1-e2-nish-kumar-comedian/id1571446706?i=1000526353858&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:556cc9550d87",
         "feed_title": "The Bugle",
         "source_rss_url": "https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607",
@@ -42878,6 +42900,28 @@
         "feed_image_url": null,
         "description": "British comedian Dave Gorman joins Grace for another scrumptious helping of Comfort Eating. Across the noughties, Dave took the British comedy scene by storm, and is known for taking the mundane, adding some sparkle and creating an Edinburgh festival fringe show, a UK tour and a book. Now he is back with a reboot of Da",
         "audio_url": "https://audio.guim.co.uk/2025/03/05-40102-gdn.CE.18032025.hm.DaveGorman.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/s9-ep4-dave-gorman-comedian/id1571446706?i=1000698690430&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Dave Gorman"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:d07373912565",
+        "feed_title": "Comfort Eating with Siobhán McSweeney",
+        "source_rss_url": "https://feeds.acast.com/public/shows/c724f78c-8484-5e91-ab3f-7b530b4240dc",
+        "dedupe_key": "d523ffda603ba3e4924e13249138774b6f9a32ae",
+        "episode_key": "d523ffda603ba3e4924e13249138774b6f9a32ae",
+        "title": "S9, Ep4: Dave Gorman, comedian",
+        "published_at": "2025-03-11T05:00:32Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "British comedian Dave Gorman joins Grace for another scrumptious helping of Comfort Eating. Across the noughties, Dave took the British comedy scene by storm, and is known for taking the mundane, adding some sparkle and creating an Edinburgh festival fringe show, a UK tour and a book. Now he is back with a reboot of Da",
+        "audio_url": "https://sphinx.acast.com/p/open/s/c724f78c-8484-5e91-ab3f-7b530b4240dc/e/67c6c9ae8f08d0eccea6827e/media.mp3",
         "link_url": "https://podcasts.apple.com/gb/podcast/s9-ep4-dave-gorman-comedian/id1571446706?i=1000698690430&uo=4",
         "duration_seconds": null,
         "enclosure_bytes": null,

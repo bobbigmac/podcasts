@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"djEuMi4wOjE3OTY5NjE0NTkzODU="`
+- fetched_at: `2026-12-12T14:46:13+00:00`
+- checked_at: `2026-12-12T14:46:13+00:00`
+- etag: `"djEuMi4wOjE3OTcwODI5MDg5NjU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-12T14:46:13+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "13445eebc9e37074bc78819770c772c4f9a834fd",
+      "title": "Rich and Ally's Craven Newsround Compilation - \"Stonehenge \"",
+      "published_at": "2026-12-12T02:00:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "7th December 2026 - Stonehenge - Rich and Ally are here to tell you all about Richard’s Insurance Policy and also the welcome news that you can now marry a Solero in Stonehenge. But where did Stonehenge come from? And why doesn’t it have a roof? You won’t get this on the lame (main) stream media. 8th December 2026 - Doing the William Maxwell - Rich and Ally cover a daring prison escape that could have been foiled if only the guards had watched kids TV a bit more. Plus a welcome prison visit for one of our reporters. 10th December 2026 - Sucking Robotic Sockets - Rich and Ally are here to give you the news that matters - today, the imminent break down of society that we’re largely avoiding talking about because we’d rather try to work out if someone on reality TV is being racist. Are you ready to get down on your knees for your robot overlords? Rich is. If anything he’s looking forward to it. Support this with a badge - https://gofasterstripe.com/badges Titles by Andy Bobbin Music by Mike Cosgrave Directed by Chris Evans. Any similarity to John Craven’s Newsround is entirely coincidental Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797082734201-e6947002-dcec-4618-8655-a68032709586.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b1d4f1c8a6c47888db2e8c9/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "34105728",
+      "itunes_duration": "1:11:03",
+      "speakers": [
+        "Craven Newsround Compilation",
+        "Insurance Po",
+        "Richard Herring"
+      ],
+      "topics": [
+        "ally",
+        "craven",
+        "newsround",
+        "compilation",
+        "stonehenge"
+      ]
+    },
     {
       "key": "b55dec6ef776c078097e2fad7c4fe171fd2e65c5",
       "title": "Alexei Sayle on How I've Tried to Change the World - Book Club",
@@ -25009,6 +25033,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-12 — Rich and Ally's Craven Newsround Compilation - "Stonehenge " — speakers: Craven Newsround Compilation, Insurance Po, Richard Herring
 - 2026-12-11 — Alexei Sayle on How I've Tried to Change the World - Book Club — speakers: Richard Herring
 - 2026-12-09 — Brian Blessed (Part 2) - "Cats!" — speakers: Brian Blessed, Richard Herring
 - 2026-12-07 — Peter Baynham (Retro) - "Invisible Cereal" — speakers: Peter Baynham, Richard Herring
