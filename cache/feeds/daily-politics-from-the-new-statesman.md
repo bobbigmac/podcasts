@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-11T23:26:27+00:00`
-- checked_at: `2026-12-11T23:26:27+00:00`
-- etag: `"djEuMi4wOjE3OTY5ODg5MzcyMjI="`
+- fetched_at: `2026-12-13T05:57:25+00:00`
+- checked_at: `2026-12-13T05:57:25+00:00`
+- etag: `"djEuMi4wOjE3OTcwOTEyMzk2Mjk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-11T23:26:27+00:00",
+  "fetched_at": "2026-12-13T05:57:25+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "b2cfc94c674b56153db7bdd9d11b48d9fdb350eb",
+      "title": "Rishi Sunak wants your boss to spend more on AI",
+      "published_at": "2026-12-12T16:00:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/rishi-sunak-wants-your-boss-to-spend-more-on-ai",
+      "description": "Keir Starmer’s disastrous 2026, Rishi Sunak’s AI push and our controversial new world map… Will Dunn is joined by Oli Dugmore to discuss the stories of the week. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1796988392414-8ac42cac-ac5c-4cbc-a4a0-16eadd02801f.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b1bdda69ce388b385b06f56/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "76390379",
+      "itunes_duration": "39:41",
+      "speakers": [
+        "Will Dunn",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "rishi",
+        "sunak",
+        "boss"
+      ]
+    },
     {
       "key": "761a7ae24f91f2890bdb496c2b9e7c31af824102",
       "title": "Is Kemi Badenoch back on track?",
@@ -33239,6 +33261,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-12 — Rishi Sunak wants your boss to spend more on AI — speakers: Will Dunn, Anoosh Chakelian, Oli Dugmore
 - 2026-12-10 — Is Kemi Badenoch back on track? — speakers: Kemi Badenoch, Anoosh Chakelian, Oli Dugmore
 - 2026-12-07 — Take back control, ten years on — speakers: Andy Burnh, Anoosh Chakelian, Oli Dugmore
 - 2026-12-05 — Do we really need a film about Peter Mandelson? — speakers: Peter Mandelson, Anoosh Chakelian, Oli Dugmore
