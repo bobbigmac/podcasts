@@ -30919,6 +30919,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:e2eb422d1e5f",
+        "feed_title": "The John Robb Tapes",
+        "source_rss_url": "https://feed.podbean.com/thejohnrobbtapes/feed.xml",
+        "dedupe_key": "dd62844333743a2d9090b337cfc94a621f21a2fa",
+        "episode_key": "dd62844333743a2d9090b337cfc94a621f21a2fa",
+        "title": "Episode 16 | STEWART LEE",
+        "published_at": "2019-09-13T05:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Back in 2017, John met with stand-up comedian and writer, Stewart Lee, at the Lowry Theatre in Salford while touring his ongoing ‘Content Provider’ show. \n\nThey talk about the roots of comedy and its relationship with politics, identity, place and social history, as well as Lee’s own beginnings.\n\nWatch the interview in",
+        "audio_url": "https://mcdn.podbean.com/mf/web/dwhwds/The_John_Robb_Tapes_Stewart_Lee_Final.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/episode-16-stewart-lee/id1464895071?i=1000449599510&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Stewart Lee"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:8b6e78195398",
         "feed_title": "The Breakdown with Jamali Maddix",
         "source_rss_url": "https://feeds.acast.com/public/shows/b3e4cdbd-36da-4ab7-9bec-8b683d3614cd",

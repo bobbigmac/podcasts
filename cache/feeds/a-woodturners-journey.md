@@ -2,9 +2,9 @@
 
 - slug: `a-woodturners-journey`
 - source: `https://feeds.acast.com/public/shows/65a70f72224eec0017895999`
-- fetched_at: `2026-12-13T05:57:25+00:00`
-- checked_at: `2026-12-13T05:57:25+00:00`
-- etag: `"djEuMi4wOjE3OTcxMzc3MzQ3NTU="`
+- fetched_at: `2026-12-13T21:30:37+00:00`
+- checked_at: `2026-12-13T21:30:37+00:00`
+- etag: `"djEuMi4wOjE3OTcxNDg4MzkzODU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/a-woodturners-journey",
   "description": "At A Woodturners Journey, we strive to explore woodturning from all different perspectives. Markus and Chris are both obsessed with creating things on their lathe as well as finding areas to improve their efficiencies and style. Their goal is to stay up to date with the newest things going on around the world of woodturning. They also love to interview fellow woodturners and find out about their journey so far. Woodturning is a wonderful rabbit hole and one we never see ourselves finding the bottom of. Join us in our journey. If you have any comments, questions or feedback please send us an email AWoodturnersJourney@gmail.com or find us on Instagram @AWoodturnersJourney Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/65a70f72224eec0017895999/1753456862248-de8d6122-5891-411e-a350-5fd3daf5fc7d.jpeg",
-  "fetched_at": "2026-12-13T05:57:25+00:00",
+  "fetched_at": "2026-12-13T21:30:37+00:00",
   "owners": [
     "Chris Jacobsen"
   ],
@@ -26,6 +26,25 @@
     "hobbies"
   ],
   "episodes": [
+    {
+      "key": "47de4d12fed2e13619e99e2ff73e0e2a7c96b913",
+      "title": "Ep. 53 - Perseverance",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "link": "https://shows.acast.com/a-woodturners-journey/episodes/ep-53-perseverance",
+      "description": "Enjoy episode 53. Chris and Markus are joined by Martin Saban-Smith. We chat with Martin about what got him started in his woodturning journey and what he has been working on lately. Spoiler alert, Martin is always very busy and impressively accomplishing many things. Please reach out and give us your thoughts or suggestions on any challenges you have been experiencing with your woodturning journey. We’re here to help or at least find an expert who can provide better insight. YOUTUBE CHANNEL: https://www.youtube.com/@AWoodturnersJourney Please email us at: AWoodturnersJourney@gmail.com Follow us on Instagram at: www.instagram.com/awoodturnersjourney Chris - www.instagram.com/hiramwoodworking & www.instagram.com/whatwoodyouturn Markus - www.instagram.com/redchairwoodworks Mike Holstrom - bodiedesigns.shop (15% off of orders over $50 with discount code “podcast”) www.instagram.com/bodiedesignsww MARTIN SABAN-SMITH - www.msabansmith.com Martin’s books, Woodturning: Form and Formula and A Maker's Mindset: www.msabansmith.com/books Woodturning Designer, Martin’s design tools for turners: www.woodturningdesigner.com (Early bird on Woodturning Designer until 31 December 2026: £25.00 ($32.00) a year instead of £30.00 ($40.00) on the annual plan, with the code EARLYBIRD at checkout, and that price holds for as long as you stay subscribed.) Please share with a friend, subscribe everywhere you can, and let us know what you think with a comment or a 5-star review. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65a70f72224eec0017895999/1753456862248-de8d6122-5891-411e-a350-5fd3daf5fc7d.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65a70f72224eec0017895999/e/6b1e252cc339fc030075149a/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67270112",
+      "itunes_duration": "1:10:04",
+      "speakers": [
+        "Martin Saban-Smith",
+        "Chris Jacobsen"
+      ],
+      "topics": [
+        "perseverance"
+      ]
+    },
     {
       "key": "02000497cd9f9dd2215363ab0de199708a9ff9c1",
       "title": "Ep 52 - Starting Point",
@@ -1043,6 +1062,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-13 — Ep. 53 - Perseverance — speakers: Martin Saban-Smith, Chris Jacobsen
 - 2026-11-29 — Ep 52 - Starting Point — speakers: Chris Jacobsen
 - 2026-11-15 — Ep 51 - River of Dreams — speakers: Mike Holstrom, Chris Jacobsen
 - 2026-11-01 — Ep. 50 - Victory Celebration — speakers: Chris Jacobsen
