@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-12T14:46:13+00:00`
-- checked_at: `2026-12-12T14:46:13+00:00`
-- etag: `"djEuMi4wOjE3OTcwODI5MDg5NjU="`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"djEuMi4wOjE3OTcyMjA2NTkzNjM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-12T14:46:13+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "1bdb4b0aa9d8f50eeaca5efd222c774e1687bca0",
+      "title": "Nigel Planer (Retro) - \"The Great Vowel Shift\"",
+      "published_at": "2026-12-14T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "#467 The Great Vowel Shift - Richard is nursing a terrible injury and wondering why bad things happen to good people. His guest is actor, writer and character comedian Nigel Planer. They chat about the possibly flawed attempt to bring back a popular film franchise, the surprising (to the cast) endurance of a forty year old TV show, writing for Not The Nine O Clock News, the projects that have been in the works for a decade and are all coming to fruition now, writing a time travel novel and collaborating with (and envying) ex-Young One colleague Adrian Edmondson, regrets and what age it would be best to be Nigel Planer. SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796750096146-7c06dcfa-8097-4496-8eeb-372dcaf4db05.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b183a28399c9f4997a78fee/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "32371565",
+      "itunes_duration": "1:07:26",
+      "speakers": [
+        "Nigel Planer",
+        "Richard Herring"
+      ],
+      "topics": [
+        "nigel",
+        "planer",
+        "retro",
+        "great",
+        "vowel",
+        "shift"
+      ]
+    },
     {
       "key": "13445eebc9e37074bc78819770c772c4f9a834fd",
       "title": "Rich and Ally's Craven Newsround Compilation - \"Stonehenge \"",
@@ -25033,6 +25057,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Nigel Planer (Retro) - "The Great Vowel Shift" — speakers: Nigel Planer, Richard Herring
 - 2026-12-12 — Rich and Ally's Craven Newsround Compilation - "Stonehenge " — speakers: Craven Newsround Compilation, Insurance Po, Richard Herring
 - 2026-12-11 — Alexei Sayle on How I've Tried to Change the World - Book Club — speakers: Richard Herring
 - 2026-12-09 — Brian Blessed (Part 2) - "Cats!" — speakers: Brian Blessed, Richard Herring

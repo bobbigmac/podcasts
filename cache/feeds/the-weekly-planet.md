@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-12-13T21:30:37+00:00`
-- checked_at: `2026-12-13T21:30:37+00:00`
-- etag: `"djEuMi4wOjE3OTcxOTM2MjM2MDA="`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"djEuMi4wOjE3OTcyMTkwMzk0MDY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-12-13T21:30:37+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,28 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "a30857b547b940f0f09f4b36682dc9b4c75cf788",
+      "title": "653 Big Movie Trailers & The Game Awards 2026",
+      "published_at": "2026-12-14T03:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/653-big-movie-trailers-the-game-awards-2026",
+      "description": "With the end of the year rapidly approaching, things are refusing to slow down in the world of big movie. This week we talk about the bizarre and potentially predatory pricing of Avengers: Doomsday and how it's taking cinemas away from Dune: Part Three, James Cameron signs with SkyDance, and trailers for A Knight of the Seven Kingdoms, Season 2, Spaceballs 2, How to Train Your Dragon Again 2, Spider-Man: Beyond the Spider-Verse, Sonic 4, The Simpsons 2 and Godzilla x Kong: Supernova, plus everything we care about coming out of The Game Awards! Injustice 3 and other things that I can definitely remember off the top of my head. Also, we talk about the passing of legendary comic book creator Frank Miller. Thanks for listening! You can now vote in The Weekly Planet Awards for 2026! Have your say in some of the most prestigious categories right here: https://forms.gle/Np5ZMiVcJ4wRYszq9 New bonus let's play video for Marvel's The Avengers out now! Watch the adventure exclusively with James, Maso and a very special guest over on bigsandwich.co, patreon.com/mrsundaymovies or youtube.com/mrsundaymovies PLEASE be aware time-codes below may shift due to any inserted ads. 00:00 The Start 04:36 Frank Miller RIP 10:28 Avengers: Doomsday & Dune 3 Weird Ticket Pricing 16:13 James Cameron Signs Skydance Deal 18:06 A Knight of the Seven Kingdoms S2 Trailer 20:55 Spaceballs: The New One Trailer 23:20 How To Train Your Dragon 2 Trailer 26:05 Spider-Man: Beyond the Spider-Verse Trailer 29:19 Sonic the Hedgehog 4 Trailer 33:35 The Simpsons vs. The Future Trailer 37:16 Godzilla x Kong: Supernova Trailer 41:06 The Game Awards 2026 Hot Quick News 49:32 What We Reading, What We Gonna Read 55:13 Letters, It's Time For Letters SUBSCRIBE HERE ►► http://goo.gl/pQ39jN James' Twitter ► http://twitter.com/mrsundaymovies Maso's Twitter ► http://twitter.com/wikipediabrown Patreon ► https://patreon.com/mrsundaymovies T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b1d5267418afd86e0df6d64/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "72865750",
+      "itunes_duration": "1:15:54",
+      "speakers": [
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "movie",
+        "trailers",
+        "game",
+        "awards"
+      ]
+    },
     {
       "key": "5416dcd1e179634d83858b8cbbd0196651e3edf9",
       "title": "The Avengers - Caravan Of Garbage",
@@ -23664,6 +23686,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — 653 Big Movie Trailers & The Game Awards 2026 — speakers: James Clement, Nick Mason
 - 2026-12-10 — The Avengers - Caravan Of Garbage — speakers: James Clement, Nick Mason
 - 2026-12-07 — 652 Star Wars Starfighter, Voltron & Iron Man Game Trailers! — speakers: James Clement, Nick Mason
 - 2026-12-03 — I, Robot - Caravan Of Garbage — speakers: Detective Del Spooner, James Clement, Nick Mason

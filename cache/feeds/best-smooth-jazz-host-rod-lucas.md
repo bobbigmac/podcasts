@@ -2,10 +2,10 @@
 
 - slug: `best-smooth-jazz-host-rod-lucas`
 - source: `https://bsj.podomatic.com/rss2.xml`
-- fetched_at: `2026-11-16T19:35:27+00:00`
-- checked_at: `2026-11-16T19:35:27+00:00`
-- etag: `"de9838345d5a124e18f503fd5ecc2559"`
-- last_modified: `Mon, 16 Nov 2026 15:01:19 GMT`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"485942c232f21764e907755336070c63-gzip"`
+- last_modified: `Sun, 13 Dec 2026 11:13:25 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.podomatic.com/podcasts/bsj",
   "description": "Best Smooth Jazz (BSJ) from London UK is a refreshingly 'chilled' Smooth Jazz radio show - all instrumental. Host Rod Lucas plays a 'cool' selection of new & familiar Smooth Jazz instrumentals. Easy listening Grooves with a Soul & R&B feel and Latin vibes. Jazz with fun feel. London's New Cool Smooth Jazz. Soul lovers will enjoy the grooves too.",
   "image_url": "https://assets.podomatic.net/ts/00/ea/86/marcushayes001/1400x1400_15737164.jpg",
-  "fetched_at": "2026-11-16T19:35:27+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "Rod Lucas"
   ],
@@ -27,6 +27,27 @@
     "music"
   ],
   "episodes": [
+    {
+      "key": "52eab6ffbc09a82640bf6a7f419f38a809b64687",
+      "title": "Best Smooth Jazz - Christmas Show (2026)",
+      "published_at": "2026-12-13T10:44:20+00:00",
+      "link": "https://www.podomatic.com/podcasts/bsj/episodes/2026-12-13T02_44_20-08_00",
+      "description": "Here's the BSJ Christmas show for 2026, with host Rod Lucas from London UK. All instrumental Best Smooth Jazz, with full festive fun & smooth jazz with soulful vibes. Angie got the wine being a real female Christmas elf ! A podcast for listening in the car, home and at work. You can also watch this show on YouTube. Get the new free Best Smooth Jazz app, for shows and more, including 'voice mail' to the shows. This show runs over 2 hours.",
+      "image_url": null,
+      "enclosure_url": "https://bsj.podomatic.com/enclosure/2026-12-13T02_44_20-08_00.mp3?_=1797158674.17958127",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "181374760",
+      "itunes_duration": "7539",
+      "speakers": [
+        "Rod Lucas",
+        "Best Sm"
+      ],
+      "topics": [
+        "smooth",
+        "jazz",
+        "christmas"
+      ]
+    },
     {
       "key": "573debc2f036d8d16543a37891985326f8831c07",
       "title": "Best Smooth Jazz : Host Rod Lucas (Nov 2026)",
@@ -3234,6 +3255,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-13 — Best Smooth Jazz - Christmas Show (2026) — speakers: Rod Lucas, Best Sm
 - 2026-11-16 — Best Smooth Jazz : Host Rod Lucas (Nov 2026) — speakers: Best Smooth Jazz, Host Rod Lucas, Rod Lucas
 - 2026-10-11 — Best Smooth Jazz : 16th year Birthday Show — speakers: Rod Lucas
 - 2026-09-07 — Best Smooth Jazz : Host Rod Lucas (Sep 2026) — speakers: jazzy grooves, Rod Lucas

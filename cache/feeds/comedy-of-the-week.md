@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-08T18:20:42+00:00`
-- checked_at: `2026-12-08T18:20:42+00:00`
-- etag: `"c3d502086aef0eee90a75a70114bbbb2"`
-- last_modified: `Tue, 08 Dec 2026 05:00:03 GMT`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"d795fe21d4f272f870d72908f043f23c"`
+- last_modified: `Mon, 14 Dec 2026 06:00:22 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-08T18:20:42+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,28 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "8b00382bd5107a77ae7e53a55ff23a7804d50807",
+      "title": "One Person Found This Helpful",
+      "published_at": "2026-12-14T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0ps3dz4",
+      "description": "Frank Skinner and guests Christopher Macarthur-Boyd, Jo Caulfield, Garrett Millerick and Lucy Porter encounter an airborne equine, an overstuffed feline and some unsettling wicker. Please note, chopsticks will not be provided. Everyone has an online life, and when the great British public put pen to keyboard to leave a review, they almost always write something hilarious. And our all-star panel have to work out just what they were reviewing – and maybe contribute a few reviews of their own. So if you’re the person who went on Trip Advisor to review Britain’s Smallest House as “Too small” - this show salutes you! Written by Frank Skinner, Catherine Brinkworth, Sarah Dempster, Jason Hazeley, Karl Minns, Katie Sayer and Peter Tellouche, with additional material by Darren Phillips Devised by Jason Hazeley and Simon Evans with the producer David Tyler A Pozzitive production for BBC Radio 4",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ps3dls.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27424000",
+      "itunes_duration": "1714",
+      "speakers": [
+        "Frank Skinner",
+        "Christopher Macarthur-Boyd",
+        "Jo Caulfield",
+        "Garrett Millerick",
+        "Lucy Porter"
+      ],
+      "topics": [
+        "person"
+      ]
+    },
     {
       "key": "12a3f711052a75f6c0131a4e5eef236866c2cde1",
       "title": "Not My Problem",
@@ -1010,6 +1032,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — One Person Found This Helpful — speakers: Frank Skinner, Christopher Macarthur-Boyd, Jo Caulfield, Garrett Millerick, Lucy Porter
 - 2026-12-07 — Not My Problem
 - 2026-11-30 — BBC New Comedy Awards Grand Final
 - 2026-11-23 — The Naked Week — speakers: Andrew Hunter Murray, Jon Holmes

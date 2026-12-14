@@ -2,10 +2,10 @@
 
 - slug: `xbox-in-ten-an-xbox-podcast`
 - source: `https://rss.pdrl.fm/4538c2/feeds.libsyn.com/171749/rss/?redirect=false`
-- fetched_at: `2026-12-07T13:19:45+00:00`
-- checked_at: `2026-12-07T13:19:45+00:00`
-- etag: `"61be5f7b7a461a19d716a655dbe016a8"`
-- last_modified: `Mon, 07 Dec 2026 05:11:14 GMT`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"f9ad7029e01a47c12e7f5daec44d7df4"`
+- last_modified: `Mon, 14 Dec 2026 05:13:34 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://xboxinten.com/",
   "description": "The Xbox In Ten Podcast is your weekly source of Xbox gaming news covered in around 10 minutes. Every Monday, this Xbox podcast covers new game releases, the previous week's Xbox gaming news and we all learn an Xbox related fun fact together.",
   "image_url": "https://static.libsyn.com/p/assets/9/0/3/d/903d3de3a0a357f0/Xbox_in_10_Podcast_-_Design_Project_-_Modfied_2.jpg",
-  "fetched_at": "2026-12-07T13:19:45+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "Brandon Rosa"
   ],
@@ -27,6 +27,30 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "5152bb5eae5d424c7f0c39d17127df62898f04c8",
+      "title": "All Xbox Announcements From The Game Awards 2026 - (Xbox In Ten: An Xbox Podcast - Ep. 394)",
+      "published_at": "2026-12-14T05:05:00+00:00",
+      "link": "https://xboxinten.libsyn.com/all-xbox-announcements-from-the-game-awards-2026-xbox-in-ten-an-xbox-podcast-ep-394",
+      "description": "Week of: 12-7-2026 Xbox Gaming News, Releases, and A Fun Fact",
+      "image_url": "https://static.libsyn.com/p/assets/7/f/1/2/7f127730b6782fcee55e3c100dce7605/394.png",
+      "enclosure_url": "https://traffic.libsyn.com/secure/xboxinten/394.mp3?dest-id=1152644",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "12903904",
+      "itunes_duration": "09:17",
+      "speakers": [
+        "Xbox Gaming News",
+        "Fun Fact",
+        "Brandon Rosa"
+      ],
+      "topics": [
+        "xbox",
+        "announcements",
+        "game",
+        "awards",
+        "podcast"
+      ]
+    },
     {
       "key": "0464937df7bfb01ffb17691ca5af58bf9cad1bdf",
       "title": "Activision's New Studio Making The Next Halo Game...Methodical Games - (Xbox In Ten: An Xbox Podcast - Ep. 393)",
@@ -9932,6 +9956,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — All Xbox Announcements From The Game Awards 2026 - (Xbox In Ten: An Xbox Podcast - Ep. 394) — speakers: Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-12-07 — Activision's New Studio Making The Next Halo Game...Methodical Games - (Xbox In Ten: An Xbox Podcast - Ep. 393) — speakers: Next Halo Game, Methodical Games, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-30 — Xbox's Original Plan For Project Helix Details Revealed - (Xbox In Ten: An Xbox Podcast - Ep. 392) — speakers: Helix Details Revealed, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-23 — GTA 6 Makes $3.79 Billion in First-Day Sales - (Xbox In Ten: An Xbox Podcast - Ep. 391) — speakers: Day Sales, Xbox Gaming News, Fun Fact, Brandon Rosa

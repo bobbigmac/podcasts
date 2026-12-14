@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-12T14:46:13+00:00`
-- checked_at: `2026-12-12T14:46:13+00:00`
-- etag: `"djEuMi4wOjE3OTY5ODM2MDUwNjE="`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"djEuMi4wOjE3OTcyMTcyMzk4OTY="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-12T14:46:13+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,28 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "6240e2a445bc92a906b6cb0668548c81bbb9ef21",
+      "title": "S17 Ep 942 Vault Mondays: Cantona and Deschamps",
+      "published_at": "2026-12-14T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-942-vault-mondays-cantona-and-deschamps",
+      "description": "It’s another show unearthed from the Chata-archives. And in this one, we chatted about the Rocketman soundtrack, kids at school that made it as musicians, Cantona and Deschamps, seeing footballers in the flesh and we look at the charts. First posted on 21/07/21 FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b1bc40077a3c25383c8c40f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27825632",
+      "itunes_duration": "28:59",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "vault",
+        "mondays",
+        "cantona",
+        "deschamps"
+      ]
+    },
     {
       "key": "a5fb0b9cd89a7db3bdd68decd94cf3c87fee6aeb",
       "title": "S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows",
@@ -17139,6 +17161,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — S17 Ep 942 Vault Mondays: Cantona and Deschamps — speakers: Joe Wilkinson, David Earl
 - 2026-12-11 — S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows — speakers: Listener’s Mailbag, Joe Wilkinson, David Earl
 - 2026-12-10 — S17 Ep 940: David’s Very Quiet New Office — speakers: David’s Very Quiet, Joe Wilkinson, David Earl
 - 2026-12-09 — S17 Ep 939: Car Parks, Arguments and Aging — speakers: Joe Wilkinson, David Earl

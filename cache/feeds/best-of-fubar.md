@@ -2,8 +2,8 @@
 
 - slug: `best-of-fubar`
 - source: `https://www.fubarradio.com/player/on-demand/best-of-fubar/`
-- fetched_at: `2026-12-13T05:57:25+00:00`
-- checked_at: `2026-12-13T05:57:25+00:00`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/best-of-fubar/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/best-of-fubar/",
   "image_url": "",
-  "fetched_at": "2026-12-13T05:57:25+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "f88dbddf1822bcdc92e5af2af74dbe5657ed33ca",
+      "guid": "1e90cc57-e0fc-4390-8828-dc4ba6b8ca62",
+      "title": "Best of FUBAR (14th December)",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/best-of-fubar-14th-december2/",
+      "description": "A selection of highlights from the FUBAR vaults.",
+      "image_url": "https://mmo.aiircdn.com/80/66bdd6c192b29.jpg",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1797210164-best_of_fubar.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=1e90cc57-e0fc-4390-8828-dc4ba6b8ca62&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "6a0f3609e134c0b30ec4c9f3fde187c64f8e9d81",
       "guid": "4e7e9eca-fde1-4ff1-83d6-c4a62fb66a4a",
@@ -11029,6 +11042,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Best of FUBAR (14th December)
 - 2026-12-13 — Best of FUBAR (13th December)
 - 2026-12-12 — Best of FUBAR (12th December)
 - 2026-12-11 — Best of FUBAR (11th December)

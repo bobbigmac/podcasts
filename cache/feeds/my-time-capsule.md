@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"djEuMi4wOjE3OTY5NDczNTkzNzk="`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- etag: `"djEuMi4wOjE3OTcyMDY1NTkyNTU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "7a8575a1d047e383d0f31f7f5b6f888660505b74",
+      "title": "Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number",
+      "published_at": "2026-12-14T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/ep-618-johnny-ball-tv-presenter-of-play-school-and-think-of",
+      "description": "BAFTA-winning Johnny Ball is a television presenter, writer and populariser of mathematics who inspired a generation of children to love numbers and science. A former Butlin's Redcoat who spent seventeen years as a stand-up comedian, he became a familiar face on BBC children's television through Play School and Play Away , before writing and presenting hit series including Think of a Number , Think Again and ITV's Johnny Ball Reveals All , earning a BAFTA and an International Emmy nomination. He has written popular books on maths including Wonders Beyond Numbers , took to the dance floor in Strictly Come Dancing , and continues to share his enthusiasm through talks and stage shows. His two-volume autobiography, My Previous Life in Comedy and Stories That Must Be Told! , charts his journey from the northern club circuit to children's television and beyond. Johnny is also the father of broadcaster Zoe Ball, and this Christmas he is supporting Age UK's campaign highlighting loneliness among older people . Johnny Ball is our guest in episode 618 of My Time Capsule and chats to Michael Fenton Stevens about the five things he'd like to put in a time capsule; four he'd like to preserve and one he'd like to bury and never have to think about again . No older person should feel forgotten at Christmas, yet 880,000 do. Age UK is changing this so that older people get the support they deserve, but the charity needs your help to make this happen. Give what you can this festive season to change how we age by visiting www.ageuk.org.uk/appeal . Anyone in need of support can call 0800 169 6565 . For everything Johnny Ball, visit - https://johnnyball.co.uk . Follow Johnny Ball on Instagram: @johnnyballco . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b1ad068dec3a773edf62efd/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "56735263",
+      "itunes_duration": "47:16",
+      "speakers": [
+        "Johnny Ball TV",
+        "Johnny Ball"
+      ],
+      "topics": [
+        "johnny",
+        "ball",
+        "presenter",
+        "play",
+        "school",
+        "number"
+      ]
+    },
     {
       "key": "cbfb6a48dd8506df2ce86cbed438a13f94744a58",
       "title": "My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show)",
@@ -14096,6 +14120,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number — speakers: Johnny Ball TV, Johnny Ball
 - 2026-12-11 — My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show) — speakers: Pierre Novellie
 - 2026-12-07 — Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea
 - 2026-12-04 — My Time Capsule The Dig - Ep. 29 - With Stuart Laws (Comedian and director of specials for James Acaster, Sindhu Vee and Nish Kumar) — speakers: James Acaster, Sindhu Vee, Stuart Laws

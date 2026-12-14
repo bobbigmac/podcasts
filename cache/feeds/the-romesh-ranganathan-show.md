@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
-- last_modified: `Thu, 10 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-14T14:00:29+00:00`
+- last_modified: `Mon, 14 Dec 2026 13:41:19 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-14T14:00:29+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,30 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "ec5dd962f6e89c675e7238f37a1c4ef0ae8300b9",
+      "title": "Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "link": null,
+      "description": "Why does Jimmy Carr want everyone to be a comedian? This week, Romesh is joined by comedian, writer and TV host Jimmy Carr. The pair finally address Jimmy sabotaging Romesh on Last One Laughing. They talk about Jimmy’s new book, On Jokes, and whether comedy can really be taught. As well as, what he learned from his career and the late, great Sean Lock. A question from Shanthi that takes an unexpected turn, a game of Misquoted, and the best piece of advice Jimmy’s ever been given. A fascinating conversation about the science of success, parenting and Jimmy's ambitions... A Ranga Bee Production. Chapters: 00:00 Intro 02:03 Jimmy’s Career & His Secret to Success 06:20 Jimmy’s Gift 07:40 Last One Laughing & 8 Out of 10 Cats 11:11 On Jokes: Jimmy’s New Book 20:13 How Jimmy Does It All 22:00 8 Out of 10 Cats 24:44 What Jimmy Won’t Joke About 27:30 Cracking Content & America 31:00 Shanthi’s Question to Jimmy 36:20 Jimmy’s Honest Opinion on TV Work 41:33 Jimmy’s Ambitions 47:45 Rom & Jimmy Play Misquoted 58:55 Jimmy's Exclusives 01:25:00 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ae540c94-ecb8-11f1-bfce-53d9dd9fedbb/image/fca3f0be34f6c4b73d03cac1d806bada.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT6890654545.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3921",
+      "speakers": [
+        "Jimmy Carr",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "jimmy",
+        "carr",
+        "laughing",
+        "revenge",
+        "flirting",
+        "romesh"
+      ]
+    },
     {
       "key": "9131ae37b3d08a45765ad6667d61299ed1e9174e",
       "title": "Romesh & Shanthi's Fashion Special: Christmas Nails, Co-ords & Fashion Faux Pas",
@@ -2984,6 +3008,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum — speakers: Jimmy Carr, Romesh Ranganathan
 - 2026-12-10 — Romesh & Shanthi's Fashion Special: Christmas Nails, Co-ords & Fashion Faux Pas — speakers: Fashion Special, Christmas Nails, Romesh Ranganathan
 - 2026-12-07 — Lee Mack: Not Going Out, Would I Lie to You & The 1% Club — speakers: Lee Mack, Romesh Ranganathan
 - 2026-12-03 — Shanthi's Best Man Rant, Romesh's Roast Advice & Shark Attack Dilemma — speakers: Best Man Rant, Romesh Ranganathan
