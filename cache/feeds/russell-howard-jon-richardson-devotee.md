@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-12T14:46:13+00:00`
-- checked_at: `2026-12-12T14:46:13+00:00`
-- etag: `W/"71eb5-EpecVDKY73Kjy5PlTP+YFuwofdQ"`
+- fetched_at: `2026-12-15T12:00:07+00:00`
+- checked_at: `2026-12-15T12:00:07+00:00`
+- etag: `W/"6f03f-YESXBbsSFYiTI3bFABRiCfLgKcE"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-12T14:46:13+00:00",
+  "fetched_at": "2026-12-15T12:00:07+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -129,6 +129,26 @@
       ]
     },
     {
+      "key": "236533b3574be4b3a1454a6ddd11a1a3128f4834",
+      "title": "37 Adam and Joe - XFM - 2005.10.15 (Adam Buxton & Joe Cornish)",
+      "published_at": "2026-12-07T06:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/37-Adam-and-Joe---XFM---2005-10-15-Adam-Buxton--Joe-Cornish-e3tm4p1",
+      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1796577187078-bf59c2be8da27.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO3795490893.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49473922",
+      "itunes_duration": "00:50:59",
+      "speakers": [
+        "Joe Xfm"
+      ],
+      "topics": [
+        "adam",
+        "buxton",
+        "cornish"
+      ]
+    },
+    {
       "key": "c07315c88b411de83264ebe922ffbb326a62bb68",
       "title": "36 Adam and Joe - XFM - 2005.10.08 (Adam Buxton & Joe Cornish)",
       "published_at": "2026-12-06T06:30:00+00:00",
@@ -199,26 +219,6 @@
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "50197662",
       "itunes_duration": "00:51:43",
-      "speakers": [
-        "Joe Xfm"
-      ],
-      "topics": [
-        "adam",
-        "buxton",
-        "cornish"
-      ]
-    },
-    {
-      "key": "aa21cf1aa3447050bc82f9e68a7fbf347296e910",
-      "title": "30 Adam and Joe - XFM - 2005.05.07 (Adam Buxton & Joe Cornish)",
-      "published_at": "2026-12-01T19:00:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/30-Adam-and-Joe---XFM---2005-05-07-Adam-Buxton--Joe-Cornish-e3tbikg",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1796133247658-55b8e33313c8c.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO2862822203.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "39238767",
-      "itunes_duration": "00:40:26",
       "speakers": [
         "Joe Xfm"
       ],
@@ -380,64 +380,6 @@
       ]
     },
     {
-      "key": "655039753f84fc52d16d88da6aae179c682c929f",
-      "title": "19 Adam and Joe - XFM - 2005.01.29 (Adam Buxton & Joe Cornish)",
-      "published_at": "2026-11-24T06:36:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/19-Adam-and-Joe---XFM---2005-01-29-Adam-Buxton--Joe-Cornish-e3ssu95",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795459688127-0b3a62ec21e3a.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO3249801207.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "46483332",
-      "itunes_duration": "00:47:54",
-      "speakers": [
-        "Joe Xfm"
-      ],
-      "topics": [
-        "adam",
-        "buxton",
-        "cornish"
-      ]
-    },
-    {
-      "key": "03bacf4a53d8c248bad4ae57912ec281b89135ea",
-      "title": "18 Adam and Joe - XFM - 2005.01.22 (Adam Buxton & Joe Cornish)",
-      "published_at": "2026-11-24T06:35:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/18-Adam-and-Joe---XFM---2005-01-22-Adam-Buxton--Joe-Cornish-e3sstu9",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795459307047-af438234f0082.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO4139909280.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "48158355",
-      "itunes_duration": "00:49:37",
-      "speakers": [
-        "Joe Xfm"
-      ],
-      "topics": [
-        "adam",
-        "buxton",
-        "cornish"
-      ]
-    },
-    {
-      "key": "ab2ace58ee1cdf227564686aaed74dbd19b98ad0",
-      "title": "17 Adam and Joe - XFM - 2005.01.08",
-      "published_at": "2026-11-23T19:02:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/17-Adam-and-Joe---XFM---2005-01-08-e3ssaai",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795438304536-3bb5710c080fa.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO6378794203.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "52804320",
-      "itunes_duration": "00:54:25",
-      "speakers": [
-        "Joe Xfm"
-      ],
-      "topics": [
-        "adam"
-      ]
-    },
-    {
       "key": "de8811bd9afca24bd1fdac6659612f986230964e",
       "title": "16 Adam and Joe - XFM - 2004.12.18 (Adam Buxton & Joe Cornish)",
       "published_at": "2026-11-23T19:00:00+00:00",
@@ -500,22 +442,20 @@
       ]
     },
     {
-      "key": "70c9b1ec289a6406bb3eaba0850e96fe5728664e",
-      "title": "12 Adam and Joe - XFM - 2004.11.06",
+      "key": "a1d5657009a6a6852730b5a65a7ef3f5b92b7bc3",
+      "title": "12Adam and Joe - XFM - 2004.11.06",
       "published_at": "2026-11-21T06:30:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/12-Adam-and-Joe---XFM---2004-11-06-e3so23n",
-      "description": "more adam and joe",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795187561477-1d6111bf4c43e.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO9732275573.mp3",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/12Adam-and-Joe---XFM---2004-11-06-e3smm7u",
+      "description": "more adam and joee",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795114963265-db6e317d24f6c.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO7595187695.mp3",
       "enclosure_type": "audio/mpeg",
-      "enclosure_length": "50443133",
-      "itunes_duration": "00:51:59",
+      "enclosure_length": "55698095",
+      "itunes_duration": "00:57:23",
       "speakers": [
         "Joe Xfm"
       ],
-      "topics": [
-        "adam"
-      ]
+      "topics": []
     },
     {
       "key": "d4d69b1802c4f34c9cd879bc56aad9dd32392447",
@@ -548,26 +488,6 @@
       "itunes_duration": "00:51:32",
       "speakers": [
         "Joe Xfm"
-      ],
-      "topics": [
-        "adam"
-      ]
-    },
-    {
-      "key": "5b256fc3e299925d8b009525b679d3101c5da66d",
-      "title": "9 - Adam and Joe - XFM - 2004.06.12",
-      "published_at": "2026-11-19T06:35:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/9---Adam-and-Joe---XFM---2004-06-12-e3skth4",
-      "description": "Relive the hilarious world of Adam Buxton and Joe Cornish with the best moments from their legendary radio shows. Packed with outrageous comedy, ridiculous conversations, unforgettable characters, absurd sketches and plenty of laugh-out-loud moments, this is a celebration of one of Britain's favourite comedy partnerships. Whether you're a longtime fan or discovering Adam and Joe for the first time, sit back, relax and enjoy the comedy gold. Adam & Joe – classic comedy, brilliant banter and hours of entertainment.",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795029673098-cbf39710046aa.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO6027117371.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "24188468",
-      "itunes_duration": "00:24:55",
-      "speakers": [
-        "Joe Xfm",
-        "Adam Buxton",
-        "Joe Cornish"
       ],
       "topics": [
         "adam"
@@ -623,6 +543,26 @@
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "45230416",
       "itunes_duration": "00:46:36",
+      "speakers": [
+        "Joe Xfm",
+        "Adam Buxton",
+        "Joe Cornish"
+      ],
+      "topics": [
+        "adam"
+      ]
+    },
+    {
+      "key": "1d5e1c891725ba937b6c8ded026281063cca7a23",
+      "title": "4 - Adam and Joe - XFM - 2004.03.27",
+      "published_at": "2026-11-17T19:00:01+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/4---Adam-and-Joe---XFM---2004-03-27-e3si92i",
+      "description": "Relive the hilarious world of Adam Buxton and Joe Cornish with the best moments from their legendary radio shows. Packed with outrageous comedy, ridiculous conversations, unforgettable characters, absurd sketches and plenty of laugh-out-loud moments, this is a celebration of one of Britain's favourite comedy partnerships. Whether you're a longtime fan or discovering Adam and Joe for the first time, sit back, relax and enjoy the comedy gold. Adam & Joe – classic comedy, brilliant banter and hours of entertainment.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1794927855469-f197b47bec305.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO6472553756.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49350281",
+      "itunes_duration": "00:50:51",
       "speakers": [
         "Joe Xfm",
         "Adam Buxton",
@@ -1691,26 +1631,6 @@
       ]
     },
     {
-      "key": "34837a6559409040f99f45553b2cfd95048833ab",
-      "title": "#9 The Jon Richardson Podcast #9 – Featuring Al Pitcher",
-      "published_at": "2026-10-16T05:30:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/9-The-Jon-Richardson-Podcast-9--Featuring-Al-Pitcher-e3qii8e",
-      "description": "Step back into the BBC Radio 6 Music archives with Jon Richardson. Before becoming one of the UK’s best-known comedians, Jon brought his trademark overthinking, dry humour and brilliantly awkward observations to BBC 6 Music. Expect funny conversations, strange stories, music, guests and plenty of classic Jon Richardson moments as he dissects the little things in life that most of us would probably be better off ignoring. A nostalgic listen for fans of Jon Richardson, British comedy and classic BBC radio. Originally broadcast on BBC Radio 6 Music.",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1792089680761-102269b16ada6.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO4042394704.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "75700190",
-      "itunes_duration": "01:18:00",
-      "speakers": [
-        "Jon Richardson"
-      ],
-      "topics": [
-        "richardson",
-        "podcast",
-        "pitcher"
-      ]
-    },
-    {
       "key": "50fd15dd63a10ccce9222f138420534a27429581",
       "title": "#8 The Jon Richardson Podcast #8 – Featuring Jarred Christmas",
       "published_at": "2026-10-15T05:32:00+00:00",
@@ -2731,28 +2651,6 @@
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "71334558",
       "itunes_duration": "01:13:30",
-      "speakers": [
-        "Russell Howard",
-        "Jon Richardson"
-      ],
-      "topics": [
-        "russell",
-        "howard",
-        "richardson",
-        "podcast"
-      ]
-    },
-    {
-      "key": "d346126d1819b42b322f656229040d3d9ec8feb7",
-      "title": "#44 Russell Howard & Jon Richardson Podcast Episode 44",
-      "published_at": "2026-09-04T06:58:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/44-Russell-Howard--Jon-Richardson-Podcast-Episode-44-e3octav",
-      "description": "British comedians Russell Howard and Jon Richardson are longtime friends, former flatmates, and past co-hosts who famously worked together on BBC Radio 6 Music from 2006 to 2008. They frequently share comedic anecdotes about their early days living together and their contrasting personalities.",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1788634834227-460cff35f2302.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO9512286036.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "75122351",
-      "itunes_duration": "01:17:25",
       "speakers": [
         "Russell Howard",
         "Jon Richardson"
@@ -3929,28 +3827,6 @@
       ]
     },
     {
-      "key": "ae9deea78ea119dff8c79816e6de9da44d285f8c",
-      "title": "On The Hour - S1 EP 6 - with Chris Morris & Alan Partridge",
-      "published_at": "2026-08-07T16:59:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/On-The-Hour---S1-EP-6---with-Chris-Morris--Alan-Partridge-e3n2pt4",
-      "description": "On the Hour was a British radio programme that parodied current affairs broadcasting, broadcast on BBC Radio 4 between 1991 and 1992. Written by Chris Morris, Armando Iannucci,[1] Steven Wells, Andrew Glover, Stewart Lee, Richard Herring and David Quantick, On the Hour starred Morris as the overzealous and self-important principal anchor (for which he used his own full name). He was accompanied by a regular cast assembled by Iannucci, comprising Steve Coogan, Rebecca Front, Doon Mackichan, Patrick Marber and David Schneider, who portrayed assorted news reporters, presenters and interviewees.[2] On the Hour featured the first appearance of Coogan's character Alan Partridge as the \"Sports Desk\" reporter",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1786042918783-3a33e89da9fc7.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO9574146820.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26435340",
-      "itunes_duration": "00:27:14",
-      "speakers": [
-        "Alan Partridge"
-      ],
-      "topics": [
-        "hour",
-        "chris",
-        "morris",
-        "alan",
-        "partridge"
-      ]
-    },
-    {
       "key": "c99c52ae70a2c2bc6fc5af4cb48a4502cd1d6ceb",
       "title": "On The Hour - S1 EP 5 - with Chris Morris & Alan Partridge",
       "published_at": "2026-08-07T14:00:00+00:00",
@@ -3983,28 +3859,6 @@
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "27195544",
       "itunes_duration": "00:28:01",
-      "speakers": [
-        "Alan Partridge"
-      ],
-      "topics": [
-        "hour",
-        "chris",
-        "morris",
-        "alan",
-        "partridge"
-      ]
-    },
-    {
-      "key": "570bba230e5f05c09e1d5dcb1cebde9bcde34eb0",
-      "title": "On The Hour - S1 EP 3 - with Chris Morris & Alan Partridge",
-      "published_at": "2026-08-07T05:00:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/On-The-Hour---S1-EP-3---with-Chris-Morris--Alan-Partridge-e3n2pci",
-      "description": "On the Hour was a British radio programme that parodied current affairs broadcasting, broadcast on BBC Radio 4 between 1991 and 1992. Written by Chris Morris, Armando Iannucci,[1] Steven Wells, Andrew Glover, Stewart Lee, Richard Herring and David Quantick, On the Hour starred Morris as the overzealous and self-important principal anchor (for which he used his own full name). He was accompanied by a regular cast assembled by Iannucci, comprising Steve Coogan, Rebecca Front, Doon Mackichan, Patrick Marber and David Schneider, who portrayed assorted news reporters, presenters and interviewees.[2] On the Hour featured the first appearance of Coogan's character Alan Partridge as the \"Sports Desk\" reporter",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1786042117672-7a48b4f34b55b.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO8057975203.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "23308876",
-      "itunes_duration": "00:24:01",
       "speakers": [
         "Alan Partridge"
       ],
@@ -4311,26 +4165,29 @@
       ]
     },
     {
-      "key": "0a50fcf5ffbb64306a63ee5908c1660022b6cf5d",
-      "title": "Fall Asleep To All of JAMES ACASTERS SCRAPES from the Josh Widdicombe XFM SHOW",
-      "published_at": "2026-07-27T21:36:31+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Fall-Asleep-To-All-of-JAMES-ACASTERS-SCRAPES-from-the-Josh-Widdicombe-XFM-SHOW-e3mkdsk",
-      "description": "CABBAGE",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1785187638249-70912709c161c.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO4322904586.mp3",
+      "key": "43c0e6873dbbebec921157903b87f3798c3194e4",
+      "title": "#1 Winner Plays On The Complete Collection PART 1 - with Elis James and John Robins",
+      "published_at": "2026-07-29T05:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/1-Winner-Plays-On-The-Complete-Collection-PART-1---with-Elis-James-and-John-Robins-e3mm1kp",
+      "description": "Are you on email?",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1785276337035-bde253ea038ab.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO2575413412.mp3",
       "enclosure_type": "audio/mpeg",
-      "enclosure_length": "370899486",
-      "itunes_duration": "06:26:21",
+      "enclosure_length": "688198634",
+      "itunes_duration": "11:56:52",
       "speakers": [
-        "Josh Widdicombe"
+        "Elis James",
+        "John Robins"
       ],
       "topics": [
-        "asleep",
+        "winner",
+        "play",
+        "complete",
+        "collection",
+        "elis",
         "james",
-        "acasters",
-        "scrapes",
-        "josh",
-        "widdicombe"
+        "john",
+        "robins"
       ]
     },
     {
@@ -4503,29 +4360,6 @@
         "graham",
         "matthew",
         "crosby"
-      ]
-    },
-    {
-      "key": "5332372919921f9fe10de7d78e73c1265a83bebd",
-      "title": "Josh Widdicombe XFM #96 The Penultimate Episode – Ivo Graham, Tom Craine",
-      "published_at": "2026-07-22T14:00:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-96-The-Penultimate-Episode--Ivo-Graham--Tom-Craine-e3mcbck",
-      "description": "The final episode in the studio before the 4 Edinburgh shows. Lots of show legends are in the studio: James Acaster, Nish Kumar, Ivo Graham, Matthew Crosby, Tom Craine, Nathaniel Metcalfe, Suzi Ruffell.27th July 2015",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1784660136400-10d3446a67f2a.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO2101173862.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "35913081",
-      "itunes_duration": "00:37:00",
-      "speakers": [
-        "Ivo Graham",
-        "Tom Craine"
-      ],
-      "topics": [
-        "josh",
-        "widdicombe",
-        "penultimate",
-        "graham",
-        "craine"
       ]
     },
     {
@@ -5431,33 +5265,6 @@
       ]
     },
     {
-      "key": "ee17fe60c5226e87c5980a64b3412751c1198cd3",
-      "title": "Josh Widdicombe XFM #57 – Acaster Phones In, Adam Hills & Alex Brooker, Nish Kumar",
-      "published_at": "2026-07-07T19:48:32+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-57--Acaster-Phones-In--Adam-Hills--Alex-Brooker--Nish-Kumar-e3lpjdc",
-      "description": "Adam Hills & Alex Brooker join Josh in the studio, Nish Kumar has another entry for Nishipedia and James Acaster phones in.Broadcast on 4th August 2014.",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1783453616581-7f91584ee6e5.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO8048244792.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "48384603",
-      "itunes_duration": "00:49:51",
-      "speakers": [
-        "Alex Brooker"
-      ],
-      "topics": [
-        "josh",
-        "widdicombe",
-        "acaster",
-        "phones",
-        "adam",
-        "hills",
-        "alex",
-        "brooker",
-        "nish",
-        "kumar"
-      ]
-    },
-    {
       "key": "e8e9a580b3294f0f6cfa6a2b7b8d1c4608c9cfa5",
       "title": "Josh Widdicombe XFM #56 – Unexpected James Acaster, Lots of Nish Kumar, Suzi Ruffell",
       "published_at": "2026-07-02T10:29:00+00:00",
@@ -5507,6 +5314,28 @@
         "classic",
         "scrape",
         "lyons",
+        "nish",
+        "kumar"
+      ]
+    },
+    {
+      "key": "3cb8228e2e0a725133f2927d0b5ed494da06ea0e",
+      "title": "Josh Widdicombe XFM #54 – Ed Gamble, Iain Stirling, Nish Kumar",
+      "published_at": "2026-07-01T18:24:04+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-54--Ed-Gamble--Iain-Stirling--Nish-Kumar-e3lhgtb",
+      "description": "Ed Gamble and Iain Stirling join Josh in the studio. Nish shares another instalment of Nishipedia.Broadcast on 1st July 2014.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1782930204883-8d9e68b561a79.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO3596631596.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "43577172",
+      "itunes_duration": "00:44:54",
+      "speakers": [],
+      "topics": [
+        "josh",
+        "widdicombe",
+        "gamble",
+        "iain",
+        "stirling",
         "nish",
         "kumar"
       ]
@@ -6143,6 +5972,35 @@
       ]
     },
     {
+      "key": "450cbe72ecf765dff755a2b6105b94bfe6586565",
+      "title": "Josh Widdicombe XFM # 29 – Romesh Ranganathan, James Acaster Classic Scrape 26, Matthew Crosby",
+      "published_at": "2026-06-14T19:50:57+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM--29--Romesh-Ranganathan--James-Acaster-Classic-Scrape-26--Matthew-Crosby-e3kphrj",
+      "description": "Romesh Ranganathan joins Josh in the studio, James Acaster shares another Classic Scrape and Matthew Crosby reads from Morrisey and Kimberley Walsh's autobiographies.Broadcast on 23rd October 2013",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1781466625038-6b408871e98e1.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO9689163794.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49167923",
+      "itunes_duration": "00:50:40",
+      "speakers": [
+        "James Acaster Classic Scrape",
+        "Matthew Crosby",
+        "James Acaster"
+      ],
+      "topics": [
+        "josh",
+        "widdicombe",
+        "romesh",
+        "ranganathan",
+        "james",
+        "acaster",
+        "classic",
+        "scrape",
+        "matthew",
+        "crosby"
+      ]
+    },
+    {
       "key": "b9bde180225a14d44c6eec1366e9eb3356f2dbeb",
       "title": "Josh Widdicombe XFM # 28 – James Acaster Classic Scrape 25, Matthew Crosby",
       "published_at": "2026-06-11T18:14:58+00:00",
@@ -6392,32 +6250,6 @@
       ]
     },
     {
-      "key": "0a59c284f53875f225e9fe09a2e548dce8ce266d",
-      "title": "Josh Widdicombe XFM #19 -James Acaster Classic Scrape 17, Joe Lycett on the moon landing",
-      "published_at": "2026-05-26T05:15:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-19--James-Acaster-Classic-Scrape-17--Joe-Lycett-on-the-moon-landing-e3jq0f9",
-      "description": "James Acaster shares another Classic Scrape. Joe Lycett on the moon landing.Broadcast on 23rd July 2013.",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1779560185584-77ce5095fb56b.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO8808243230.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "30586670",
-      "itunes_duration": "00:31:51",
-      "speakers": [
-        "Joe Lycett",
-        "James Acaster"
-      ],
-      "topics": [
-        "josh",
-        "widdicombe",
-        "acaster",
-        "classic",
-        "scrape",
-        "lycett",
-        "moon",
-        "landing"
-      ]
-    },
-    {
       "key": "a2f817b8fe24a7c288ec7e97dd83474e86058acb",
       "title": "Josh Widdicombe XFM #18 – James Acaster vs Tom Craine: Battle of the Scrapes (Classic Scrape 16)",
       "published_at": "2026-05-21T18:46:08+00:00",
@@ -6523,6 +6355,34 @@
         "classic",
         "scrape",
         "lycett"
+      ]
+    },
+    {
+      "key": "1969410b64503b15e708f82528d87cb7f28b64de",
+      "title": "Josh Widdicombe XFM #14 – James Acaster returns with Classic Scrape 12, Joe Lycett, Elis James",
+      "published_at": "2026-05-17T18:13:03+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-14--James-Acaster-returns-with-Classic-Scrape-12--Joe-Lycett--Elis-James-e3jgddt",
+      "description": "James Acaster returns with a new Classic Scrape, Joe Lycett phones in and Elis James is in the studio.Broadcast on 4th June 2013.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1779041546913-3004829fceaeb.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO4395715918.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26423796",
+      "itunes_duration": "00:27:31",
+      "speakers": [
+        "James Acaster",
+        "Joe Lycett",
+        "Elis James James Acaster",
+        "Elis James"
+      ],
+      "topics": [
+        "josh",
+        "widdicombe",
+        "james",
+        "acaster",
+        "classic",
+        "scrape",
+        "lycett",
+        "elis"
       ]
     },
     {
@@ -6896,11 +6756,11 @@
 - 2026-12-10 — Fall Asleep to The Ricky Gervais Show Series 1 - 2 & 3 with Karl Pilkington — speakers: Karl Pilkington
 - 2026-12-09 — 40 Adam and Joe - XFM - 2005.11.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-07 — 38 Adam and Joe - XFM - 2005.10.22 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
+- 2026-12-07 — 37 Adam and Joe - XFM - 2005.10.15 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-06 — 36 Adam and Joe - XFM - 2005.10.08 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-03 — 34 Adam and Joe - XFM - 2005.09.24 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-02 — 32 Adam and Joe - XFM - 2005.05.21 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-02 — 31 Adam and Joe - XFM 2005.05.14 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
-- 2026-12-01 — 30 Adam and Joe - XFM - 2005.05.07 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-29 — Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais — speakers: Ricky Gervais
 - 2026-11-26 — 24 Adam and Joe - XFM - 2005.03.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-11-26 — 23 Adam and Joe - XFM - 2005.03.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
@@ -6908,19 +6768,16 @@
 - 2026-11-25 — 22 Adam and Joe - XFM - 2005.02.26 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-25 — 21 Adam and Joe - XFM - 2005.02.19 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-24 — 20 Adam and Joe - XFM - 2005.02.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
-- 2026-11-24 — 19 Adam and Joe - XFM - 2005.01.29 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
-- 2026-11-24 — 18 Adam and Joe - XFM - 2005.01.22 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
-- 2026-11-23 — 17 Adam and Joe - XFM - 2005.01.08 — speakers: Joe Xfm
 - 2026-11-23 — 16 Adam and Joe - XFM - 2004.12.18 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-23 — 15 Adam and Joe - XFM - 2004.12.11 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, joe cornish
 - 2026-11-23 — 14 Adam and Joe - XFM - 2004.11.20 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, joe cornish
-- 2026-11-21 — 12 Adam and Joe - XFM - 2004.11.06 — speakers: Joe Xfm
+- 2026-11-21 — 12Adam and Joe - XFM - 2004.11.06 — speakers: Joe Xfm
 - 2026-11-20 — 11 Adam and Joe - XFM - 2004.10.30 — speakers: Joe Xfm
 - 2026-11-19 — 10 Adam and Joe - XFM - 2004.10.23 — speakers: Joe Xfm
-- 2026-11-19 — 9 - Adam and Joe - XFM - 2004.06.12 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
 - 2026-11-19 — 8 - Adam & Joe - XFM - 2004.05.15 — speakers: Adam Buxton, Joe Cornish
 - 2026-11-18 — 7 - Adam and Joe - XFM - 2004.05.08 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
 - 2026-11-18 — 6 - Adam and Joe - XFM - 2004.05.01 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
+- 2026-11-17 — 4 - Adam and Joe - XFM - 2004.03.27 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
 - 2026-11-17 — 3 - Adam and Joe - XFM - 2003.10.04 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
 - 2026-11-16 — 2 - Adam and Joe - XFM - 2003.09.20 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
 - 2026-11-16 — 1. Adam and Joe XFM - 2003.08.30 — speakers: Joe Xfm, Adam Buxton, Joe Cornish
@@ -6971,7 +6828,6 @@
 - 2026-10-20 — #12 The Jon Richardson Podcast #12 – Featuring Will Smith — speakers: Will Smith, Jon Richardson
 - 2026-10-19 — #11 The Jon Richardson Podcast #11 – Featuring Hal Cruttenden — speakers: Jon Richardson
 - 2026-10-19 — #10 The Jon Richardson Podcast #10 – Featuring Arnab Chanda — speakers: Arnab Chanda, Jon Richardson
-- 2026-10-16 — #9 The Jon Richardson Podcast #9 – Featuring Al Pitcher — speakers: Jon Richardson
 - 2026-10-15 — #8 The Jon Richardson Podcast #8 – Featuring Jarred Christmas — speakers: Jon Richardson
 - 2026-10-14 — #7 The Jon Richardson Podcast #7 – Featuring Paul Sinha — speakers: Paul Sinha, Jon Richardson
 - 2026-10-13 — #6 The Jon Richardson Podcast #6 – Featuring Rufus Hound — speakers: Hound Step, Jon Richardson
@@ -7019,7 +6875,6 @@
 - 2026-09-07 — #47 Russell Howard & Jon Richardson Podcast Episode 47 — speakers: Russell Howard, Jon Richardson
 - 2026-09-06 — #46 Russell Howard & Jon Richardson Podcast Episode 46 — speakers: Russell Howard, Jon Richardson
 - 2026-09-05 — #45 Russell Howard & Jon Richardson Podcast Episode 45 — speakers: Russell Howard, Jon Richardson
-- 2026-09-04 — #44 Russell Howard & Jon Richardson Podcast Episode 44 — speakers: Russell Howard, Jon Richardson
 - 2026-09-03 — #43 Russell Howard & Jon Richardson Podcast Episode 43 — speakers: Russell Howard, Jon Richardson
 - 2026-09-03 — #42 Russell Howard & Jon Richardson Podcast Episode 42 — speakers: Russell Howard, Jon Richardson
 - 2026-09-03 — #41 Russell Howard & Jon Richardson Podcast Episode 41 — speakers: Russell Howard, Jon Richardson
@@ -7073,10 +6928,8 @@
 - 2026-08-08 — On The Hour - S2 EP 3 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-08 — On The Hour - S2 EP 2 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-08 — On The Hour - S2 EP 1- with Chris Morris & Alan Partridge — speakers: Alan Partridge
-- 2026-08-07 — On The Hour - S1 EP 6 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-07 — On The Hour - S1 EP 5 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-07 — On The Hour - S1 EP 4 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
-- 2026-08-07 — On The Hour - S1 EP 3 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-06 — On The Hour - S1 EP 2 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-06 — On The Hour - S1 EP 1 - with Chris Morris & Alan Partridge — speakers: Alan Partridge
 - 2026-08-05 — Sean Lock's 15 Minutes of Misery - Episode 6 — speakers: Sean Lock
@@ -7090,14 +6943,13 @@
 - 2026-08-01 — Elis' Gig Diaries The Complete Collection - Elis James and John Robins — speakers: John Robins
 - 2026-07-31 — A Robins Amongst The Pigeons The Complete Collection - Elis James and John Robins (Radio X) — speakers: John Robins
 - 2026-07-29 — Fall Asleep to ALL of Winner Plays On The Complete Collection - with Elis James and John Robins — speakers: Elis James, John Robins
-- 2026-07-27 — Fall Asleep To All of JAMES ACASTERS SCRAPES from the Josh Widdicombe XFM SHOW — speakers: Josh Widdicombe
+- 2026-07-29 — #1 Winner Plays On The Complete Collection PART 1 - with Elis James and John Robins — speakers: Elis James, John Robins
 - 2026-07-27 — Best of James Acaster Podcast - Fubar Radio — speakers: Fubar Radio
 - 2026-07-26 — Josh Widdicombe XFM #101 Edinburgh Fringe 2015 – James Acaster, Ed Gamble, Joe Lycett, Nish Kumar — speakers: Edinburgh Fringe, James Acaster, Ed Gamble, Joe Lycett, Joe Ly
 - 2026-07-25 — Josh Widdicombe XFM #100 Edinburgh Fringe 2015 – James Acaster, Nish Kumar, Ivo Graham — speakers: Edinburgh Fringe, James Acaster, Ivo Graham, Nish Kumar
 - 2026-07-24 — Josh Widdicombe XFM #99 Edinburgh Fringe 2015 – James Acaster, Ed Gamble, Nish Kumar, Matthew Crosby — speakers: Edinburgh Fringe, James Acaster, Ed Gamble, Matthew Crosby, Ed Gimble
 - 2026-07-23 — Josh Widdicombe XFM #98 Edinburgh Fringe 2015 – James Acaster, Nish Kumar, Matthew Crosby — speakers: Edinburgh Fringe, James Acaster, Matthew Crosby, Nish Kumar
 - 2026-07-22 — Josh Widdicombe XFM #97 The Final Episode – James Acaster, Nish Kumar, Ivo Graham, Matthew Crosby — speakers: James Acaster, Ivo Graham, Matthew Crosby
-- 2026-07-22 — Josh Widdicombe XFM #96 The Penultimate Episode – Ivo Graham, Tom Craine — speakers: Ivo Graham, Tom Craine
 - 2026-07-22 — Josh Widdicombe XFM #95 – Tom Allen, Matthew Crosby — speakers: Tom Allen, Matthew Crosby, Call My Josh
 - 2026-07-22 — Josh Widdicombe XFM #94 – Rhys James, Ivo Graham — speakers: Rhys James, Ivo Graham Rhys James, Ivo Graham
 - 2026-07-21 — Josh Widdicombe XFM #93 – Nish Kumar, Ivo Graham — speakers: Ivo Graham Nish, Ivo Graham
@@ -7136,9 +6988,9 @@
 - 2026-07-08 — Josh Widdicombe XFM #60 Edinburgh Fringe 2014 - James Acaster Classic Scrape 33, Nish Kumar — speakers: James Acaster
 - 2026-07-08 — Josh Widdicombe XFM #59 Edinburgh Fringe 2014 - James Acaster Classic Scrape 32, Romesh Ranganathan — speakers: James Acaster
 - 2026-07-08 — Josh Widdicombe XFM #58 – Mike Wozniak Returns, Tom Rosenthal, Nish Kumar — speakers: Mike Wozniak Returns, Tom Rosenthal, Mike Wozniak, Nish Kumar
-- 2026-07-07 — Josh Widdicombe XFM #57 – Acaster Phones In, Adam Hills & Alex Brooker, Nish Kumar — speakers: Alex Brooker
 - 2026-07-02 — Josh Widdicombe XFM #56 – Unexpected James Acaster, Lots of Nish Kumar, Suzi Ruffell — speakers: James Acaster, Suzi Ruffell
 - 2026-07-02 — Josh Widdicombe XFM #55 – James Acaster Classic Scrape 31, Zoe Lyons, Nish Kumar — speakers: James Acaster Classic Scrape, James Acaster, Nish Kum
+- 2026-07-01 — Josh Widdicombe XFM #54 – Ed Gamble, Iain Stirling, Nish Kumar
 - 2026-07-01 — Josh Widdicombe XFM #53 – Romesh Ranganathan, Harriet Kemsley — speakers: Harriet Kemsley
 - 2026-07-01 — Josh Widdicombe XFM #52 – James Acaster Returns, Tim Key — speakers: James Acaster Returns, Tim Key, James Acaster
 - 2026-07-01 — Josh Widdicombe XFM #51 – James Bannon, Tom Parry, Nish Kumar — speakers: James Bannon, Tom Parry, Tom Pary
@@ -7163,6 +7015,7 @@
 - 2026-06-22 — Josh Widdicombe XFM #32 – Jack Dee, James Acaster Classic Scrape 28, Matthew Crosby — speakers: Jack Dee, James Acaster Classic Scrape, Matthew Crosby, James Acaster
 - 2026-06-16 — Josh Widdicombe XFM #31 – Joe Lycett in the studio, Nick Helm — speakers: Joe Lycett, Nick Helm Joe Lycett, Nick Helm
 - 2026-06-15 — Josh Widdicombe XFM #30 – James Acaster Classic Scrape 27, Adam Hills, Matthew Crosby — speakers: James Acaster Classic Scrape, Matthew Crosby, James Acaster, Adam Hill
+- 2026-06-14 — Josh Widdicombe XFM # 29 – Romesh Ranganathan, James Acaster Classic Scrape 26, Matthew Crosby — speakers: James Acaster Classic Scrape, Matthew Crosby, James Acaster
 - 2026-06-11 — Josh Widdicombe XFM # 28 – James Acaster Classic Scrape 25, Matthew Crosby — speakers: James Acaster Classic Scrape, Matthew Crosby, James Acaster, David Beckham
 - 2026-06-11 — Josh Widdicombe XFM # 27 – James Acaster Classic Scrape 24, Matthew Crosby — speakers: James Acaster Classic Scrape, Matthew Crosby, James Acaster
 - 2026-06-09 — Josh Widdicombe XFM # 26 – James Acaster Classic Scrape 23, Matthew Crosby — speakers: James Acaster Classic Scrape, Matthew Crosby, James Acaster
@@ -7172,11 +7025,11 @@
 - 2026-05-28 — Josh Widdicombe XFM #22 – John Robins, Sara Pascoe, James Acaster Classic Scrape 20, Joe Lycett — speakers: John Robins, Sara Pascoe, James Acaster Classic Scrape, Joe Lycett Josh, James Acaster, Joe Lycett
 - 2026-05-27 — Josh Widdicombe XFM #21: James Acaster Classic Scrape 19, Joe Lycett, Charlie Baker — speakers: James Acaster Classic Scrape, Joe Lycett, Charlie Baker, James Acaster
 - 2026-05-26 — Josh Widdicombe XFM #20 – Holly Walsh, James Acaster Classic Scrape 18 — speakers: Holly Walsh, James Acaster Classic Scrape, James Acaster
-- 2026-05-26 — Josh Widdicombe XFM #19 -James Acaster Classic Scrape 17, Joe Lycett on the moon landing — speakers: Joe Lycett, James Acaster
 - 2026-05-21 — Josh Widdicombe XFM #18 – James Acaster vs Tom Craine: Battle of the Scrapes (Classic Scrape 16) — speakers: James Acaster, Tom Craine
 - 2026-05-20 — Josh Widdicombe XFM # 17 – James Acaster Classic Scrape 15, Joe Lycett — speakers: James Acaster Classic Scrape, Joe Lycett James Acaster, Joe Lycett
 - 2026-05-19 — Josh Widdicombe XFM #16 – James Acaster Classic Scrape 14, Joe Lycett, Nick Helm — speakers: James Acaster Classic Scrape, Joe Lycett, Nick Helm
 - 2026-05-18 — Josh Widdicombe XFM #15 – Nish Kumar, James Acaster Classic Scrape 13, Joe Lycett — speakers: James Acaster Classic Scrape, Joe Lycett
+- 2026-05-17 — Josh Widdicombe XFM #14 – James Acaster returns with Classic Scrape 12, Joe Lycett, Elis James — speakers: James Acaster, Joe Lycett, Elis James James Acaster, Elis James
 - 2026-05-16 — Josh Widdicombe XFM #13 – Isy Suttie, Joe Lycett on a Jewellery Heist — speakers: Joe Lycett
 - 2026-05-13 — Josh wIddicombe XFM #12 – Tom Rosenthal, Joe Lycett on JLS Splitting Up — speakers: Tom Rosenthal, Joe Lycett
 - 2026-05-12 — Josh Widdicombe XFM #11 – James Acaster Classic Scrape 11, Joe Lycett on the US Masters — speakers: James Acaster Classic Scrape, Joe Lycett, James Acaster

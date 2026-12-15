@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
-- last_modified: `Thu, 10 Dec 2026 00:10:00 GMT`
+- fetched_at: `2026-12-15T12:00:07+00:00`
+- checked_at: `2026-12-15T12:00:07+00:00`
+- last_modified: `Tue, 15 Dec 2026 00:15:09 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-15T12:00:07+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -27,6 +27,28 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "ad11af4b0dcd7f4051fd47540f99dad8fff70254",
+      "title": "Social Media - The New Cigarettes?",
+      "published_at": "2026-12-15T00:05:00+00:00",
+      "link": null,
+      "description": "Will the UK's under-16 social media ban actually work? How has GK Barry’s very public breakup shown the risks of making your relationship your content? Are Apprentice candidates all grifters? The UK's social media ban for under-16s is coming into effect from next May. Richard Osman and Marina Hyde discuss how realistic the ban will be, and where this may leave young creators. Podcaster GK Barry and footballer Ella Rutherford have split up. Rutherford's bombshell statement is causing shockwaves across the internet. How do you manage a breakup when your love life is also your content? As another Apprentice alumnus is under fire for making millions fraudulently, Richard counts down some of the show's most troublesome graduates. From Katie Hopkins to Stuart Baggs, what is it about the show that attracts such interesting characters? Katie Hopkins' TLC show: https://www.youtube.com/watch?v=BlILHQ0DXFA On Christmas Day, Octopus Energy is offering up to two hours of free electricity as part of Happy Hours: their reward programme for using a little less when the grid is stressed. If you’re part of Octoplus, you can already join in, if you’re not yet, visit octopus.energy /happy to check if you’re eligible and find out more. Sign up before 20th December to enter. Give the gift of The Rest Is Entertainment membership this Christmas. Treat yourself or a fellow fan to bonus episodes, ad-free listening, a members' newsletter, and more . You know Goalhanger better than anyone, and we always love to hear from you. Tell us how we can make it better in this audience survey. It only takes around 10 minutes: https://www.questionpro.com/t/AXiH4ZBAVEv?custom3=TRIE Video Editor: Louis Mealing & Adam Thornton Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Filmed at ⁠www.westdigitalstudios.com ⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/605431d0-f7e5-11f1-b909-6f743ac0f187/image/e8a01273314908b1ffdb52d4cbb2fcfc.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1069499335.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3397",
+      "speakers": [
+        "GK Barry",
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "social",
+        "media",
+        "cigarettes"
+      ]
+    },
     {
       "key": "4c59faccaae0f9fdc9b41904f5324b702cf417db",
       "title": "Spotify Wrapped: A Conspiracy?",
@@ -7525,6 +7547,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Social Media - The New Cigarettes? — speakers: GK Barry, Richard Osman, Marina Hyde
 - 2026-12-10 — Spotify Wrapped: A Conspiracy? — speakers: Michael Cain, Richard Osman, Marina Hyde
 - 2026-12-08 — Who Should Pay to Save the BBC? — speakers: Richard Osman, Marina Hyde
 - 2026-12-03 — Amelia Dimoldenberg: My DMs with Drake & Dumping Chicken Shop Date — speakers: Amelia Dimoldenberg, Richard Osman, Chicken Sh, Marina Hyde

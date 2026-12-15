@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"djEuMi4wOjE3OTcyMTcyMzk4OTY="`
+- fetched_at: `2026-12-15T12:00:07+00:00`
+- checked_at: `2026-12-15T12:00:07+00:00`
+- etag: `"djEuMi4wOjE3OTczMDM2Mzk5NzU="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-15T12:00:07+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,25 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "7ab4817dd9aa662645f82ed81bf690f8d75ca842",
+      "title": "S17 Ep 943: ‘There was a lot of sexual tension’",
+      "published_at": "2026-12-15T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-943-there-was-a-lot-of-sexual-tension",
+      "description": "First up, David and Joe discuss the pros and cons of David’s new office, which it turns out he’s pretty happy with. Then, in a conversational left turn that nobody saw coming, David wants to tell Joe about a very ‘amorous’ coffee shop encounter. The cafe in question is not that near to where David lives so he only goes there occasionally - but he’s definitely picked up on a lot of sexual tension from the gentleman who works there. Intrigued and slightly confused? Yes, so was Joe… FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b1bc46bdec3a773ed5dc745/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "46337462",
+      "itunes_duration": "48:16",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "tension"
+      ]
+    },
     {
       "key": "6240e2a445bc92a906b6cb0668548c81bbb9ef21",
       "title": "S17 Ep 942 Vault Mondays: Cantona and Deschamps",
@@ -17161,6 +17180,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — S17 Ep 943: ‘There was a lot of sexual tension’ — speakers: Joe Wilkinson, David Earl
 - 2026-12-14 — S17 Ep 942 Vault Mondays: Cantona and Deschamps — speakers: Joe Wilkinson, David Earl
 - 2026-12-11 — S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows — speakers: Listener’s Mailbag, Joe Wilkinson, David Earl
 - 2026-12-10 — S17 Ep 940: David’s Very Quiet New Office — speakers: David’s Very Quiet, Joe Wilkinson, David Earl

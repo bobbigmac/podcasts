@@ -3,10 +3,12 @@
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
 - fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
+- checked_at: `2026-12-15T12:00:07+00:00`
 - etag: `"12098d-6624f0690d029"`
 - last_modified: `Thu, 10 Dec 2026 22:23:32 GMT`
 - max_episodes_per_feed: `2000`
+- status: `error`
+- last_error: <urlopen error timed out>
 
 <!-- FEED_JSON -->
 ```json
@@ -5129,7 +5131,17 @@
         "podcast"
       ]
     }
-  ]
+  ],
+  "fetch": {
+    "error_since": "2026-12-15T12:00:07+00:00",
+    "status": "error",
+    "checked_at": "2026-12-15T12:00:07+00:00",
+    "consecutive_failures": 1,
+    "error": {
+      "status": null,
+      "message": "<urlopen error timed out>"
+    }
+  }
 }
 ```
 <!-- /FEED_JSON -->

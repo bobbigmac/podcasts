@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-12-11T23:26:27+00:00`
-- checked_at: `2026-12-11T23:26:27+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RZNU5qZzROREF4TVRnPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-15T12:00:07+00:00`
+- checked_at: `2026-12-15T12:00:07+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1Rjek1UUTBNems1TnpnPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-12-11T23:26:27+00:00",
+  "fetched_at": "2026-12-15T12:00:07+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "9991ec2527a1f298d26a378fe3b97d440d452bb1",
+      "title": "Help I Shaved In An Earthquake | And A Twink On The Brink",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/help-i-shaved-in-an-earthquake-and-a-twink-on-the-brink",
+      "description": "WARNING! If there are any little ears listening, now’s your chance to leave the room! We’re about to discuss Elf on the Shelf, so consider this your official warning... With the big day fast approaching, Jordan North and William Hanson are getting into the Christmas spirit. Is William’s tree up yet? What’s sitting on top? And what are the boys’ REAL opinions on Elf on the Shelf? Or, as William likes to call it... A Twink on the Brink! Plus, the Dilemma Daddies are back sorting out your problems. One G&Diva has a rather close shave with an earthquake, while another listener needs some SERIOUS advice on butter etiquette. -- G&Divas! We’re playing a live show at the Gramercy Theatre in Manhattan on Tuesday 30 March 2027. It’s Sexted and the City! For tickets and all the details, go to sextedmyboss.com/live. -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1797264840293-95c2db80-87d1-4f63-a367-c4e7d68500c2.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b2008b52c56c21d332f4ec2/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=nQT0UcUEafWykgM6Iy1LXtCiQ-rc3ag5EEN4-cNalvs",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "44032000",
+      "itunes_duration": "45:51",
+      "speakers": [
+        "William Hanson",
+        "Jordan North"
+      ],
+      "topics": [
+        "earthquake",
+        "twink",
+        "brink"
+      ]
+    },
     {
       "key": "bd58ab2bbf606c2b9bb775f93905ee5b051ccfc9",
       "title": "We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street…",
@@ -15621,6 +15642,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Help I Shaved In An Earthquake | And A Twink On The Brink — speakers: William Hanson, Jordan North
 - 2026-12-11 — We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street… — speakers: William Hanson, Jordan North
 - 2026-12-08 — Help There’s Bollocks On My Book | And Jordan’s Living A Lie?! — speakers: Jordan North, William Hanson
 - 2026-12-04 — Fart and Pee Special | And We’re The New Love Island Hosts?! — speakers: Jordan North, William Hanson
