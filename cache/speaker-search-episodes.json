@@ -609,6 +609,29 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:fd34618db7bf",
+        "feed_title": "Scared To Dance Podcast",
+        "source_rss_url": "https://audioboom.com/channels/5162283.rss",
+        "dedupe_key": "5bd141365edaeb7ac5e51566d1870e6a013f77ef",
+        "episode_key": "5bd141365edaeb7ac5e51566d1870e6a013f77ef",
+        "title": "Nish Kumar - Bob Dylan, DJing at Glastonbury with James Acaster and existential bangers",
+        "published_at": "2026-09-17T06:34:30Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "In episode 6, host Paul Richards talks to comedian and broadcaster Nish Kumar about his new stand-up show, Angry Humour From a Really Nice Guy. They discuss the strange economics of the Edinburgh Fringe, his entry point into music at eighteen and how he thinks we've all become far too reliant on big tech. They also cov",
+        "audio_url": "https://audioboom.com/posts/8953619.mp3?modified=1796054501&sid=5162283&source=rss",
+        "link_url": "https://podcasts.apple.com/gb/podcast/nish-kumar-bob-dylan-djing-at-glastonbury-with-james/id1856271036?i=1000790311340&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar",
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
         "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
@@ -35387,6 +35410,29 @@
         "feed_image_url": null,
         "description": "In episode 6, host Paul Richards talks to comedian and broadcaster Nish Kumar about his new stand-up show, Angry Humour From a Really Nice Guy. They discuss the strange economics of the Edinburgh Fringe, his entry point into music at eighteen, and how he thinks we've all become far too reliant on big tech. They also co",
         "audio_url": "https://audioboom.com/posts/8953619.mp3?modified=1789626991&sid=5162283&source=rss",
+        "link_url": "https://podcasts.apple.com/gb/podcast/nish-kumar-bob-dylan-djing-at-glastonbury-with-james/id1856271036?i=1000790311340&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar",
+          "James Acaster"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:fd34618db7bf",
+        "feed_title": "Scared To Dance Podcast",
+        "source_rss_url": "https://audioboom.com/channels/5162283.rss",
+        "dedupe_key": "5bd141365edaeb7ac5e51566d1870e6a013f77ef",
+        "episode_key": "5bd141365edaeb7ac5e51566d1870e6a013f77ef",
+        "title": "Nish Kumar - Bob Dylan, DJing at Glastonbury with James Acaster and existential bangers",
+        "published_at": "2026-09-17T06:34:30Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "In episode 6, host Paul Richards talks to comedian and broadcaster Nish Kumar about his new stand-up show, Angry Humour From a Really Nice Guy. They discuss the strange economics of the Edinburgh Fringe, his entry point into music at eighteen and how he thinks we've all become far too reliant on big tech. They also cov",
+        "audio_url": "https://audioboom.com/posts/8953619.mp3?modified=1796054501&sid=5162283&source=rss",
         "link_url": "https://podcasts.apple.com/gb/podcast/nish-kumar-bob-dylan-djing-at-glastonbury-with-james/id1856271036?i=1000790311340&uo=4",
         "duration_seconds": null,
         "enclosure_bytes": null,

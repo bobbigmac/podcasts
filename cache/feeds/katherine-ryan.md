@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"djEuMi4wOjE3OTY5MTg0MDI4NTE="`
+- fetched_at: `2026-12-16T17:13:05+00:00`
+- checked_at: `2026-12-16T17:13:05+00:00`
+- etag: `"djEuMi4wOjE3OTczNzE4NDE1ODc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-16T17:13:05+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,43 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "9a0567df7c680677858fe8dc04861620c3ffa038",
+      "title": "Trousersnake",
+      "published_at": "2026-12-15T21:56:57+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/trousersnake",
+      "description": "This holiday season, Katherine's Telling Everybody Everything in the lead up to Christmas. Turns out the BBL is not zero out of ten pain and does hurt a teeny bit if you forget paracetamol, and Bobby hasn't got the strong stomach that it takes to be a nurse. We're back in London and we've been watching 'Timberlake', the Justin Timberlake documentary wherein he 'apologises to absolutely f*cking no one' for anything on Apple TV. The reviews broadly say, 'he's a great performer, terrible man', but we think he's probably only medium arrogant, especially after receiving some of this week's dilemmas via 07932083977. WOW WOW WOW you ladies need to set your standards higher in 2027. Should I stay with my first boyfriend while he navigates his anger issues? Should I get back with my abusive addict ex husband? Should I stay with this nice man or resume my relationship with the guy in debt who didn't support me while our children were babies? Red flags all over the damn place this Christmas. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797371382791-6488b5b2-8a91-46f3-a376-15539de439c9.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b21b7a9c923f293a19a334a/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "41163881",
+      "itunes_duration": "28:34",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "trousersnake"
+      ]
+    },
+    {
+      "key": "be8aa300da6314b803b5d214e2fc784bf5226c1d",
+      "title": "Walked Home From BBL",
+      "published_at": "2026-12-14T19:35:26+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/walked-home-from-bbl",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. Why? Because we have no producers stopping us and we hope you're at home relaxing with enough free time to listen. If you have little ears around, yes there may be swearing but there will NEVER be any non-festive suggestions about the magic of Father Christmas. Today's episode is recorded 3 hours out from Katherine's mini BBL at the Coppergate Clinic in her beloved Yorkshire, but expect dilemma fixing from a host of holiday guests including Bobby, Violet, Andrew Johnston @mandrewbrawnston, Kerrie Ryan, and perhaps even a cheeky little hard launch of someone's boyfriend. Get your whasapps in on 07932083977 or @kathbum or tellingeverybodyeverything@gmail.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797276636635-558ac709-5742-4f19-a5a7-0b3e677f70d6.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b2044fe421133bd588c554c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "34993550",
+      "itunes_duration": "24:17",
+      "speakers": [
+        "Walked Home",
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "home"
+      ]
+    },
     {
       "key": "67bd5ed1c84bcba860f3ab8e2193585bbd802adb",
       "title": "Anthony Joshua and The Lobster Salad",
@@ -6709,6 +6746,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Trousersnake — speakers: Katherine Ryan
+- 2026-12-14 — Walked Home From BBL — speakers: Walked Home, Katherine Ryan
 - 2026-12-10 — Anthony Joshua and The Lobster Salad — speakers: Anthony Joshua, Lobster Salad, Katherine Ryan
 - 2026-12-01 — Who Edwards? (Doc Pulled) — speakers: Doc Pulled, Katherine Ryan
 - 2026-11-25 — You Can See Everything — speakers: Katherine Ryan
