@@ -2,9 +2,9 @@
 
 - slug: `table-manners-with-jessie-and-lennie-ware`
 - source: `https://feeds.acast.com/public/shows/tablemanners`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- etag: `"djEuMi4wOjE3OTY3NzgwMzk2MTA="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczODI4Mzk3ODM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.acast.com/tablemanners",
   "description": "Jessie Ware hosts a podcast about food, family, and everything in between, with a bit of help from her chef extraordinaire mum Lennie. Each week guests from music, culture and politics drop by for a bite and a bit of a natter.",
   "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1759243684460-725c2b42-a8c7-4e1c-9782-a4e2932242be.jpeg",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,26 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "7a38250f90502ddfc55907a5b383ffb3083cf9b4",
+      "title": "Rosie Huntington-Whiteley",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "link": "https://shows.acast.com/tablemanners/episodes/rosie-huntington-whiteley",
+      "description": "This week we have the gorgeous Rosie Huntington-Whiteley joining us for lunch! Rosie is known for her incredible modelling career and those iconic Victoria’s Secret shows, but she’s also an actress, business woman and has recently launched her own lifestyle brand. We chatted about her growing up in the Devon countryside, her love of roast dinners, horse riding and skiing, what it was like returning to the Victoria’s Secret runway all these years later, her love of handwritten notes and how to find the perfect Christmas present for her fiancé Jason Statham! Such a lovely afternoon with you Rosie - thank you for coming round. Rosie’s new lifestyle brand ‘Mémoire' is available online now. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1797371034566-9ce235d0-db16-4489-b5bb-34ab901cc6ec.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b21707b1f2bd8aab216fcbc/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "43388342",
+      "itunes_duration": "45:11",
+      "speakers": [
+        "Rosie Huntington-Whiteley"
+      ],
+      "topics": [
+        "rosie",
+        "huntington",
+        "whiteley"
+      ]
+    },
     {
       "key": "06f725ee880b730bee67f96c1ef77503490c1af6",
       "title": "Jack Lowden",
@@ -7651,6 +7671,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Rosie Huntington-Whiteley — speakers: Rosie Huntington-Whiteley
 - 2026-12-09 — Jack Lowden — speakers: Jack Lowden
 - 2026-12-02 — Suzy Eddie Izzard — speakers: Suzy Eddie Izzard
 - 2026-11-25 — Mo Gilligan — speakers: Mo Gilligan

@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"djEuMi4wOjE3OTY5NjI4MzkzNjA="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczOTQ4MzkzNzk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2e39d812491d730c2e3703e9e6952bdaf4b2d7f6",
+      "title": "TV OF THE YEAR • with guests John & Joel of The Dream Factory podcast! #700",
+      "published_at": "2026-12-16T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "Welcome, welcome, welcome to the Distraction Pieces Podcast with Scroobius Pip! This week Pip is joined by the regular yearly guests John & Joel to highlight the best of the year's TV, in perfect timing for the festive period! It's a lovely catchup of course, but the main focus is paying attention to the best TV series from the past year (be it new arrivals or new seasons of existing shows). As you will hopefully know, these folks are a trusted pair of hands and will make sure you are availed of all locations where to stream all of the shows mentioned, so be sure to keep some form of writing utensil or note making app to hand cos you'll want to get these listed. There's been so much coming out that even if you think you cleared the decks this year, you'll surely hear something mentioned in this ep that'll raise yer eyebrows... Enjoy, it's a lovely one! PIP'S PATREON PAGE if you're of a supporting nature THE DREAM FACTORY SPEECH DEVELOPMENT WEBSTORE PIP TWITCH • (music stuff) PIP INSTAGRAM PIP TWITTER PIP PATREON PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1797330956603-d7906c4a-0b6c-43b9-b287-19032620e7ab.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b211d5a47aea6f3d16569fd/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "161638018",
+      "itunes_duration": "1:07:15",
+      "speakers": [
+        "guests John"
+      ],
+      "topics": [
+        "year",
+        "guest",
+        "john",
+        "joel",
+        "dream",
+        "factory",
+        "podcast"
+      ]
+    },
     {
       "key": "74d9d4b9e24f83fb40f2e9fadec4900f422190af",
       "title": "LIANNE LA HAVAS (Blood / Disarray / At Last I Am Free) • Friday Rewind",
@@ -20172,6 +20196,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — TV OF THE YEAR • with guests John & Joel of The Dream Factory podcast! #700 — speakers: guests John
 - 2026-12-11 — LIANNE LA HAVAS (Blood / Disarray / At Last I Am Free) • Friday Rewind
 - 2026-12-09 — JAMES BERTIE • your new chief of clip comedy has arrived (The People Files) #699 — speakers: James Bertie
 - 2026-12-04 — JON RONSON (The Castle / The Psychopath Test / ...Stare At Goats) • Friday Rewind

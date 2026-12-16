@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-15T12:00:07+00:00`
-- checked_at: `2026-12-15T12:00:07+00:00`
-- etag: `"djEuMi4wOjE3OTczMDM2Mzk5NzU="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczOTAwMzk3ODA="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-15T12:00:07+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,27 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "5c8a6b36abc8cfbab5347ad4a320df323a3d9860",
+      "title": "S17 Ep 944: Wi-Fi Trouble and an Emergency Briefing",
+      "published_at": "2026-12-16T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-944-wi-fi-trouble-and-an-emergency-briefing",
+      "description": "Apologies about the opening of the show, as there are a lot of technical problems (again). But once they’re all sorted, Joe tells David about the People’s Emergency Briefing - a film he’s just watched featuring Chris Packham about our climate and nature crisis. And there’s more info on that here: NationalEmergencyBriefing . Then later in the show, they chat about David’s neighbourhood dog walking group, playing characters rather than being themselves and podcasts that are coming to an end. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b1bc5aac291d40ae01081fc/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "103442048",
+      "itunes_duration": "43:06",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "trouble",
+        "emergency",
+        "briefing"
+      ]
+    },
     {
       "key": "7ab4817dd9aa662645f82ed81bf690f8d75ca842",
       "title": "S17 Ep 943: ‘There was a lot of sexual tension’",
@@ -17180,6 +17201,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — S17 Ep 944: Wi-Fi Trouble and an Emergency Briefing — speakers: Joe Wilkinson, David Earl
 - 2026-12-15 — S17 Ep 943: ‘There was a lot of sexual tension’ — speakers: Joe Wilkinson, David Earl
 - 2026-12-14 — S17 Ep 942 Vault Mondays: Cantona and Deschamps — speakers: Joe Wilkinson, David Earl
 - 2026-12-11 — S17 Ep 941 Listener’s Mailbag: Estate Agents and Gameshows — speakers: Listener’s Mailbag, Joe Wilkinson, David Earl

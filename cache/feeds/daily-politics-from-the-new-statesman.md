@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-13T05:57:25+00:00`
-- checked_at: `2026-12-13T05:57:25+00:00`
-- etag: `"djEuMi4wOjE3OTcwOTEyMzk2Mjk="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczNTIyNzgzMDg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-13T05:57:25+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "42120eb8b707ace0e982bcf64c7cca226bff261a",
+      "title": "Burnham's China reset",
+      "published_at": "2026-12-15T16:31:18+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/burnhams-china-reset",
+      "description": "Yesterday, Andy Burnham met Xi Jinping at the G20 in Florida. In January, China’s prime minister Li Qiang is expected in Britain. This will be the most senior Chinese diplomatic visit since Xi Jinping's state visit over a decade ago. The 2015 visit was the crowning moment of a “golden era” for UK-China relations, as the Tory government dubbed it at the time, but it soon collapsed. However, under Labour, relations are thawing. Meanwhile, Brussels wants Britain to match its tariffs on China. Can Andy Burnham keep both Beijing and Brussels happy? Mehreen Khan is joined by Lucy Fisher, Whitehall Editor at the Financial Times. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797351283651-7074dabe-986f-4028-b8a3-12e61fbc3c28.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b21667878d6ae372e721d6d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "68352140",
+      "itunes_duration": "35:33",
+      "speakers": [
+        "Andy Burnham",
+        "Xi Jinping",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "burnham",
+        "china",
+        "reset"
+      ]
+    },
     {
       "key": "b2cfc94c674b56153db7bdd9d11b48d9fdb350eb",
       "title": "Rishi Sunak wants your boss to spend more on AI",
@@ -33261,6 +33284,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Burnham's China reset — speakers: Andy Burnham, Xi Jinping, Anoosh Chakelian, Oli Dugmore
 - 2026-12-12 — Rishi Sunak wants your boss to spend more on AI — speakers: Will Dunn, Anoosh Chakelian, Oli Dugmore
 - 2026-12-10 — Is Kemi Badenoch back on track? — speakers: Kemi Badenoch, Anoosh Chakelian, Oli Dugmore
 - 2026-12-07 — Take back control, ten years on — speakers: Andy Burnh, Anoosh Chakelian, Oli Dugmore

@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-13T05:57:25+00:00`
-- checked_at: `2026-12-13T05:57:25+00:00`
-- etag: `"djEuMi4wOjE3OTcxMjAzOTkyNzc="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczNzk1OTkzNzQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-13T05:57:25+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,28 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "54ef6c899706e7245807545371c87c7a038dfa84",
+      "title": "Did You Ever Have Toll Roads in Senegal?",
+      "published_at": "2026-12-16T00:06:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/did-you-ever-have-toll-roads-in-senegal",
+      "description": "Another week at The Socially Distant Sports Bar , where Mike Bubbins, Steff Garrero and Swansea's very own 'Colin Wanker' , Elis James, have some rather important sporting business to discuss. Because this week, Elis has lived out the dream of pretty much every football supporter in the country. He's given the pre-match team talk to his beloved Swansea City. And not before just any match. Before the South Wales derby against Cardiff. What did he say? We'll never know, because he refused to have it recorded. But we can only assume he spent so long explaining the Rebecca Riots that the Swansea players promised to beat Cardiff 3-0 just to get him to stop. Which, remarkably, is exactly what happened. In all seriousness, well done, El. And judging by the result, you've already outperformed former Cardiff manager Neil Warnock. Once the celebrations are over, we get around to some actual sport. Elis takes us back to Wales against Brazil in 1983 , Steff has uncovered a magnificent strongman contest featuring Jón Páll Sigmarsson and Geoff Capes , and Mike introduces us to the wonderful world of ice hockey enforcers. Sorry. Did we say ice hockey? We meant fighting. Clips Elis: Wales v Brazil, 1983 https://www.facebook.com/share/v/1CFs1LziPW/?mibextid=wwXIfr Steff: Sigmarsson v Capes, 1984 https://www.youtube.com/watch?v=jZMmVxa1H04 Mike: Enforcer Rules https://www.instagram.com/reel/Ddmppntifci/?stkn=MXM1Mms4bmJzeGR2Yg== Mike: Wendel Clark https://youtu.be/QC6jySu148Q?is=JmmC9AMZY4nuDg52 Swansea. Cardiff. The Rebecca Riots. Strongmen. Ice hockey players punching each other. And Elis James adding 'football motivator' to an already increasingly ridiculous CV. Part 2, If It's Good Enough for Beefheart , will be out on Friday, featuring a Netflix documentary about Vinnie Jones and a book about one of the world's more unlikely sporting adventures. And if you want the whole episode early and advert-free, including our exclusive Part 3, Tackling OAP's In The Park , subscribe to Distant Pod Bonus Club on Apple Podcasts . Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b2045369768621b5fc07d4b/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "69519569",
+      "itunes_duration": "1:12:24",
+      "speakers": [
+        "Mike Bubbins",
+        "Steff Garrero",
+        "Elis James"
+      ],
+      "topics": [
+        "toll",
+        "road",
+        "senegal"
+      ]
+    },
     {
       "key": "6ac392f884b181d279b8d7b5390714932ea88f3b",
       "title": "Upside Down Drinking? Pint Size",
@@ -16810,6 +16832,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Did You Ever Have Toll Roads in Senegal? — speakers: Mike Bubbins, Steff Garrero, Elis James
 - 2026-12-13 — Upside Down Drinking? Pint Size — speakers: Pint Size, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-11 — The World According To Golf — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-09 — Sheep In, Boards Out, Let’s Go! — speakers: Boards Out, Elis James, Mike Bubbins, Steff Garrero

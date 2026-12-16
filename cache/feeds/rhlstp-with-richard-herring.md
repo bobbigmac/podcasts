@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"djEuMi4wOjE3OTcyMjA2NTkzNjM="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczOTM0NTkzODc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "48b178bc0c9277c3761d5282fbb1086c37d85740",
+      "title": "Susan Calman - \"Turned by Jason Statham\"",
+      "published_at": "2026-12-16T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "RHLSTP #640 - Turned by Jason Statham - Rich is back at the podcasts chatting to one of his favourite podcast guests, Susan Calman for the first time in nearly ten years (where did the time go?). They actually manage to talk quite sensibly about stand up and fading ambition and enjoying their old age without desperation for fame for quite a while, before it descends into rudeness nearer the end. Also covered is how Susan overcame her fear of flying, why she hasn’t done stand up for ten years, why her current tour Tall Tales will be her last, what impact Strictly had one her career, the time Rich spied on her on the beach without her knowing and Rich’s views on penises in pornography. But before that it’s quite respectful for these two. See Susan on her final tour - https://www.susancalman.com/tour-dates/ SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Audio mix by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1796750184934-376799dc-8684-435c-98b8-bb86812f640c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b183a3e40a59fee88a7cab3/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "25404395",
+      "itunes_duration": "52:55",
+      "speakers": [
+        "Susan Calman",
+        "Jason Statham",
+        "Jason Statham Rich",
+        "Richard Herring"
+      ],
+      "topics": [
+        "susan",
+        "calman",
+        "jason",
+        "statham"
+      ]
+    },
     {
       "key": "1bdb4b0aa9d8f50eeaca5efd222c774e1687bca0",
       "title": "Nigel Planer (Retro) - \"The Great Vowel Shift\"",
@@ -25057,6 +25081,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Susan Calman - "Turned by Jason Statham" — speakers: Susan Calman, Jason Statham, Jason Statham Rich, Richard Herring
 - 2026-12-14 — Nigel Planer (Retro) - "The Great Vowel Shift" — speakers: Nigel Planer, Richard Herring
 - 2026-12-12 — Rich and Ally's Craven Newsround Compilation - "Stonehenge " — speakers: Craven Newsround Compilation, Insurance Po, Richard Herring
 - 2026-12-11 — Alexei Sayle on How I've Tried to Change the World - Book Club — speakers: Richard Herring

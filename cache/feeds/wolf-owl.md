@@ -2,9 +2,9 @@
 
 - slug: `wolf-owl`
 - source: `https://feeds.megaphone.fm/GLT9487939818`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- last_modified: `Fri, 11 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- last_modified: `Tue, 15 Dec 2026 13:04:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/GLT9487939818",
   "description": "Tom Davis and Romesh Ranganathan host the comedy podcast with no format whatsoever. Every Tuesday and Friday, Tom (The Wolf) and Romesh (The Owl) shoot the breeze about parenting, food and whatever is annoying them that week, then tackle your listener problems with advice that’s funny, occasionally useful and never qualified. Contains swearing because it’s really cool. “As shooting the breeze goes, Tom and Romesh are as good as it gets” - Evening Standard For questions or comments please email us at wolfowlpod@gmail.com - we’d love to hear from you. Instagram - @wolfowlpod TikTok - @wolfowlpodcast YouTube - www.youtube.com/WolfandOwlPodcast Merch & Mailing List - https://wolfandowlpod.com/ A Ranga Bee Production in partnership with Platform Media",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/fc5755b2-4830-11ed-b0f6-a3f90ece2954/image/34abeb9dff2734eb807ff8c73851b7fa.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Romesh Ranganathan",
     "Tom Davis"
@@ -27,6 +27,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "14590f9cc2d5c54ef8b69e25d74eae4537156dc1",
+      "title": "Chat Show Scrutiny, The Art of The Sale & League Of Their Own Trauma",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "link": null,
+      "description": "Did Tom take it too far in A League of Their Own?! Today we're talking chat show moments from outfit overthinking, to Rom's viral moments and Tom's desperation to go on Graham Norton. Rom has a bone to pick with Diesel, Tom has a bone to pick with a pushy salesman. They are forced to show the art of the sale themselves in a role play. Worst job site memories are revisited with Romesh's stolen last day and some evil bursar role plays... Is Tom's career safe from Lewis Capaldi with his beautiful spoken word closer? A Ranga Bee Production. Chapters 00:00 Intro 00:45 Extreme Outfit Co-ordination 02:00 Chat Show Overthinking & Viral Clips 08:05 Rom’s Diesel beef 12:11 Tom Sabotaging Rom With King Gary Clips & Rough A League of Their Own 16:21 Worst Job Site Memories 28:28 Patronising Sales Assistance 35:25 Rom & Tom Talks Sales Tactics 39:14 Honest Sales Roleplay 44:04 Ben & Alfie’s Overenthusiastic 3 Words 49:47 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/7f4eeda0-f574-11f1-a4ea-0311d315e707/image/3577adfc501acc6dadf4093904f71b48.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/GLT9201649173.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3156",
+      "speakers": [
+        "Chat Show Scrutiny",
+        "Romesh Ranganathan",
+        "Tom Davis"
+      ],
+      "topics": [
+        "chat",
+        "scrutiny",
+        "sale",
+        "league",
+        "trauma"
+      ]
+    },
     {
       "key": "46347d55664fa0548c9037d9e811f0d8ca00a489",
       "title": "Main Characters, Calorie Deficits & King Gary",
@@ -8178,6 +8202,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — Chat Show Scrutiny, The Art of The Sale & League Of Their Own Trauma — speakers: Chat Show Scrutiny, Romesh Ranganathan, Tom Davis
 - 2026-12-11 — Main Characters, Calorie Deficits & King Gary — speakers: Main Characters, Romesh Ranganathan, Tom Davis
 - 2026-12-08 — Bunker Survival, Gym Maintenance And A Rom-Com Roleplay — speakers: Bunker Survival, Gym Maintenance, Romesh Ranganathan, Tom Davis
 - 2026-12-04 — Wedding Costs, Stag Do Etiquette And Heartbreak Advice — speakers: Romesh Ranganathan, Tom Davis

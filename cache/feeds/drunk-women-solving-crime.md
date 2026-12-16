@@ -2,9 +2,9 @@
 
 - slug: `drunk-women-solving-crime`
 - source: `https://feeds.acast.com/public/shows/580adc7a-3ec4-4ee1-a811-02ba70ad9aad`
-- fetched_at: `2026-12-15T12:00:07+00:00`
-- checked_at: `2026-12-15T12:00:07+00:00`
-- etag: `"djEuMi4wOjE3OTczMjY4MDkzMTI="`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"djEuMi4wOjE3OTczODI4Mzk3ODI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://drunkwomensolvingcrime.komi.io/",
   "description": "Drunk Women Solving Crime is a true crime podcast with a twist...of lime. Join writer/comedian hosts Hannah George and Taylor Glenn as they welcome top guests from comedians to crime writers to test out their drunk detective skills. Each episode sees the boozed up panel tackle personal crime stories, solve true crime cases, and seek justice for your listener crimes. When women sit around and drink we try to solve the world’s problems. So we’re taking back the night and putting our inebriation to good use. You’re welcome. Find us on other platforms here - https://drunkwomensolvingcrime.komi.io/ If you're interested in sponsorship and advertising in Drunk Women Solving Crime, then we'd love to hear from you. Just email sales@audioalways.com and we'll tell you more! Lovehoney are having their biggest Black Friday sale ever, with up to 70% off EVERYTHING! Visit lovehoney.co.uk for your discounted pleasure! Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/611e74f306c05ebf76f40924/1714394817564-619b19c6a973b981f04c69758dac0997.jpeg",
-  "fetched_at": "2026-12-15T12:00:07+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Hannah George",
     "Taylor Glenn"
@@ -28,6 +28,27 @@
     "true-crime"
   ],
   "episodes": [
+    {
+      "key": "ee491f8445f65c0e081adc98baa985fbbd3bd1c6",
+      "title": "With Amanda Redman (not THAT one though)",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "link": "https://shows.acast.com/drunkwomen/episodes/with-amanda-redman-not-that-one-though",
+      "description": "What do you do when the guest can't make it to the studio? You give the producer a tin of gin and tonic and get her to tell you about the time she was scammed in plain sight, and have her attempt to help solve a criminal act - although this whole episode is a criminal act TBF, but as it's our last ep of 2027 it kind of fits with that last day of term vibe. We'll be back on January 13th, in the meantime why not get tickets for their shows in Wolverhampton and London for that special person in your life for Christmas? They'll love you forever! Drunk Women Solving Crime - Wolverhampton Arts Centre Drunk Women Solving Crime | Pleasance Theatre Trust Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e74f306c05ebf76f40924/1714394817564-619b19c6a973b981f04c69758dac0997.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/drunkwomen/e/6b21051b2c0792da459f4f7e/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "58388132",
+      "itunes_duration": "40:32",
+      "speakers": [
+        "Amanda Redman",
+        "Hannah George",
+        "Taylor Glenn"
+      ],
+      "topics": [
+        "amanda",
+        "redman"
+      ]
+    },
     {
       "key": "347b9b60aeed0f9a0b5bc84caea9cb77e5c6ee93",
       "title": "DWSC LIVE: With Annie McGrath",
@@ -11855,6 +11876,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — With Amanda Redman (not THAT one though) — speakers: Amanda Redman, Hannah George, Taylor Glenn
 - 2026-12-09 — DWSC LIVE: With Annie McGrath — speakers: Annie McGrath, Hannah George, Taylor Glenn
 - 2026-12-02 — DWSC LIVE: With Matt Forde — speakers: Matt Forde, Hannah George, Taylor Glenn
 - 2026-11-25 — DWSC LIVE: With Drea Valls — speakers: who shared, Hannah George, Taylor Glenn

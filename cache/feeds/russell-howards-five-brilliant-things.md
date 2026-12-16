@@ -2,9 +2,9 @@
 
 - slug: `russell-howards-five-brilliant-things`
 - source: `https://feeds.megaphone.fm/russell-howards-wonderbox`
-- fetched_at: `2026-12-09T05:42:06+00:00`
-- checked_at: `2026-12-09T05:42:06+00:00`
-- last_modified: `Wed, 09 Dec 2026 02:06:37 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- last_modified: `Wed, 16 Dec 2026 02:07:26 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.russell-howard.co.uk/podcast",
   "description": "Each week Russell sits down with fantastic guests to chat about their Brilliant Things; the items, places and people that make life worth living.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/23eaf27a-5340-11ef-bdcb-e77005dd8522/image/4509669d9180a2785fc06dd9a492fe0f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-09T05:42:06+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Russell Howard"
   ],
@@ -26,6 +26,26 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "3a66bd4e7114973e9faae025d308f6ca1e35ba01",
+      "title": "Josh Jones",
+      "published_at": "2026-12-16T02:00:00+00:00",
+      "link": null,
+      "description": "One of the funniest comedians to come out of the North West in recent years is Josh Jones and he’s right here in the studio with us, telling us about his home comforts: a chippy tea, the Peak District and Choke Slams. There are fantastic stories a-plenty: Josh’s wedding plans are incredible (and slightly crackers) and his candid story about doing Dancing on Ice is matched by his candid story about losing a finger. ERK! Josh is one of the competitors in the latest series of Last One Laughing, which will be on Amazon Prime next year - so keep your eyes out for that. You can keep up with all of Josh’s other tours, shows and projects by following him on Instagram where he’s @JoshyJones92. You have been marvellous. I don’t know how you get an invitation to Josh’s wedding but if any of you find out how please let me know. Tataaaaa! Producer: Dan Atkinson Line Producer: Daisy Knight Exec Producer: James Taylor Composer: Fat Lady Music Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ef906c84-f7fd-11f1-94f9-4bbb8225e3af/image/dd1438bc752b7b86e620f789f2bc8968.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR6281593430.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3508",
+      "speakers": [
+        "Josh Jones",
+        "Russell Howard"
+      ],
+      "topics": [
+        "josh",
+        "jones"
+      ]
+    },
     {
       "key": "5caa259002c6efcb8fb2d65ab874bd8a9192d78f",
       "title": "Dr Karan Rajan",
@@ -3758,6 +3778,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Josh Jones — speakers: Josh Jones, Russell Howard
 - 2026-12-09 — Dr Karan Rajan — speakers: Karan Rajan, Russell Howard
 - 2026-12-02 — Jesse Burgess — speakers: Jesse Burgess, Russell Howard
 - 2026-12-01 — November's Moments of the Month — speakers: Month Hello, Russell Howard

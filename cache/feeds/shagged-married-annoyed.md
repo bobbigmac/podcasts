@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- last_modified: `Fri, 11 Dec 2026 04:37:13 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- last_modified: `Wed, 16 Dec 2026 04:47:18 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "9cc4a02f1657b97b0e03bb6aa30c618c5314f0d7",
+      "title": "Please Keep Me Anonymous with Daisy May Cooper",
+      "published_at": "2026-12-16T04:30:00+00:00",
+      "link": null,
+      "description": "On this week's podcast Rosie and Chris are joined by the hilarious ‘cursed’ comedian, actress and writer Daisy May Cooper! Daisy’s brought her tarot deck, Chris has a story from the ghosts of girlfriends past, and Rosie’s in the money! Hellooooo, Euromillions… Daisy’s debut novel, What Took You So Long , is available now in hardback and audiobook Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68a35b5e-f7ea-11f1-a70b-3b7c2080412f/image/a177df3606a5d08016c9006854827a73.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR3518219544.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2793",
+      "speakers": [
+        "Daisy May Cooper",
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "anonymous",
+        "daisy",
+        "cooper"
+      ]
+    },
     {
       "key": "f137655612fca7383e8faadf18fff131e1617e15",
       "title": "Who forgot non-school uniform day?",
@@ -9713,6 +9735,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Please Keep Me Anonymous with Daisy May Cooper — speakers: Daisy May Cooper, Chris Ramsey, Rosie Ramsey
 - 2026-12-11 — Who forgot non-school uniform day? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-09 — Please Keep Me Anonymous with Lou Sanders — speakers: Lou Sanders, Chris Ramsey, Rosie Ramsey
 - 2026-12-04 — There's a moon cup in the cutlery drawer — speakers: Chris Ramsey, Rosie Ramsey

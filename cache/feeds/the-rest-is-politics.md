@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- last_modified: `Fri, 11 Dec 2026 00:15:03 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- last_modified: `Tue, 15 Dec 2026 21:43:31 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,25 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "c2b619b522e36aa16c1c18f5198c90af6080facd",
+      "title": "597. The Global Crisis Trump’s G20 Putin Show Completely Ignored",
+      "published_at": "2026-12-15T20:36:00+00:00",
+      "link": null,
+      "description": "With Trump using the G20 in Miami to burnish his global image, and European leaders challenging Putin on Ukraine, what was missing from the summit’s agenda and what polycrisis are world leaders ignoring? As Netanyahu refuses to disappear from Israeli politics, can new Prime Minister Gadi Eisenkot hold his fragile coalition together, and will the world demand more than \"emollient\" language if Israel is to be re-embraced by the international community? Is it \"political madness\" to overhaul the BBC's funding just before Christmas, and should the government consider an Australian-style model funded through general taxation? Join Rory and Alastair as they answer all these questions and more. __________ Enjoy Rory and Alastair’s interview with Micheál Martin by searching ‘Leading’ on Spotify, Apple, or YouTube. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. Give The Rest Is Politics Plus this Christmas. Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access, a members' newsletter, and more. Annual gifts come with a special edition T-shirt. Available here . You know Goalhanger better than anyone, and we always love to hear from you. Tell us here how we can make it better in this audience survey. It only takes around 10 minutes. ⁠ The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Bex Tyrrell Video Editor: Caroline Kaye, Oli Ortega Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/88071554-f8c0-11f1-83d5-a740c230e709/image/5bda81a3f43e583cf2dbfbb6db267a5d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT7865143853.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3833",
+      "speakers": [],
+      "topics": [
+        "global",
+        "crisis",
+        "trump",
+        "putin"
+      ]
+    },
     {
       "key": "a3423a5c713b95f4814a58fe7646544ce4888cb7",
       "title": "The Future of Work: Hustle Culture vs Wellness Wednesdays",
@@ -13707,6 +13726,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-15 — 597. The Global Crisis Trump’s G20 Putin Show Completely Ignored
 - 2026-12-11 — The Future of Work: Hustle Culture vs Wellness Wednesdays — speakers: Hustle Culture, Wellness Wednesdays Why
 - 2026-12-10 — 596. Should We Abolish Private Schools and Can We Prevent AI Catastrophe? — speakers: Lucy Powell
 - 2026-12-09 — 595. Can Europe Fight Putin Without America?

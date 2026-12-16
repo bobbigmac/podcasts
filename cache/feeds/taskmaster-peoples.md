@@ -2,13 +2,11 @@
 
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-15T12:00:07+00:00`
-- etag: `"12098d-6624f0690d029"`
-- last_modified: `Thu, 10 Dec 2026 22:23:32 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"121322-6629c89b8ac0a"`
+- last_modified: `Mon, 14 Dec 2026 18:52:05 GMT`
 - max_episodes_per_feed: `2000`
-- status: `error`
-- last_error: <urlopen error timed out>
 
 <!-- FEED_JSON -->
 ```json
@@ -20,7 +18,7 @@
   "link": "https://taskmaster.tv/",
   "description": "Introducing Taskmaster: The People’s Podcast, hosted by Series 15's beloved Jenny Eclair alongside Taskmaster aficionado, Jack Bernhardt. Each week, Jenny and Jack take a deep dive into the world of Taskmaster, talking to behind-the-scenes guests, superfans and some of the most beloved Taskmaster characters. This is the official fan podcast from the producers of the BAFTA-winning comedy show. If you want to share your Taskmaster obsession, whether it's talking about your favourite task, what you loved from the latest episode or that you love to whack on a pair of stilts and cosplay as Greg Davies we're all ears. Leave us a message on the Fanswering Machine by sending a voice note on WhatsApp to 07810 025570 or emailing us at fans@taskmaster.tv. Your time starts... NOW!",
   "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Jenny Eclair",
     "Jack Bernhardt"
@@ -30,6 +28,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "659444242e014ce8094f95fe6513ec8bf185e4cc",
+      "title": "Deconsecrated Churches - S12, Ep.3",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "link": "https://taskmaster.tv/",
+      "description": "For this week's homework Jenny and Jack take a look at UK series 12, episode 3, which brings back some sad memories for Jenny regarding her bus pass. It alsoD poses the question of whether brains are old fashioned enough anymore, and Jack and Jenny try to make sense of a nonsensical hack. Also, why did Alex help Morgana so much in task 2? Also, a listener writes in to correct a goof and another points out some more backwards planes. Next week we're going back to New Zealand to watch series 3, episode 9 if you want to follow along. After that we'll be speaking to the UK production crew for our new year special, so get all your Series 21 and Series 22 questions in to fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/f6048557-db12-45c8-82ce-07d51ccb6e5e.mp3?aw_0_1st.showid=7e4e8d69-05dc-45a1-9d1b-7673e4f3b90e&aw_0_1st.episodeid=f6048557-db12-45c8-82ce-07d51ccb6e5e",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55332016",
+      "itunes_duration": "57:38",
+      "speakers": [
+        "Jenny Eclair",
+        "Jack Bernhardt"
+      ],
+      "topics": [
+        "deconsecrated",
+        "churches"
+      ]
+    },
     {
       "key": "2957facae49467bfb0cfe6d238554fc9f160060b",
       "title": "I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2",
@@ -5131,23 +5149,14 @@
         "podcast"
       ]
     }
-  ],
-  "fetch": {
-    "error_since": "2026-12-15T12:00:07+00:00",
-    "status": "error",
-    "checked_at": "2026-12-15T12:00:07+00:00",
-    "consecutive_failures": 1,
-    "error": {
-      "status": null,
-      "message": "<urlopen error timed out>"
-    }
-  }
+  ]
 }
 ```
 <!-- /FEED_JSON -->
 
 ## Episodes (newest first)
 
+- 2026-12-14 — Deconsecrated Churches - S12, Ep.3 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-12-07 — I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2 — speakers: Dai Henwood, Taskmaster New Zealand, Jenny Eclair, Jack Bernhardt
 - 2026-11-30 — Munya in the Middle - S14, Ep.9 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-11-23 — Fart in a Jar - S8, Ep.1 — speakers: Chloe Petts, Jenny Eclair, Jack Bernhardt

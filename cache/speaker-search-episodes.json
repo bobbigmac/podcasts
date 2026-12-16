@@ -5,6 +5,29 @@
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
         "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
+        "dedupe_key": "563f00ffc5d02ec51b3656c58885f92d3744424b",
+        "episode_key": "563f00ffc5d02ec51b3656c58885f92d3744424b",
+        "title": "Miranda Hart (Christmas Special)",
+        "published_at": "2026-12-16T04:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "We’re getting into the festive spirit with our final guest of the year. Another National Treasure. British comedy royalty once again. And someone James murdered on ‘Celebrity Traitors’. It’s Miranda Hart! Such fun. \nWe’ll be back with our Best of 2026 episodes between Christmas and New Year’s. In the meantime, Merry Ch",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b1685028bb2c8f3b02a2ec1/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/miranda-hart-christmas-special/id1442950743?i=1000807769144&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster",
+          "Ed Gamble"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:e98148c65d8c",
+        "feed_title": "Off Menu with Ed Gamble and James Acaster",
+        "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
         "dedupe_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
         "episode_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
         "title": "Bill Bailey (Christmas Special)",
@@ -7144,6 +7167,29 @@
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
         "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
+        "dedupe_key": "563f00ffc5d02ec51b3656c58885f92d3744424b",
+        "episode_key": "563f00ffc5d02ec51b3656c58885f92d3744424b",
+        "title": "Miranda Hart (Christmas Special)",
+        "published_at": "2026-12-16T04:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "We’re getting into the festive spirit with our final guest of the year. Another National Treasure. British comedy royalty once again. And someone James murdered on ‘Celebrity Traitors’. It’s Miranda Hart! Such fun. \nWe’ll be back with our Best of 2026 episodes between Christmas and New Year’s. In the meantime, Merry Ch",
+        "audio_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b1685028bb2c8f3b02a2ec1/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/miranda-hart-christmas-special/id1442950743?i=1000807769144&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "James Acaster",
+          "Ed Gamble"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:e98148c65d8c",
+        "feed_title": "Off Menu with Ed Gamble and James Acaster",
+        "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",
         "dedupe_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
         "episode_key": "b7c6c4347f987fcf738b887ee1e6ac6094418a0b",
         "title": "Bill Bailey (Christmas Special)",
@@ -12232,6 +12278,28 @@
       }
     ],
     "harry-hill": [
+      {
+        "feed_slug": "external:apple:f4eabd81e4e3",
+        "feed_title": "The Harry Hill Show",
+        "source_rss_url": "https://feeds.acast.com/public/shows/6a993de1a389b713aeb67534",
+        "dedupe_key": "c0a72485fdf54e63be45f0cfbb867e1da963d24d",
+        "episode_key": "c0a72485fdf54e63be45f0cfbb867e1da963d24d",
+        "title": "Lenny Rush: Gary Oldman's Cologne, Nan's Very Special Bauble and Playing Dobby",
+        "published_at": "2026-12-14T06:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "It's Christmas on The Harry Hill Show as we bring this series to a close.BAFTA-winning actor Lenny Rush joins Harry to discuss Gary Oldman's scent. Sarah the AI Bot runs through his award haul, his dog Cookie, and the frustrated hotel-room self-tape that led to his breakout role. This week's Theme of the Week welcomes ",
+        "audio_url": "https://sphinx.acast.com/p/open/s/6a993de1a389b713aeb67534/e/6b193a7fa3287829edd7d9f6/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/lenny-rush-gary-oldmans-cologne-nans-very-special-bauble/id1742178595?i=1000807375472&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Harry Hill"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:f4eabd81e4e3",
         "feed_title": "The Harry Hill Show",
@@ -25104,6 +25172,28 @@
       }
     ],
     "lou-sanders": [
+      {
+        "feed_slug": "external:apple:68e3077e221b",
+        "feed_title": "What's My Age Again?",
+        "source_rss_url": "https://rss.podplaystudio.com/3497.xml",
+        "dedupe_key": "754104f43f5bb2b2fbf32b5200900241c034bae1",
+        "episode_key": "754104f43f5bb2b2fbf32b5200900241c034bae1",
+        "title": "Lou Sanders: Falling Out of Skips, Judging Weddings & a £450 Magic Wand.",
+        "published_at": "2026-12-15T01:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Grab your tinsel and put the eggnog on ice, it’s What’s My Age Again – Christmas Edition!  \nTo kick off the festive fun we’re joined by our chaotic queen, comedian Lou Sanders, who is nothing short of iconic.  \nWe cover using spiritual healers, satanic sex cults, and if injecting menstrual blood is the key to eternal y",
+        "audio_url": "https://bauernordic-pods.sharp-stream.com/gb/3497/261123_wmaa_s4_lou_sanders_ec_au_4f1e49fe_normal.mp3?aw_0_1st.episodeid=438285&aw_0_1st.collectionid=3497",
+        "link_url": "https://podcasts.apple.com/gb/podcast/lou-sanders-falling-out-of-skips-judging-weddings/id1806655079?i=1000807543203&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Lou Sanders"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:680432c6a051",
         "feed_title": "Sh**ged Married Annoyed",

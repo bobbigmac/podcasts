@@ -2,10 +2,10 @@
 
 - slug: `no-such-thing-as-a-fish`
 - source: `https://audioboom.com/channels/2399216.rss`
-- fetched_at: `2026-12-04T09:40:22+00:00`
-- checked_at: `2026-12-04T09:40:22+00:00`
-- etag: `W/"dffad97d466e98c37fca8c9a25b78837"`
-- last_modified: `Thu, 03 Dec 2026 23:55:00 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `W/"cfac98a0054b38d7b99d6336f02306f0"`
+- last_modified: `Sun, 13 Dec 2026 23:59:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://nosuchthingasafish.com",
   "description": "The official channel for the show about everything: four dorks discuss the most amazing facts they’ve learned over the last seven days. The multi award-winning, globe-travelling, 600-million-download phenomenon. Hosted by Dan Schreiber, James Harkin, Andrew Hunter Murray and Anna Ptaszynski.",
   "image_url": "https://audioboom.com/i/41239450.png",
-  "fetched_at": "2026-12-04T09:40:22+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Dan Schreiber",
     "James Harkin",
@@ -31,6 +31,73 @@
     "science"
   ],
   "episodes": [
+    {
+      "key": "c43eb00ff7fb96256b5ff2d7284af296bfadb278",
+      "title": "Little Fish: Naughty Jimmy",
+      "published_at": "2026-12-13T23:59:00+00:00",
+      "link": "https://audioboom.com/posts/8992309",
+      "description": "Dan invents a new kind of milk, while he, Andy and James discuss YOUR facts. This week's subjects include scrolls, sharks and sad stories (with amusing bits). And the gang announce eight more Friend of the Podcast custodians. Get 20% OFF EVERYTHING on Club Fish with the code FISHMAS, from now until 21st December! Visit nosuchthingasafish.com for news about live shows, merchandise and more episodes. Edited by James Harkin Produced by Leying Lee Team includes Tara Dorrell, Joe Mayo and Ethan Ruparelia",
+      "image_url": "https://audioboom.com/i/43479177.jpg",
+      "enclosure_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8992309.mp3?modified=1797204680&sid=2399216&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1929",
+      "speakers": [
+        "Dan Schreiber",
+        "James Harkin",
+        "Anna Ptaszynski",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "fish",
+        "naughty",
+        "jimmy"
+      ]
+    },
+    {
+      "key": "df968f88b1ead61af28fc7097cfa61f6fb93320b",
+      "title": "No Such Thing As A Jungle On The ISS",
+      "published_at": "2026-12-10T23:57:00+00:00",
+      "link": "https://audioboom.com/posts/8991236",
+      "description": "Dice rolling, the FBI and Wikipedia are among the subjects discussed by Dan, James, Anna and Andy this week. Get 20% OFF EVERYTHING on Club Fish with the code FISHMAS, from now until 21st December! The Fact of the Year 2026, our round-up of the funniest, weirdest and best news from the last 52 weeks, is out now! Listen on Amazon Music Visit nosuchthingasafish.com for news about live shows, merchandise and more episodes. Edited by James Harkin Produced by Leying Lee Team includes Tara Dorrell, Joe Mayo and Ethan Ruparelia",
+      "image_url": "https://audioboom.com/i/43992537.jpg",
+      "enclosure_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8991236.mp3?modified=1796924202&sid=2399216&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3502",
+      "speakers": [
+        "Dan Schreiber",
+        "James Harkin",
+        "Anna Ptaszynski",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "thing",
+        "jungle"
+      ]
+    },
+    {
+      "key": "fd1d90f7e898a90d9055de28fc933d33faea2933",
+      "title": "Little Fish: Zing City",
+      "published_at": "2026-12-06T23:59:00+00:00",
+      "link": "https://audioboom.com/posts/8984796",
+      "description": "Dan and Andy try some horrific perfumes while they and James discuss YOUR facts. This week's subjects include revolting recipes, pachyderm physicians and boiling butter. And the gang announce eight more Friend of the Podcast custodians. Get 20% OFF EVERYTHING on Club Fish with the code FISHMAS, from now until 21st December! Visit nosuchthingasafish.com for news about live shows, merchandise and more episodes. Edited by James Harkin Produced by Leying Lee Team includes Tara Dorrell, Joe Mayo and Ethan Ruparelia",
+      "image_url": "https://audioboom.com/i/43479177.jpg",
+      "enclosure_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8984796.mp3?modified=1796386560&sid=2399216&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1838",
+      "speakers": [
+        "Dan Schreiber",
+        "James Harkin",
+        "Anna Ptaszynski",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "fish",
+        "city"
+      ]
+    },
     {
       "key": "69e7dcd9da53dd806a0e8b0e885b599bc3b866b9",
       "title": "No Such Thing As A Naughty Swimming Train",
@@ -17638,6 +17705,9 @@
 
 ## Episodes (newest first)
 
+- 2026-12-13 — Little Fish: Naughty Jimmy — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
+- 2026-12-10 — No Such Thing As A Jungle On The ISS — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
+- 2026-12-06 — Little Fish: Zing City — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-12-03 — No Such Thing As A Naughty Swimming Train — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-11-29 — Little Fish: Mount Keverest — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-11-26 — No Such Thing As Mummery Mia — speakers: Mia Isy Suttie, Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray

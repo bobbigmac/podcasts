@@ -2,10 +2,10 @@
 
 - slug: `three-bean-salad`
 - source: `https://feeds.captivate.fm/three-bean-salad/`
-- fetched_at: `2026-11-04T06:17:28+00:00`
-- checked_at: `2026-11-04T06:17:28+00:00`
-- etag: `"ad38d-65f691bf395ac"`
-- last_modified: `Wed, 04 Nov 2026 01:15:05 GMT`
+- fetched_at: `2026-12-16T05:56:34+00:00`
+- checked_at: `2026-12-16T05:56:34+00:00`
+- etag: `"b2b63-662b6014bfb65"`
+- last_modified: `Wed, 16 Dec 2026 01:15:05 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://three-bean-salad.captivate.fm",
   "description": "A podcast from comedians Mike Wozniak, Henry Paker and Benjamin Partridge. Each week the three beans tackle a different theme, suggested by the listening audience.",
   "image_url": "https://artwork.captivate.fm/094ddcb6-a101-4950-9535-1fc0457a2f0c/d2ab872030e0f1f3a275b9a53574d8fc.jpg",
-  "fetched_at": "2026-11-04T06:17:28+00:00",
+  "fetched_at": "2026-12-16T05:56:34+00:00",
   "owners": [
     "Mike Wozniak",
     "Henry Paker",
@@ -30,11 +30,72 @@
   ],
   "episodes": [
     {
+      "key": "1a1c7254e1df21be37304ba7dbe0229462254f8d",
+      "title": "Humidity",
+      "published_at": "2026-12-16T01:15:00+00:00",
+      "link": "https://three-bean-salad.captivate.fm/episode/humidity",
+      "description": "Sarah of Punta Gorda, Florida has suggested humidity as these week’s topic and what could be more lukewarm?! None of the beans is an accredited “Professor of Humidity” but neither is anyone else according to a perfunctory internet probe so for the time being this episode will have to do as mankind’s final word on the subject. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Christmas charity fundraiser: https://www.justgiving.com/page/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
+      "image_url": "https://artwork.captivate.fm/c4a2251b-58f5-4a62-930b-2dd6ba6dacbd/S23-E03-Humidity.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/348cdff3-5c5e-45ce-9480-0edeff7d7266.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=348cdff3-5c5e-45ce-9480-0edeff7d7266",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53441141",
+      "itunes_duration": "55:40",
+      "speakers": [
+        "Punta Gorda",
+        "Mike Wozniak",
+        "Henry Paker",
+        "Benjamin Partridge"
+      ],
+      "topics": [
+        "humidity"
+      ]
+    },
+    {
+      "key": "01e8e894eb8e819da83fcf6fdf40cdaeb581e31d",
+      "title": "Dogs Again",
+      "published_at": "2026-12-09T01:35:00+00:00",
+      "link": "https://three-bean-salad.captivate.fm/episode/dogs-again",
+      "description": "It is well known that modern dogs are the product of an ancient breed of wolf that took early retirement. Which wild animal will be next to make this major step? The moose? The haddock? There’s no way of knowing and little point in speculating so thank goodness AJ of Bremen has suggested dogs as this week’s topic so the beans can chat on solid ground. Please enjoy this episode and if you get the feeling that there might have been one about dogs in the past don’t waste time checking just live in the moment for goodness sake and seize that podcast that’s right there in front of you ready to be loved. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Christmas charity fundraiser: https://www.justgiving.com/page/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
+      "image_url": "https://artwork.captivate.fm/2ce4cd91-66e4-4853-9787-47d154b9b4fe/S23E02-Dogs-2.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/3354c540-c29a-4ab3-bfb4-3f5fa601d11c.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=3354c540-c29a-4ab3-bfb4-3f5fa601d11c",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "57657095",
+      "itunes_duration": "01:00:04",
+      "speakers": [
+        "Mike Wozniak",
+        "Henry Paker",
+        "Benjamin Partridge"
+      ],
+      "topics": [
+        "dogs"
+      ]
+    },
+    {
+      "key": "65b9724256d605649639669e6bd9a2404614307a",
+      "title": "Nuts 'n' Seeds",
+      "published_at": "2026-12-02T01:15:00+00:00",
+      "link": "https://three-bean-salad.captivate.fm/episode/nuts-n-seeds",
+      "description": "The days are shrinking and the nights draw longer and longer. Perhaps that is why Christina of America has suggested a topic for this week’s episode that concerns things that tend to be of a fairly consistently reliable size i.e. nuts and seeds. If that doesn’t slake your thirst for lukewarm light entertainment get this: this episode also features the worldwide release of Three Bean Salad’s presumably smash-hit Christmas single! With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Ratmas streaming tickets: https://www.kingsplace.co.uk/whats-on/podcast/three-bean-salad-ratmas-2026-online-stream/ Christmas charity fundraiser: https://www.justgiving.com/page/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
+      "image_url": "https://artwork.captivate.fm/f13e66e9-890e-4d50-b8c7-40c5e1f40689/S23E01-Nuts-n-Seeds.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/a81fbee8-b7dd-4f35-8c15-e0cdb9aff514.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=a81fbee8-b7dd-4f35-8c15-e0cdb9aff514",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "65792208",
+      "itunes_duration": "01:08:32",
+      "speakers": [
+        "Mike Wozniak",
+        "Henry Paker",
+        "Benjamin Partridge"
+      ],
+      "topics": [
+        "seed"
+      ]
+    },
+    {
       "key": "4f872f5fedddabb30e5795adea7fe4381c77d395",
       "title": "Extra Beans - Free Novembermania Patreon taster",
       "published_at": "2026-11-04T01:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/extra-beans-free-novembermania-patreon-taster",
-      "description": "It's Novembermania! We're offering 50% off your first month over on Patreon - www.patreon.com/threebeansalad To give you a taste of what lies beyond the paywall, this episode is the first half of our October 2026 Extra Beans episode - extra bits from our recordings about cowboys and trees.",
+      "description": "It's Novembermania! We're offering 50% off your first month over on Patreon - www.patreon.com/threebeansalad To give you a taste of what lies beyond the paywall, this episode is the first half of our October 2026 Extra Beans episode - extra bits from our recordings about cowboys and trees. To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/ea471629-ce98-433f-9c7e-7474d27aa89b/Extra-Beans-magnifying-glass-small.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/41d9ce95-7b04-455b-9ac8-8d97df95d0db.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=41d9ce95-7b04-455b-9ac8-8d97df95d0db",
       "enclosure_type": "audio/mpeg",
@@ -61,7 +122,7 @@
       "title": "The Simulation Hypothesis",
       "published_at": "2026-10-28T01:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/the-simulation-hypothesis",
-      "description": "What is real? Keanu Reeves? And if Keanu Reeves is real can we prove it or is this something we simply have to take on faith? Robert of Bremen has, presumably, been wrestling with these very questions and rather than trying to geo-locate Keanu Reeves and obtain samples from him for laboratory assessment he has instead, very sensibly, entered “The Simulation Hypothesis” into the Bean Machine and let the lukewarm banter take its course. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "What is real? Keanu Reeves? And if Keanu Reeves is real can we prove it or is this something we simply have to take on faith? Robert of Bremen has, presumably, been wrestling with these very questions and rather than trying to geo-locate Keanu Reeves and obtain samples from him for laboratory assessment he has instead, very sensibly, entered “The Simulation Hypothesis” into the Bean Machine and let the lukewarm banter take its course. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/6471368a-048b-4d9e-8bc0-64ac4bab223c/S22-E08-The-Simulation-Hypothesis.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/5440a0a9-886f-477c-8fe8-80f17aaae26e.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=5440a0a9-886f-477c-8fe8-80f17aaae26e",
       "enclosure_type": "audio/mpeg",
@@ -83,7 +144,7 @@
       "title": "Wool",
       "published_at": "2026-10-21T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/wool",
-      "description": "This week’s topic is wool aka nature’s denim. Wool is a material that has been worn by princes, paupers and everyone in between for thousands if not millions of years. In fact, the wearing of woollen garments is one of the few things which sets us apart from the rest of the animal kingdom (other examples include close-up magic and humming. For a full list see the Three Beancyclopaedia). Thanks then to Russell of Nova Scotia for shoving wool into the Bean Machine. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "This week’s topic is wool aka nature’s denim. Wool is a material that has been worn by princes, paupers and everyone in between for thousands if not millions of years. In fact, the wearing of woollen garments is one of the few things which sets us apart from the rest of the animal kingdom (other examples include close-up magic and humming. For a full list see the Three Beancyclopaedia). Thanks then to Russell of Nova Scotia for shoving wool into the Bean Machine. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/6627a3b0-a0db-43f6-a2b5-b706689bf211/S22-E07-Wool-1.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/d91cb74b-18fb-4d3d-8fbf-8ab8d70eec9c.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=d91cb74b-18fb-4d3d-8fbf-8ab8d70eec9c",
       "enclosure_type": "audio/mpeg",
@@ -103,7 +164,7 @@
       "title": "Trees",
       "published_at": "2026-10-14T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/trees",
-      "description": "Which tree are you? The graceful and ethereal silver birch? The proud and stately elm? The feeble and foul-smelling Bradford pear tree? Click HERE to find out with our online quiz and to receive lifelong, military-grade, North Korean malware! Thank you to Eleanor of Bristol for this week’s topic (trees). Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "Which tree are you? The graceful and ethereal silver birch? The proud and stately elm? The feeble and foul-smelling Bradford pear tree? Click HERE to find out with our online quiz and to receive lifelong, military-grade, North Korean malware! Thank you to Eleanor of Bristol for this week’s topic (trees). Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/f01d28b4-1b73-4061-bba7-e5c34be520e7/S22-E06-Trees.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/b1b4e66f-0a18-4e2d-98f9-04f1df52f6de.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=b1b4e66f-0a18-4e2d-98f9-04f1df52f6de",
       "enclosure_type": "audio/mpeg",
@@ -144,7 +205,7 @@
       "title": "Fifth Wednesday semi-demi-non-ep",
       "published_at": "2026-09-30T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/fifth-wednesday-semi-demi-non-ep",
-      "description": "No normal episode of Three Bean Salad this week (it's a five Wednesday September and we only do four episodes a month because of the podcasters' union) Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch now available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com insta: @beansaladpod",
+      "description": "No normal episode of Three Bean Salad this week (it's a five Wednesday September and we only do four episodes a month because of the podcasters' union) Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch now available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com insta: @beansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/094ddcb6-a101-4950-9535-1fc0457a2f0c/d2ab872030e0f1f3a275b9a53574d8fc.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/1e9e1673-6a46-46a1-b5e5-7b88af9d9b76.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=1e9e1673-6a46-46a1-b5e5-7b88af9d9b76",
       "enclosure_type": "audio/mpeg",
@@ -168,7 +229,7 @@
       "title": "Soup",
       "published_at": "2026-09-23T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/soup",
-      "description": "Soup of the day is lukewarm banter! That’s right, Max of Bremen has poured soup into the bean machine. Rest assured the beans shall treat this week’s liquid topic as scrupulously they would any solid one. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "Soup of the day is lukewarm banter! That’s right, Max of Bremen has poured soup into the bean machine. Rest assured the beans shall treat this week’s liquid topic as scrupulously they would any solid one. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/9eadbf57-58da-4f9f-bafb-6e54c9c848ef/S22-E04-Soup.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/e6508a21-57e6-4a73-9096-064f413a9cb0.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=e6508a21-57e6-4a73-9096-064f413a9cb0",
       "enclosure_type": "audio/mpeg",
@@ -188,7 +249,7 @@
       "title": "Dancing",
       "published_at": "2026-09-16T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/dancing",
-      "description": "We are not the only species that dances but we are the only one that has Dancercise. With that in mind, perhaps it is worth reflecting on the often misquoted words of 17th century poet and scholar John Donne: “Any man’s death diminishes me, because I am involved in Dancercise. Therefore never send to know for whom the bell tolls; it tolls for thee.” Thanks for Sandor of the other side of wherever for this week’s topic. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "We are not the only species that dances but we are the only one that has Dancercise. With that in mind, perhaps it is worth reflecting on the often misquoted words of 17th century poet and scholar John Donne: “Any man’s death diminishes me, because I am involved in Dancercise. Therefore never send to know for whom the bell tolls; it tolls for thee.” Thanks for Sandor of the other side of wherever for this week’s topic. With thanks to our editor Laura Grimshaw. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/ba7a9b5a-380e-45ef-885a-d7b4516dea20/S22-E03-Dancing.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/ce604114-00c0-43af-be67-b2ef749cb730.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=ce604114-00c0-43af-be67-b2ef749cb730",
       "enclosure_type": "audio/mpeg",
@@ -229,7 +290,7 @@
       "title": "Musicals",
       "published_at": "2026-09-02T00:15:00+00:00",
       "link": "https://three-bean-salad.captivate.fm/episode/musicals",
-      "description": "It is known that EVERY event is better when punctuated by songs (hence hymns, national anthems, Auld Lang Syne etc). It stands to reason therefore that the musical is the apogee of human endeavour. Can you imagine then the excitement of the beans when this week’s topic was barfed out of The Bean Machine and musicals is what it turned out to be???!!!! Thanks to Sophie of somewhere probably for this perfectly judged suggestion. Tickets for Henry's tour: henrypaker.com Tickets for Mike's tour: mrmikewozniak.com Tickets for Beef And Dairy Network at the London Podcast Festival IN HALL: https://www.kingsplace.co.uk/whats-on/podcast/beef-and-dairy-network-podcast-5/ STREAMING: https://www.kingsplace.co.uk/whats-on/podcast/beef-and-dairy-network-podcast-online/ With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod",
+      "description": "It is known that EVERY event is better when punctuated by songs (hence hymns, national anthems, Auld Lang Syne etc). It stands to reason therefore that the musical is the apogee of human endeavour. Can you imagine then the excitement of the beans when this week’s topic was barfed out of The Bean Machine and musicals is what it turned out to be???!!!! Thanks to Sophie of somewhere probably for this perfectly judged suggestion. Tickets for Henry's tour: henrypaker.com Tickets for Mike's tour: mrmikewozniak.com Tickets for Beef And Dairy Network at the London Podcast Festival IN HALL: https://www.kingsplace.co.uk/whats-on/podcast/beef-and-dairy-network-podcast-5/ STREAMING: https://www.kingsplace.co.uk/whats-on/podcast/beef-and-dairy-network-podcast-online/ With thanks to our editor Laura Grimshaw. Merch available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com Insta: threebeansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
       "image_url": "https://artwork.captivate.fm/8419931f-4736-46fb-96bf-a249ade70295/S22-E01-Musicals.jpg",
       "enclosure_url": "https://episodes.captivate.fm/episode/48782a84-057c-45d1-b2ab-59a935ee67ae.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=48782a84-057c-45d1-b2ab-59a935ee67ae",
       "enclosure_type": "audio/mpeg",
@@ -4677,6 +4738,9 @@
 
 ## Episodes (newest first)
 
+- 2026-12-16 — Humidity — speakers: Punta Gorda, Mike Wozniak, Henry Paker, Benjamin Partridge
+- 2026-12-09 — Dogs Again — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
+- 2026-12-02 — Nuts 'n' Seeds — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-11-04 — Extra Beans - Free Novembermania Patreon taster — speakers: Extra Beans, Free Novembermania Patreon, Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-10-28 — The Simulation Hypothesis — speakers: Keanu Reeves, Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-10-21 — Wool — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
