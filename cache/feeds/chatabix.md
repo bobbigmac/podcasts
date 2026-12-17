@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"djEuMi4wOjE3OTczOTAwMzk3ODA="`
+- fetched_at: `2026-12-17T05:49:53+00:00`
+- checked_at: `2026-12-17T05:49:53+00:00`
+- etag: `"djEuMi4wOjE3OTc0NzY0Mzk2NjY="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-17T05:49:53+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,27 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "9fefbb5628e85be4428a71189d2281311b6baa89",
+      "title": "S17 Ep 945: Speed Awareness Course Quipping",
+      "published_at": "2026-12-17T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-945-speed-awareness-course-quipping",
+      "description": "David’s been on another speed awareness course - which finished shortly before they began recording today’s episode. And it turns out he’s pretty disappointed with himself as he couldn’t help quipping all the way thought the session - essentially because he wanted every one to like him. So he and Joe have a deep dive into all of that and investigate their whole ‘showing off’ thing too. Plus, there’s a few listener’s messages about swingers and Joe tell’s David about meeting up with Paul Scholes and Nicky Butt to watch some football. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b1bc62d77a3c25383c9b136/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "52273319",
+      "itunes_duration": "54:27",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "speed",
+        "awareness",
+        "course"
+      ]
+    },
     {
       "key": "5c8a6b36abc8cfbab5347ad4a320df323a3d9860",
       "title": "S17 Ep 944: Wi-Fi Trouble and an Emergency Briefing",
@@ -17201,6 +17222,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — S17 Ep 945: Speed Awareness Course Quipping — speakers: Joe Wilkinson, David Earl
 - 2026-12-16 — S17 Ep 944: Wi-Fi Trouble and an Emergency Briefing — speakers: Joe Wilkinson, David Earl
 - 2026-12-15 — S17 Ep 943: ‘There was a lot of sexual tension’ — speakers: Joe Wilkinson, David Earl
 - 2026-12-14 — S17 Ep 942 Vault Mondays: Cantona and Deschamps — speakers: Joe Wilkinson, David Earl

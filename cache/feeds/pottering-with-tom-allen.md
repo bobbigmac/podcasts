@@ -2,10 +2,10 @@
 
 - slug: `pottering-with-tom-allen`
 - source: `https://audioboom.com/channels/5160692.rss`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
+- fetched_at: `2026-12-17T05:49:53+00:00`
+- checked_at: `2026-12-17T05:49:53+00:00`
 - etag: `W/"2ca0cd599f18c18ea4bb33c49d10a511"`
-- last_modified: `Thu, 10 Dec 2026 05:06:55 GMT`
+- last_modified: `Thu, 17 Dec 2026 05:08:34 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.youtube.com/playlist?list=PL8UPnuAFhcFR8WjLQUSLBMr2k9jyCtkLY",
   "description": "Join Tom Allen as he invites you into his garden for a chat and a potter with some very special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/96c95be4-12fa-11f1-a70f-779d3b6647d9/image/687eaa0f174bf28c3b1ea09ec627d8ff.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-17T05:49:53+00:00",
   "owners": [
     "Tom Allen"
   ],
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "3d249919ea856d7823cba5ced0e90690dc776b66",
+      "title": "Claire Richards",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "link": null,
+      "description": "In the final episode before Christmas, I am joined in the garden by none other than pop royalty, the utterly fabulous Claire Richards! 🪩✨ All aboard the Steps tour bus as we take a glorious trip down memory lane! We chat line-dancing, colour-coordinated outfits and culinary delights. Claire also shares some wonderful childhood garden memories involving fruit trees, a tortoise and, rather unexpectedly, a speedboat! 🌿 So, dust off those cowboy boots, pop the pasta on and come Pottering with us. 🤠🍝 🎧 Watch on YouTube, Apple and Spotify, or listen wherever you get your podcasts. And please do like and subscribe, or leave a review! I’d love to hear from you! Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/497e1784-f969-11f1-b20a-2f53ab23680b/image/320f69d6de1df8ea3a6e394ca0306ac3.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR7088229595.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3859",
+      "speakers": [
+        "Claire Richards",
+        "Tom Allen"
+      ],
+      "topics": [
+        "claire",
+        "richards"
+      ]
+    },
     {
       "key": "46419398efcbfd90c2467c5c9149cd08525a8c53",
       "title": "Gaby Roslin",
@@ -1341,6 +1361,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — Claire Richards — speakers: Claire Richards, Tom Allen
 - 2026-12-10 — Gaby Roslin — speakers: Gaby Roslin, Tom Allen
 - 2026-12-03 — Felicity Ward — speakers: Tom Allen
 - 2026-11-26 — Ivo Graham — speakers: Ivo Graham, Tom Allen

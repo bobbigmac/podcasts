@@ -2,10 +2,10 @@
 
 - slug: `pod-save-the-uk`
 - source: `https://feeds.megaphone.fm/CROOKEDMEDIAINC1721577053`
-- fetched_at: `2026-12-10T09:33:20+00:00`
-- checked_at: `2026-12-10T09:33:20+00:00`
-- etag: `W/"b97d6e843454f8d4dfe2458d1e68b281"`
-- last_modified: `Thu, 10 Dec 2026 02:04:00 GMT`
+- fetched_at: `2026-12-17T05:49:53+00:00`
+- checked_at: `2026-12-17T05:49:53+00:00`
+- etag: `W/"d68afd619bfecea0a6c4a336f7ae1689"`
+- last_modified: `Thu, 17 Dec 2026 02:04:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://crooked.com/podcast-series/pod-save-the-uk/",
   "description": "Pod Save the UK is your weekly fix of political news, big ideas and a shot of inspiration. Each week hosts, comedian Nish Kumar and journalist Coco Khan are joined by politicians, experts, and famous friends to unpick the latest news, look for solutions, and inspire action. From Crooked Media – the creators of Pod Save America – tune in to new episodes of Pod Save the UK every Thursday wherever you pod.",
   "image_url": "https://audioboom.com/i/43625311/s=1400x1400/el=1/rt=fill.png",
-  "fetched_at": "2026-12-10T09:33:20+00:00",
+  "fetched_at": "2026-12-17T05:49:53+00:00",
   "owners": [
     "Nish Kumar",
     "Coco Khan"
@@ -30,16 +30,46 @@
   ],
   "episodes": [
     {
+      "key": "1f6cce419fd6ec1fc4a0975f28fc7558757c63a3",
+      "title": "Merry Nishmas! 2026 Wrapped: from Clacton to the climate crisis, w/ Jon Harvey (aka Count Binface) & Ben Jennings",
+      "published_at": "2026-12-17T02:04:00+00:00",
+      "link": "https://audioboom.com/posts/8994660",
+      "description": "This week, it’s a festive fiesta at PSUK HQ! Nish & Coco take a look back at 2026, joined by Count Binface (in human form, Jon Harvey) and Guardian cartoonist Ben Jennings– both of whom are no strangers to the cut and thrust of UK politics. Using Ben’s cartoons as a guide, we map back the madness of the last 12 months and discuss everything from Starmer’s swan song, to the Clacton smackdown, to the supposedly imminent AI apocalypse. Then, Nish & Coco reach into the festive mailbag to answer some burning listener questions: favourite Christmas songs, mad news stories from 2026, and much more. Thanks to: Imi, Abdul, Chelsea, Kathy, Emily, Rita and Daniel for your questions - and to many more of our lovely listeners for sending them in! Now get wrapped up like pigs in blankets and have a lovely holiday– we’ll see you in 2027, Merry Nishmas one and all! USEFUL LINKS Buy Ben’s Book! https://guardianbookshop.com/drawn-to-the-chaos-9781783353415/ Listener Kathy’s plug: https://savebirmingham.org/ CHECK OUT THESE DEALS FROM OUR SPONSORS AURA FRAMES: https://auraframes.co.uk/pdp/PSTUK CODE: PSTUK VANTA: https://www.vanta.com/PSTUK BETTERHELP: https://www.betterhelp.com/psuk Pod Save the UK is an Intelligence Squared production for Crooked Media. Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
+      "image_url": "https://audioboom.com/i/44003991/s=1400x1400/el=1/rt=fill.jpg",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8994660.mp3?modified=1797468422&sid=5166011&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4907",
+      "speakers": [
+        "Merry Nishmas",
+        "Jon Harvey",
+        "Ben Jennings",
+        "Nish Kumar",
+        "Coco Khan"
+      ],
+      "topics": [
+        "merry",
+        "nishmas",
+        "clacton",
+        "climate",
+        "crisis",
+        "harvey",
+        "count",
+        "binface",
+        "jennings"
+      ]
+    },
+    {
       "key": "5112422830539d0e9b01b96894632d3d559b489f",
       "title": "The Full English: prisons, proper grub, and public service broadcasting",
       "published_at": "2026-12-10T02:04:00+00:00",
       "link": "https://audioboom.com/posts/8990945",
       "description": "This week, the future of the BBC’s funding hangs in the balance as the government considers new measures– universal household levy, or streaming “poll tax”? Nish & Coco discuss the cultural and artistic significance of the public service broadcaster, and what we might miss if it’s gone. Then, with the latest tranche of prisoners released this week under the Sentencing Act’s new measures to prevent overcrowding, we’re joined by the Minister for Prisons, Probation and Reducing Reoffending, Catherine McKinnell. Nish & Coco ask: if early release is addressing the symptom of prison overcrowding, what is the government also doing to tackle the cause? Plus, chef and author Lewis Bassett argues for a new national cuisine and the democratisation of ‘posh’ food amidst alarming statistics around Britain’s ultra-processed diet. There’s also a lot of nostalgia for Turkey twizzlers… USEFUL LINKS Buy Lewis’ book: https://shorturl.at/ImwDL Chefs in Schools: https://chefsinschools.org.uk/ Prison Reform Trust’s statistics on people in prison: https://prisonreformtrust.org.uk/prison-the-facts/people-in-prison/ CHECK OUT THESE DEALS FROM OUR SPONSORS AURA FRAMES: https://auraframes.co.uk/pdp/PSTUK CODE: PSTUK SHOPIFY: https://www.shopify.co.uk BETTERHELP: https://www.betterhelp.com/psuk Pod Save the UK is an Intelligence Squared production for Crooked Media. Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43991139/s=1400x1400/el=1/rt=fill.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990945.mp3?modified=1796858108&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8990945.mp3?modified=1796896562&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "4525",
+      "itunes_duration": "4526",
       "speakers": [
         "Nish Kumar",
         "Coco Khan"
@@ -673,10 +703,10 @@
       "link": "https://audioboom.com/posts/8917806",
       "description": "As Makerfield goes to the polls today, Nish and Coco take a look back at Andy's campaign. They interrogate Burnham’s ‘King of the North’ brand, and dig into what ‘Manchesterism’ actually is —asking how it could work on a national scale. They’re joined by Jack Dulhanty, journalist at Manchester Mill, to break down whether we can expect a people-pleaser for our next Prime Minister, how voting intentions have split households, and why a four-month old political party has given Reform a run for its money. Plus: following the Court of Appeal’s ruling upholding the ban on Palestine Action and the terror sentencing of the ‘Filton 4’ activists, we speak to Akiko Hart, director of Liberty, the UK’s oldest human rights organisation, to understand the consequences of applying such a broad definition of terrorism. And, as a social media ban looms for under-16s, what could this mean for the future of digital privacy in the UK? USEFUL LINKS See Ben Rhodes and Coco Khan live! Tickets here. Liberty breaks down the Palestine Action ruling: https://www.libertyhumanrights.org.uk/issue/breaking-down-the-court-of-appeal-judgment-on-palestine-actions-proscription/#:~:text=On%2015%20June%202026%2C%20the%20Court%20of%20Appeal%20ruled%20in,proscription%20was%20lawful%20and%20proportionate . GUESTS Akiko Hart Jack Dulhanty CHECK OUT THESE DEALS FROM OUR SPONSORS SAILY: https://www.saily.com/podsave BT: Search ‘Why BT’ to find out more. SHOPIFY: https://www.shopify.co.uk/podsavetheuk VANTA: https://www.vanta.com/PSTUK Pod Save the UK is an Intelligence Squared production for Crooked Media. Get in touch - contact us via email: podsavetheuk@crooked.com Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43702705/s=1400x1400/el=1/rt=fill.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8917806.mp3?modified=1783984711&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8917806.mp3?modified=1797311084&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3948",
+      "itunes_duration": "3557",
       "speakers": [
         "Akiko Hart",
         "Nish Kumar",
@@ -4542,6 +4572,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — Merry Nishmas! 2026 Wrapped: from Clacton to the climate crisis, w/ Jon Harvey (aka Count Binface) & Ben Jennings — speakers: Merry Nishmas, Jon Harvey, Ben Jennings, Nish Kumar, Coco Khan
 - 2026-12-10 — The Full English: prisons, proper grub, and public service broadcasting — speakers: Nish Kumar, Coco Khan
 - 2026-12-03 — Huw’s hubris, anti-SLAPP laws, and Spain’s far-right victory. Are we doomed to repeat history? — speakers: Nish Kumar, Coco Khan
 - 2026-11-26 — The Timms Review and TikTok troublemakers…Plus: who’s making a killing from war? w/ Andrew Feinstein — speakers: Andrew Feinstein, Nish Kumar, Coco Khan

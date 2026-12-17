@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-12-17T00:03:19+00:00`
-- checked_at: `2026-12-17T00:03:19+00:00`
-- last_modified: `Wed, 16 Dec 2026 14:31:11 GMT`
+- fetched_at: `2026-12-17T05:49:53+00:00`
+- checked_at: `2026-12-17T05:49:53+00:00`
+- last_modified: `Thu, 17 Dec 2026 00:10:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T00:03:19+00:00",
+  "fetched_at": "2026-12-17T05:49:53+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "1481c84e4c79bfdce382572e7c6baa543728b8f5",
+      "title": "The Secret War Behind Hollywood Call Sheets",
+      "published_at": "2026-12-17T00:10:00+00:00",
+      "link": null,
+      "description": "How did Mr Beast manage to rent the Colosseum? Why is Netflix making a Call Her Daddy movie? What does the number on a call sheet really say about a film's cast? Richard Osman & Marina Hyde answer your questions from the world of TV, movies, radio and much more. On Christmas Day, Octopus Energy is offering up to two hours of free electricity as part of Happy Hours: their reward programme for using a little less when the grid is stressed. If you’re part of Octoplus, you can already join in, if you’re not yet, visit octopus.energy /happy to check if you’re eligible and find out more. Sign up before 20th December to enter. Give the gift of The Rest Is Entertainment membership this Christmas. Treat yourself or a fellow fan to bonus episodes, ad-free listening, a members' newsletter, and more. You know Goalhanger better than anyone, and we always love to hear from you. Tell us how we can make it better in this audience survey. It only takes around 10 minutes: https://www.questionpro.com/t/AXiH4ZBAVEv?custom3=TRIE Video Editor: Josh Smith & Lorcan Mouiller Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Filmed at ⁠ www.westdigitalstudios.com⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/39ba8224-f946-11f1-b1ea-f7a0daf892e3/image/bb73c247675e71622f03402f8ffcb7db.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5560955534.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1943",
+      "speakers": [
+        "Hollywood Call Sheets How",
+        "Mr Beast",
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "secret",
+        "hollywood",
+        "sheet"
+      ]
+    },
     {
       "key": "ad11af4b0dcd7f4051fd47540f99dad8fff70254",
       "title": "Social Media - The New Cigarettes?",
@@ -7547,6 +7570,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — The Secret War Behind Hollywood Call Sheets — speakers: Hollywood Call Sheets How, Mr Beast, Richard Osman, Marina Hyde
 - 2026-12-15 — Social Media - The New Cigarettes? — speakers: GK Barry, Richard Osman, Marina Hyde
 - 2026-12-10 — Spotify Wrapped: A Conspiracy? — speakers: Michael Cain, Richard Osman, Marina Hyde
 - 2026-12-08 — Who Should Pay to Save the BBC? — speakers: Richard Osman, Marina Hyde
