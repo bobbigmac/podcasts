@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- last_modified: `Mon, 14 Dec 2026 13:41:19 GMT`
+- fetched_at: `2026-12-17T00:03:19+00:00`
+- checked_at: `2026-12-17T00:03:19+00:00`
+- last_modified: `Thu, 17 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-17T00:03:19+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,26 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "921dfc411b708d684e4c352e798aaf3f29c9ea7b",
+      "title": "The Ranganathan Christmas Special",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "link": null,
+      "description": "Is Shanthi right that banging is the most important thing in life? In this Christmas special of The Romesh Ranganathan Show, Romesh and Shanthi are joined by Dinesh for some quality festive family time. The trio catch up on what they're each doing for Christmas, the list drama resurfaces and brings out the worst in everyone...Romesh ponders reaching back out to his therapist. The Ranganathan Christmas Mailbag game is played, where Rom gets a message from the ghosts of memories past. Meaningful gifts are exchanged too, to mixed reactions and festive fails are revealed. Whatever your Christmas looks like, bring it on with EE. Get mobile, broadband, and TV all on the UK's best networks. A Ranga Bee Production. Chapters: 00:00 Intro 03:04 The M&S mince pie and Christmas snacks 07:26 Supermarket influencers 08:20 Christmas break plans 11:36 Who helped with Shanthi's Christmas list? 16:51 Who's hosting Christmas? 22:43 The Ranganathan Christmas Mailbag 27:39 Christmas presents from the animals 30:56 The tree topper story 33:55 Reggie and Ivy presents 35:52 Uncle Husky 39:54 The King's Speeches 42:32 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/30ccda9c-f8ae-11f1-9ce7-ff828c47a46f/image/4aa037a19d6fcef92240a7dba81f16aa.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT8914407243.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2575",
+      "speakers": [
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "ranganathan",
+        "christmas",
+        "special"
+      ]
+    },
     {
       "key": "ec5dd962f6e89c675e7238f37a1c4ef0ae8300b9",
       "title": "Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum",
@@ -3008,6 +3028,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — The Ranganathan Christmas Special — speakers: Romesh Ranganathan
 - 2026-12-14 — Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum — speakers: Jimmy Carr, Romesh Ranganathan
 - 2026-12-10 — Romesh & Shanthi's Fashion Special: Christmas Nails, Co-ords & Fashion Faux Pas — speakers: Fashion Special, Christmas Nails, Romesh Ranganathan
 - 2026-12-07 — Lee Mack: Not Going Out, Would I Lie to You & The 1% Club — speakers: Lee Mack, Romesh Ranganathan
