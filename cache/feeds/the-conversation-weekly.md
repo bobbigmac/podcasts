@@ -2,13 +2,11 @@
 
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-17T13:00:01+00:00`
-- etag: `"275177-66249ab5ac37d"`
-- last_modified: `Thu, 10 Dec 2026 16:00:07 GMT`
+- fetched_at: `2026-12-17T19:44:45+00:00`
+- checked_at: `2026-12-17T19:44:45+00:00`
+- etag: `"276367-662d67c5e25e4"`
+- last_modified: `Thu, 17 Dec 2026 16:00:09 GMT`
 - max_episodes_per_feed: `2000`
-- status: `error`
-- last_error: <urlopen error timed out>
 
 <!-- FEED_JSON -->
 ```json
@@ -20,7 +18,7 @@
   "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
   "description": "A show for curious minds, from The Conversation. Each week, host Gemma Ware speaks to an academic expert about a topic in the news to understand how we got here.",
   "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-17T19:44:45+00:00",
   "owners": [
     "Gemma Ware"
   ],
@@ -29,6 +27,27 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "050a367d35e38deb5c01fcfabc2161dc938e6c10",
+      "title": "Can we power AI data centres without burning more fossil fuels?",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
+      "description": "From the US to Europe to Australia, the data centre boom is presenting countries with a dilemma: how can we meet AI’s growing appetite for electricity while reducing our dependence on fossil fuels? In this episode, energy and environment editor Miki Perkins speaks to Tony Wood, energy and climate change senior fellow at Australia’s Grattan Institute, about the challenges of powering data centres with renewables – and how the clean energy transition could reshape where in the world they’re built. This episode of The Conversation Weekly was written by Miki Perkins and Grace Jennings-Edquist, and produced by Grace Jennings-Edquist, our Executive Producer of Podcasts. Mixing by Michelle Macklem and theme music by Neeta Sarl. Gemma Ware is our Head of Audio at The Conversation UK. Ashlynne McGhee is our head of editorial innovation, and Misha Ketchell and Stephen Khan are our editors-in-chief. Newsclips in this episode from CNN and Cybernews. Listen to The Conversation Weekly via any of the apps listed above, download it directly via our RSS feed or find out how else to listen here . A transcript of this episode is available via the Apple Podcasts or Spotify apps. If you like what we do, please consider supporting us at donate.theconversation.com. Donation Mentioned in this episode: Donation",
+      "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/2ccc7418-a1c0-45d8-9351-a4b4956404e3.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "28332659",
+      "itunes_duration": "19:40",
+      "speakers": [
+        "Gemma Ware"
+      ],
+      "topics": [
+        "data",
+        "centre",
+        "fossil",
+        "fuel"
+      ]
+    },
     {
       "key": "cb02e8b945c511ebfbd6a65fac4767e5b6b4ef24",
       "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a telescope",
@@ -6566,23 +6585,14 @@
         "weekly"
       ]
     }
-  ],
-  "fetch": {
-    "error_since": "2026-12-17T13:00:01+00:00",
-    "status": "error",
-    "checked_at": "2026-12-17T13:00:01+00:00",
-    "consecutive_failures": 1,
-    "error": {
-      "status": null,
-      "message": "<urlopen error timed out>"
-    }
-  }
+  ]
 }
 ```
 <!-- /FEED_JSON -->
 
 ## Episodes (newest first)
 
+- 2026-12-17 — Can we power AI data centres without burning more fossil fuels? — speakers: Gemma Ware
 - 2026-12-10 — Nobel laureate Francis Halzen on turning Antarctic ice into a telescope — speakers: Francis Halzen, Gemma Ware
 - 2026-12-03 — AI poses existential questions for scientists — speakers: Gemma Ware
 - 2026-11-25 — Can the International Criminal Court survive Trump's attacks? — speakers: Rodrigo Duterte, Gemma Ware

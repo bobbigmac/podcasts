@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-17T13:00:01+00:00`
-- checked_at: `2026-12-17T13:00:01+00:00`
-- etag: `W/"6ec01-2EKcowuXo7wQEMTNy9Vc7aKYu+8"`
+- fetched_at: `2026-12-17T19:44:45+00:00`
+- checked_at: `2026-12-17T19:44:45+00:00`
+- etag: `W/"6f072-h1gbAdf8jRTH03Vk66KBbh+liH4"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,34 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-17T13:00:01+00:00",
+  "fetched_at": "2026-12-17T19:44:45+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "df152e77df94dbdd0640079396834cad57169559",
+      "title": "47 Adam and Joe - XFM - 2005.12.24 (Adam Buxton & Joe Cornish)",
+      "published_at": "2026-12-17T19:01:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/47-Adam-and-Joe---XFM---2005-12-24-Adam-Buxton--Joe-Cornish-e3ufj12",
+      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1797530830118-7c3558cb2d8d8.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO4804439538.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53872355",
+      "itunes_duration": "00:55:31",
+      "speakers": [
+        "Joe Xfm",
+        "Joe Cornish"
+      ],
+      "topics": [
+        "adam",
+        "buxton",
+        "cornish"
+      ]
+    },
     {
       "key": "f4effdce4eb56fc6ba92c09daba2d4cc16d82b98",
       "title": "42 Adam and Joe - XFM - 2005.11.19 (Adam Buxton & Joe Cornish)",
@@ -6752,6 +6773,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — 47 Adam and Joe - XFM - 2005.12.24 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-12-12 — 42 Adam and Joe - XFM - 2005.11.19 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-11 — 41 Adam and Joe - XFM - 2005.11.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-10 — Fall Asleep to The Ricky Gervais Show Series 1 - 2 & 3 with Karl Pilkington — speakers: Karl Pilkington

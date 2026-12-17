@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-16T17:13:05+00:00`
-- checked_at: `2026-12-16T17:13:05+00:00`
-- etag: `"djEuMi4wOjE3OTc0MTc1NzA1NTY="`
+- fetched_at: `2026-12-17T19:44:45+00:00`
+- checked_at: `2026-12-17T19:44:45+00:00`
+- etag: `"djEuMi4wOjE3OTc1MzA1ODU5OTQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-16T17:13:05+00:00",
+  "fetched_at": "2026-12-17T19:44:45+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "1b21b9bd2c27d267a17c451fd72f3babef2b21a8",
+      "title": "Andy Burnham's Ten-Year Plan",
+      "published_at": "2026-12-17T18:03:05+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/andy-burnhams-ten-year-plan",
+      "description": "Andy Burnham’s Ten-Year Plan has arrived, as he promised, in time for Christmas. In a 200 page document, the PM lays out his proposed “reset” of the British state. So, for a PM who has flooded his premiership so far with short term policies, what’s the long term plan? The grand vision? Tom McTague is joined by Ethan Croft and Megan Kenyon. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797530361341-15136d33-21c0-4ff4-a19c-2698b610a3aa.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b2422c6146935d87eef0347/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "94008759",
+      "itunes_duration": "39:07",
+      "speakers": [
+        "Andy Burnham",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "andy",
+        "burnham",
+        "year",
+        "plan"
+      ]
+    },
     {
       "key": "42120eb8b707ace0e982bcf64c7cca226bff261a",
       "title": "Burnham's China reset",
@@ -33284,6 +33307,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — Andy Burnham's Ten-Year Plan — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
 - 2026-12-15 — Burnham's China reset — speakers: Andy Burnham, Xi Jinping, Anoosh Chakelian, Oli Dugmore
 - 2026-12-12 — Rishi Sunak wants your boss to spend more on AI — speakers: Will Dunn, Anoosh Chakelian, Oli Dugmore
 - 2026-12-10 — Is Kemi Badenoch back on track? — speakers: Kemi Badenoch, Anoosh Chakelian, Oli Dugmore
