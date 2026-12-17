@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"djEuMi4wOjE3OTcyMTkwMzk0MDY="`
+- fetched_at: `2026-12-17T13:00:01+00:00`
+- checked_at: `2026-12-17T13:00:01+00:00`
+- etag: `"djEuMi4wOjE3OTc1MTA2Mzk1MjI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-17T13:00:01+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,27 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "c4f924396a94f1a37cc32f8143a71a296feb1a32",
+      "title": "The Avengers 2012 - Caravan Of Garbage",
+      "published_at": "2026-12-17T12:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/the-avengers-2012-caravan-of-garbage",
+      "description": "Okay, so we all had a big laugh last week when we actually covered The Avengers, but this time we're actually covering The Avengers in the lead-up to Avengers: Doomsday. This is the origin of all your favourite guys (and one girl) coming together to beat up each other and then other people. We're talking Hulk, Captain America, Iron Man, Purple Green Arrow, Black Widow and Thor. Thanks for watching our final Caravan Of Garbage review of the year. We appreciate all the support. Have a safe and happy holidays! Check out Patreon.com/MrSundayMovies & bigsandwich.co for early videos, bonus podcasts, movie commentaries and video game let's plays. James' Instagram ► http://instagram.com/mrsundaymovies Maso's Instagram ► http://instagram.com/nickmaseau T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b18dc70d4f11e3b9bfe395d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26577606",
+      "itunes_duration": "27:41",
+      "speakers": [
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "avengers",
+        "caravan",
+        "garbage"
+      ]
+    },
     {
       "key": "a30857b547b940f0f09f4b36682dc9b4c75cf788",
       "title": "653 Big Movie Trailers & The Game Awards 2026",
@@ -23686,6 +23707,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-17 — The Avengers 2012 - Caravan Of Garbage — speakers: James Clement, Nick Mason
 - 2026-12-14 — 653 Big Movie Trailers & The Game Awards 2026 — speakers: James Clement, Nick Mason
 - 2026-12-10 — The Avengers - Caravan Of Garbage — speakers: James Clement, Nick Mason
 - 2026-12-07 — 652 Star Wars Starfighter, Voltron & Iron Man Game Trailers! — speakers: James Clement, Nick Mason

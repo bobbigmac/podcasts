@@ -3,10 +3,12 @@
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
 - fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
+- checked_at: `2026-12-17T13:00:01+00:00`
 - etag: `"275177-66249ab5ac37d"`
 - last_modified: `Thu, 10 Dec 2026 16:00:07 GMT`
 - max_episodes_per_feed: `2000`
+- status: `error`
+- last_error: <urlopen error timed out>
 
 <!-- FEED_JSON -->
 ```json
@@ -6564,7 +6566,17 @@
         "weekly"
       ]
     }
-  ]
+  ],
+  "fetch": {
+    "error_since": "2026-12-17T13:00:01+00:00",
+    "status": "error",
+    "checked_at": "2026-12-17T13:00:01+00:00",
+    "consecutive_failures": 1,
+    "error": {
+      "status": null,
+      "message": "<urlopen error timed out>"
+    }
+  }
 }
 ```
 <!-- /FEED_JSON -->
