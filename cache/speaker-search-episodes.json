@@ -22177,6 +22177,28 @@
     ],
     "alex-horne": [
       {
+        "feed_slug": "external:apple:e7bd36ff6442",
+        "feed_title": "What's The Trick?",
+        "source_rss_url": "https://feeds.acast.com/public/shows/6911ec37a17ebcde8849cc2e",
+        "dedupe_key": "55d033d407c839c857d5e264a2635eb4ffd1e887",
+        "episode_key": "55d033d407c839c857d5e264a2635eb4ffd1e887",
+        "title": "Alex Horne: How We Create Taskmaster",
+        "published_at": "2026-12-18T06:30:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Taskmaster has run for 22 series and been made all over the world, but for years every TV channel said no. So what do you do when nobody believes in your idea?\nAlex Horne, creator of Taskmaster and frontman of The Horne Section, joins Ben Hanlin to go behind the scenes of one of the biggest comedy formats on the planet",
+        "audio_url": "https://sphinx.acast.com/p/open/s/6911ec37a17ebcde8849cc2e/e/6b242fc91c379582cc94a0b4/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/alex-horne-how-we-create-taskmaster/id1852777314?i=1000808172035&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Alex Horne"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:002def4cbc84",
         "feed_title": "No Bad Ideas with Max Fosh",
         "source_rss_url": "https://feeds.acast.com/public/shows/6abd27f582177b9ab84b9681",

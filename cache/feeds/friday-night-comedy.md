@@ -2,10 +2,10 @@
 
 - slug: `friday-night-comedy`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9pj.rss`
-- fetched_at: `2026-12-11T23:26:27+00:00`
-- checked_at: `2026-12-11T23:26:27+00:00`
-- etag: `"13c61409b50e6fda1b4008fa59e4e14d"`
-- last_modified: `Fri, 11 Dec 2026 19:00:08 GMT`
+- fetched_at: `2026-12-18T21:58:21+00:00`
+- checked_at: `2026-12-18T21:58:21+00:00`
+- etag: `"2f06257a2045cccf90f10d158875eb03"`
+- last_modified: `Fri, 18 Dec 2026 19:06:05 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9pj",
   "description": "Topical comedy from the sharpest satirical minds in the business. Listen first on BBC Sounds, every Friday. Is the news driving you up the wall? You’re not alone. Let the comedians take the strain and work out what’s been funny this week. Features BBC Radio 4’s The News Quiz, Dead Ringers, The Naked Week and Too Long; Didn’t Read. Listen on BBC Sounds, seven days earlier than anywhere else, and subscribe to make sure that you don’t miss an episode.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-  "fetched_at": "2026-12-11T23:26:27+00:00",
+  "fetched_at": "2026-12-18T21:58:21+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,31 @@
     "radio"
   ],
   "episodes": [
+    {
+      "key": "26bdf7b7a4b86b7d4e997413b272c57e107a90d9",
+      "title": "The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham",
+      "published_at": "2026-12-18T19:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pssd54",
+      "description": "From host Andrew Hunter Murray and The Skewer's Jon Holmes, The Naked Week team are back with their satirically mischievous machinations on the week's news. This week, they're joined by Guest Correspondent Rosie Holt who tells us she has now contacted her lawyers. This week - we defund the BBC, get involved with the Russian mafia, and offer listeners a bonus festive treat. Host: Andrew Hunter Murray Guest Correspondent: Rosie Holt Guest GP: Dr Katharine McClenaghan Investigations Lead: Cat Neilan Written by: Jon Holmes Katie Sayer Gareth Ceredig James Kettle Jason Hazeley Additional Material: Karl Minns Ali Panting Helen Brooks Arran Birks Cooper Mawhinny Sweryt Darren Phillips Kevin Smith Clip Wrangler: David Riffkin Production Coordinator: Molly Punshon Assistant Producer: Katie Sayer Executive Producer: Richard Danbury Live Sound: Jerry Peal Post Sound: Tony Churnside Produced and Directed by Jon Holmes An unusual production for BBC Radio 4.",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pssdyl.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26864000",
+      "itunes_duration": "1679",
+      "speakers": [
+        "Licence Fee Fi",
+        "Andrew Hunter Murray",
+        "Jon Holmes"
+      ],
+      "topics": [
+        "naked",
+        "week",
+        "licence",
+        "blood",
+        "andy",
+        "burn"
+      ]
+    },
     {
       "key": "13a363868b6437571c18398f89aa9ec3c79aee43",
       "title": "The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs",
@@ -5432,25 +5457,6 @@
       ]
     },
     {
-      "key": "9311e46884d300607b76e465e5833f3e15f2c28d",
-      "title": "News Quiz: Best of 2021",
-      "published_at": "2021-12-31T18:55:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0bbrh0n",
-      "description": "Andy Zaltzman raids the 2021 archive to remember amongst other things, a man in a horned helmet running around the Capitol Building, the leader of the opposition not being allowed into a pub and Britain's favourite alpaca. Producer: Richard Morris Production co-ordinator: Katie Baum A BBC Studios Production",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0bbrc6g.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26496000",
-      "itunes_duration": "1656",
-      "speakers": [
-        "Andy Zaltzman"
-      ],
-      "topics": [
-        "news",
-        "quiz"
-      ]
-    },
-    {
       "key": "dc04bf1fb8f8c172c22b49cf14199e6a33d60329",
       "title": "Dead Ringers - Christmas Specials 2021 - The Multiverse Special",
       "published_at": "2021-12-24T19:00:00+00:00",
@@ -5472,27 +5478,6 @@
         "multiverse",
         "special"
       ]
-    },
-    {
-      "key": "171a94cb70ea20a9530a12519b69e7c6c9f78e44",
-      "title": "Dead Ringers - Christmas Specials 2021 - Episode 2",
-      "published_at": "2021-12-17T19:50:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0bbtm24",
-      "description": "For the first time broadcast live, from the BBC Radio Theatre, London on Friday. This live show will feature Professor Sir Chris Whitty as you’ve never seen him before, Boris Johnson seeks the help of The Repair Shop, there's guidance on how to have fun without the office party and the epic quest to get a booster jab. With, Lewis Macleod, Jan Ravens, Debra Stephenson and Duncan Wisbey. Written by: Nev Fountain & Tom Jamieson, Laurence Howarth, Ed Amsden & Tom Coles, Edward Tew, Sophie Dickson, Rob Darke, Cody Dahler and Rachel Ethorn. Producer: Bill Dare Production Coordinator: Caroline Barlow A BBC Studios Production for Radio 4.",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0n52k1w.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0bbtlcx.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "26464000",
-      "itunes_duration": "1654",
-      "speakers": [
-        "Dead Ringers Christmas Specials"
-      ],
-      "topics": [
-        "dead",
-        "ringers",
-        "christmas",
-        "specials"
-      ]
     }
   ]
 }
@@ -5501,6 +5486,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham — speakers: Licence Fee Fi, Andrew Hunter Murray, Jon Holmes
 - 2026-12-11 — The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-12-04 — The Naked Week 4. Brejoining the Brexit Brouhaha — speakers: Brexit Brouhaha, Andrew Hunter Murray, Jon Holmes
 - 2026-11-27 — The Naked Week 3. Milburn's Mines and a Shenzhen Shindig — speakers: Andrew Hunter Murray, Jon Holmes
@@ -5759,6 +5745,4 @@
 - 2022-01-21 — News Quiz 21st January 2022 — speakers: Andy Zaltzman
 - 2022-01-14 — News Quiz 14th January 2022 — speakers: Andy Zaltzman
 - 2022-01-07 — News Quiz 7th January 2022 — speakers: Andy Zaltzman
-- 2021-12-31 — News Quiz: Best of 2021 — speakers: Andy Zaltzman
 - 2021-12-24 — Dead Ringers - Christmas Specials 2021 - The Multiverse Special — speakers: Dead Ringers Christmas Specials
-- 2021-12-17 — Dead Ringers - Christmas Specials 2021 - Episode 2 — speakers: Dead Ringers Christmas Specials
