@@ -2,9 +2,9 @@
 
 - slug: `firelink`
 - source: `https://anchor.fm/s/fe089ec8/podcast/rss`
-- fetched_at: `2026-12-18T09:32:58+00:00`
-- checked_at: `2026-12-18T09:32:58+00:00`
-- etag: `W/"44368-lSeMBR6Qs0EXtn1m1VxygZ5DntE"`
+- fetched_at: `2026-12-18T17:43:07+00:00`
+- checked_at: `2026-12-18T17:43:07+00:00`
+- etag: `W/"44ae2-od8kk96A3jvzJ5Aog+kK0G7ESkg"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://secondwindgroup.com/",
   "description": "Marty Sliva, Nick Calandra, and KC Nwosu are back for a brand new podcast here on Second Wind. Each week we'll be discussing the latest gaming news, hot topics, what we've been playing... and maybe even a craft beer review.",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519778/4210e9eb435f2819.png",
-  "fetched_at": "2026-12-18T09:32:58+00:00",
+  "fetched_at": "2026-12-18T17:43:07+00:00",
   "owners": [
     "Marty Sliva",
     "Nick Calandra",
@@ -28,6 +28,31 @@
     "games"
   ],
   "episodes": [
+    {
+      "key": "286fa313c75a4a37b95736f4364fbca85c4bd652",
+      "title": "The Video Game Highs and Lows of 2026 | Firelink Podcast",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/firelink/episodes/The-Video-Game-Highs-and-Lows-of-2026--Firelink-Podcast-e3ugil7",
+      "description": "This week on Firelink, Nick, KC, and Marty bid farewell to 2026 by talking about the highs and lows of the year in gaming. Second Wind is fully independent, employee-owned and fan-funded. Consider supporting us on Patreon for as little as $1/month at patreon.com/SecondWindGroup",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519778/4210e9eb435f2819.png",
+      "enclosure_url": "https://anchor.fm/s/fe089ec8/podcast/play/131663975/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F419f7501-5020-15f4-3fc9-f5b9952637e5.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "101890400",
+      "itunes_duration": "01:10:45",
+      "speakers": [
+        "Marty Sliva",
+        "Nick Calandra",
+        "KC Nwosu"
+      ],
+      "topics": [
+        "video",
+        "game",
+        "highs",
+        "lows",
+        "firelink",
+        "podcast"
+      ]
+    },
     {
       "key": "42da20d6cc08b231b1aeab1b8adf3c324d6116c9",
       "title": "Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast",
@@ -3484,6 +3509,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — The Video Game Highs and Lows of 2026 | Firelink Podcast — speakers: Marty Sliva, Nick Calandra, KC Nwosu
 - 2026-12-04 — Will 2027’s Iron Man Game Be More Spider-Man, or More Wolverine? | Firelink Podcast — speakers: Marty Sliva, Nick Calandra, KC Nwosu
 - 2026-11-20 — Grand Theft Auto VI First Impressions + Game Award Nominations | Firelink Podcast — speakers: Marty Sliva, Nick Calandra, KC Nwosu
 - 2026-11-14 — Another PlayStation Live-Service Game Bites the Dust | Firelink Podcast — speakers: Marty Sliva, Nick Calandra, KC Nwosu
