@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- last_modified: `Wed, 16 Dec 2026 04:47:18 GMT`
+- fetched_at: `2026-12-18T09:32:58+00:00`
+- checked_at: `2026-12-18T09:32:58+00:00`
+- last_modified: `Fri, 18 Dec 2026 05:00:23 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-18T09:32:58+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "17d875544c8d50454b5d40b9cfbc2ab7f0987526",
+      "title": "It's the thought that counts... or is it?",
+      "published_at": "2026-12-18T04:45:00+00:00",
+      "link": null,
+      "description": "Chris and Rosie are getting into the festive spirit with a Christmas drink in hand! This week they discuss their trip to London, the great North-South divide, some very questionable mistaken waving and how Chris has found himself promoted to remote IT support for the kids. There are some brilliant voice notes and emails from you lot too, featuring toothache, nut allergies and a rather unfortunate Tiramisu mishap. Pour yourself a festive tipple and join us! Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR9425185969.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3801",
+      "speakers": [
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "thought"
+      ]
+    },
     {
       "key": "9cc4a02f1657b97b0e03bb6aa30c618c5314f0d7",
       "title": "Please Keep Me Anonymous with Daisy May Cooper",
@@ -9735,6 +9754,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — It's the thought that counts... or is it? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-16 — Please Keep Me Anonymous with Daisy May Cooper — speakers: Daisy May Cooper, Chris Ramsey, Rosie Ramsey
 - 2026-12-11 — Who forgot non-school uniform day? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-09 — Please Keep Me Anonymous with Lou Sanders — speakers: Lou Sanders, Chris Ramsey, Rosie Ramsey
