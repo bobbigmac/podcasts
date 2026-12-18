@@ -2,9 +2,9 @@
 
 - slug: `wolf-owl`
 - source: `https://feeds.megaphone.fm/GLT9487939818`
-- fetched_at: `2026-12-17T00:03:19+00:00`
-- checked_at: `2026-12-17T00:03:19+00:00`
-- last_modified: `Wed, 16 Dec 2026 17:32:27 GMT`
+- fetched_at: `2026-12-18T00:32:16+00:00`
+- checked_at: `2026-12-18T00:32:16+00:00`
+- last_modified: `Fri, 18 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/GLT9487939818",
   "description": "Tom Davis and Romesh Ranganathan host the comedy podcast with no format whatsoever. Every Tuesday and Friday, Tom (The Wolf) and Romesh (The Owl) shoot the breeze about parenting, food and whatever is annoying them that week, then tackle your listener problems with advice that’s funny, occasionally useful and never qualified. Contains swearing because it’s really cool. “As shooting the breeze goes, Tom and Romesh are as good as it gets” - Evening Standard For questions or comments please email us at wolfowlpod@gmail.com - we’d love to hear from you. Instagram - @wolfowlpod TikTok - @wolfowlpodcast YouTube - www.youtube.com/WolfandOwlPodcast Merch & Mailing List - https://wolfandowlpod.com/ A Ranga Bee Production in partnership with Platform Media",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/fc5755b2-4830-11ed-b0f6-a3f90ece2954/image/34abeb9dff2734eb807ff8c73851b7fa.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T00:03:19+00:00",
+  "fetched_at": "2026-12-18T00:32:16+00:00",
   "owners": [
     "Romesh Ranganathan",
     "Tom Davis"
@@ -27,6 +27,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "dbadb7dfd1892dd4a6ccc203f0ae8968ecaca611",
+      "title": "Titanic Crimes, James Bond Casting & Personalised Skims",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "link": null,
+      "description": "Was Rose from Titanic the worst villain of all time? Did Bezos pick Bond? Romesh and Tom take on your listener questions, kicking off with film hot takes. Suggesting improvements to Titanic & asking the hard hitting questions like should it have been more like Below Deck? There's a 007 role play and debate on who would really bring back Bond... Tom talks Skims underwear AGAIN, and this time Rom has officially been converted. Another inbox full of questions for Wolf & Owl, with one returning emailer! A Ranga Bee Production. Chapters: 00:00 Intro 00:30 Jon’s Suspect Holiday 02:11 Titanic Slander & Hatred of Rose 10:00 Rom & Tom’s Improvements to Titanic 14:31 James Bond Casting Choices 17:58 Rom or Tom: Who’d be The Better Bond? 19:32 Accurate Bond Role Play 22:14 The Origin of The Magpie 23:47 W&O Hero of The Year & Skims Underwear Review 28:45 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/d369eade-f7e0-11f1-9e3c-278f2b9b72b9/image/78de3b0bc620c1fb267bf0433baafac3.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/GLT6322353381.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1900",
+      "speakers": [
+        "Romesh Ranganathan",
+        "Tom Davis"
+      ],
+      "topics": [
+        "crimes",
+        "james",
+        "bond",
+        "casting",
+        "personalised",
+        "skims"
+      ]
+    },
     {
       "key": "14590f9cc2d5c54ef8b69e25d74eae4537156dc1",
       "title": "Chat Show Scrutiny, The Art of The Sale & League Of Their Own Trauma",
@@ -8202,6 +8226,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — Titanic Crimes, James Bond Casting & Personalised Skims — speakers: Romesh Ranganathan, Tom Davis
 - 2026-12-15 — Chat Show Scrutiny, The Art of The Sale & League Of Their Own Trauma — speakers: Chat Show Scrutiny, Romesh Ranganathan, Tom Davis
 - 2026-12-11 — Main Characters, Calorie Deficits & King Gary — speakers: Main Characters, Romesh Ranganathan, Tom Davis
 - 2026-12-08 — Bunker Survival, Gym Maintenance And A Rom-Com Roleplay — speakers: Bunker Survival, Gym Maintenance, Romesh Ranganathan, Tom Davis

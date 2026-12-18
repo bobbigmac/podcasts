@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"djEuMi4wOjE3OTczNzk1OTkzNzQ="`
+- fetched_at: `2026-12-18T00:32:16+00:00`
+- checked_at: `2026-12-18T00:32:16+00:00`
+- etag: `"djEuMi4wOjE3OTc1NTIzOTk0OTQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-18T00:32:16+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,26 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "ab4afdcad0f83b58cbe80fc0415171d5735eacd3",
+      "title": "If It’s Good Enough for Beefheart",
+      "published_at": "2026-12-18T00:06:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/if-its-good-enough-for-beefheart",
+      "description": "Welcome to the second half of this week's Socially Distant Sports Bar with Mike Bubbins, Elis James and Steff Garrero. This week, we've got one of football's most notorious hard men, a remarkable sporting adventure involving a game most people have never heard of, and Elis James explaining why he has developed a habit of kissing trees. Yes. Kissing trees. Apparently, giving the team talk to your boyhood football club and watching them beat their biggest rivals 3-0 isn't enough. Elis just wants to feel something. Documentary of the Week Mike: Untold UK — Vinnie Jones Mike has chosen Netflix's Untold UK: Vinnie Jones , which tells the remarkable story of one of English football's most recognisable characters. From the famous Crazy Gang at Wimbledon to FA Cup glory and a second career as a Hollywood actor, Vinnie Jones has rarely been a man who does things quietly. The documentary charts his rise from football's hard-man culture to international fame, exploring the controversies, confrontations and personal challenges along the way. There are tackles, red cards, extraordinary characters and a reminder of an era when football was a very different game. And with Mike Bubbins watching, you can be fairly certain there will be plenty of opinions about how the modern game compares. https://www.netflix.com/gb/title/81752434 Book of the Week Steff and Elis: The Fall and Rise of the Mölkky Bar Kids by Neil Squires Steff and Elis bring in a wonderfully unlikely sporting story from journalist Neil Squires. The Fall and Rise of the Mölkky Bar Kids tells the story of a group of friends who discover Mölkky , a Finnish throwing game involving wooden pins, and somehow find themselves representing Great Britain at a world championship in Japan. What begins as a bit of fun becomes a genuine sporting adventure, complete with international competition, unlikely ambitions and the growing realisation that they might have got themselves involved in something rather more serious than expected. But it's also about friendship, getting older, finding new challenges and the peculiar joy of becoming completely obsessed with a sport that hardly anybody you know has ever heard of. A reminder that you don't have to be an elite athlete to experience the thrills, frustrations and absurdities of international sport. https://link.amazon/B0g2gwRmy Vinnie Jones. Finnish skittles. Elis James kissing trees. Three subjects that would struggle to share a page in most broadcasting proposals. And yet, here we are. That's it for the regular feed this week. If you want more, Part 3 — Tackling OAP's In The Park — is available exclusively to Distant Pod Bonus Club subscribers on Apple Podcasts , alongside early and advert-free episodes every Tuesday. Thanks for listening. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b20458a66d1285ed81e2422/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "36501211",
+      "itunes_duration": "38:01",
+      "speakers": [
+        "Mike Bubbins",
+        "Elis James",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "beefheart"
+      ]
+    },
     {
       "key": "54ef6c899706e7245807545371c87c7a038dfa84",
       "title": "Did You Ever Have Toll Roads in Senegal?",
@@ -16832,6 +16852,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — If It’s Good Enough for Beefheart — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-16 — Did You Ever Have Toll Roads in Senegal? — speakers: Mike Bubbins, Steff Garrero, Elis James
 - 2026-12-13 — Upside Down Drinking? Pint Size — speakers: Pint Size, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-11 — The World According To Golf — speakers: Mike Bubbins, Elis James, Steff Garrero

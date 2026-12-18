@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"djEuMi4wOjE3OTcyMDY1NTkyNTU="`
+- fetched_at: `2026-12-18T00:32:16+00:00`
+- checked_at: `2026-12-18T00:32:16+00:00`
+- etag: `"djEuMi4wOjE3OTc1NTIxNjA0Mzg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-18T00:32:16+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,33 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d4745de8b5d0a16e07cfe7ec8de62d512a1d5473",
+      "title": "My Time Capsule The Dig - Ep. 31 - With Milo Edwards (Mock the Week & The News Quiz writer, Trashfuture)",
+      "published_at": "2026-12-18T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/my-time-capsule-the-dig-ep-31-with-milo-edwards-mock-the-wee",
+      "description": "Milo Edwards was our guest in episode 396 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Milo is a comedian and podcaster (Trashfuture, Glue Factory, Frank Skinner's Frank Off The Radio) who has written for Mock the Week, The News Quiz, Late Night Mash and Breaking the News, and appeared on BBC Radio 4's The Naked Week. His acclaimed latest stand-up hour, Catamaran, is about love, death and discovering his parents' old love letters. Also, Mike and his producer and son John discuss the Johnny Ball episode and interact with listeners via email and voice memos . Tickets for Milo's show Catamaran at London's Soho Theatre (8th - 13th February 2027) are available here - https://sohotheatre.com/events/milo-edwards-catamaran . For everything Milo Edwards, visit - https://www.miloedwards.co.uk . Listen to Milo Edwards' original episode - https://mytimecapsulepodcast.com/episodes?q=396 . Follow Milo Edwards on Instagram: @milo_edwards . Get involved! Send The Dig an email or voice memo via https://mytimecapsulepodcast.com/dig . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1797523500160-3bef03a1-e69e-476b-b93c-abd3e7a81b63.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b2409274be2a2a0e0e4bcbe/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "53337777",
+      "itunes_duration": "44:26",
+      "speakers": [
+        "Milo Edwards"
+      ],
+      "topics": [
+        "time",
+        "capsule",
+        "milo",
+        "edwards",
+        "mock",
+        "week",
+        "news",
+        "quiz",
+        "writer",
+        "trashfuture"
+      ]
+    },
     {
       "key": "7a8575a1d047e383d0f31f7f5b6f888660505b74",
       "title": "Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number",
@@ -14120,6 +14147,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-18 — My Time Capsule The Dig - Ep. 31 - With Milo Edwards (Mock the Week & The News Quiz writer, Trashfuture) — speakers: Milo Edwards
 - 2026-12-14 — Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number — speakers: Johnny Ball TV, Johnny Ball
 - 2026-12-11 — My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show) — speakers: Pierre Novellie
 - 2026-12-07 — Ep. 617 - Taj Atwal - BAFTA nominated actress from Line of Duty, Hullraisers and Sweetpea
