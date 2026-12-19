@@ -2,10 +2,10 @@
 
 - slug: `all-killa-no-filla`
 - source: `https://allkillanofilla.libsyn.com/rss`
-- fetched_at: `2026-12-18T21:58:21+00:00`
-- checked_at: `2026-12-18T21:58:21+00:00`
-- etag: `"b6284d143e7e72ca050f7d2cddf98241"`
-- last_modified: `Fri, 18 Dec 2026 20:39:32 GMT`
+- fetched_at: `2026-12-19T12:01:19+00:00`
+- checked_at: `2026-12-19T12:01:19+00:00`
+- etag: `"bc118461af0b52b353606cfdfa459dbc"`
+- last_modified: `Sat, 19 Dec 2026 08:27:42 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://allkillanofilla.podomatic.com",
   "description": "Join comedians Rachel Fairburn and Kiri Pritchard - McLean as they explore a shared passion, serial killers. Each episode the pair will talk all things murder and macabre and have a right laugh doing it.",
   "image_url": "https://static.libsyn.com/p/assets/f/7/f/0/f7f0f9cb9da4b5bb16c3140a3186d450/All_Killa_logo_copy.png",
-  "fetched_at": "2026-12-18T21:58:21+00:00",
+  "fetched_at": "2026-12-19T12:01:19+00:00",
   "owners": [
     "Kiri Pritchard-McLean",
     "Rachel Fairburn"
@@ -1247,8 +1247,8 @@
       "image_url": "https://static.libsyn.com/p/assets/3/4/b/3/34b3b6a2fe3a73bd40be95ea3302a6a1/All_Killa_thumbnail.jpg",
       "enclosure_url": "https://traffic.libsyn.com/secure/allkillanofilla/All_Killa_No_Filla_-_Episode_101_-_Part_1_-_QA.mp3?dest-id=459476",
       "enclosure_type": "audio/mpeg",
-      "enclosure_length": "24203456",
-      "itunes_duration": "39:16",
+      "enclosure_length": "21383145",
+      "itunes_duration": "34:33",
       "speakers": [
         "Rachel Fairburn",
         "Kiri Pritchard-McLean"
