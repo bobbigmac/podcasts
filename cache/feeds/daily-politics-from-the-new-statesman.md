@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-18T21:58:21+00:00`
-- checked_at: `2026-12-18T21:58:21+00:00`
-- etag: `"djEuMi4wOjE3OTc2MjQzNjg5MzA="`
+- fetched_at: `2026-12-19T21:16:03+00:00`
+- checked_at: `2026-12-19T21:16:03+00:00`
+- etag: `"djEuMi4wOjE3OTc2OTk2Mzk1MzI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-18T21:58:21+00:00",
+  "fetched_at": "2026-12-19T21:16:03+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,29 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "852cf6f62364a90985ca9976734a6dc504a0f476",
+      "title": "The year Nigel Farage lost his touch",
+      "published_at": "2026-12-19T17:00:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/the-year-nigel-farage-lost-his-touch",
+      "description": "Reform’s many, many scandals, Catherine West’s attempt to remove Keir Starmer and Britain’s worst Christmas trees. Anoosh Chakelian is joined by Will Dunn for a special round up of 2026. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797417565895-0f33ec31-aea9-404d-9969-c0f01739364b.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b22696e178db70267715b06/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "45461481",
+      "itunes_duration": "23:34",
+      "speakers": [
+        "Catherine West",
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "year",
+        "nigel",
+        "farage",
+        "touch"
+      ]
+    },
     {
       "key": "1b21b9bd2c27d267a17c451fd72f3babef2b21a8",
       "title": "Andy Burnham's Ten-Year Plan",
@@ -33307,6 +33330,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-19 — The year Nigel Farage lost his touch — speakers: Catherine West, Anoosh Chakelian, Oli Dugmore
 - 2026-12-17 — Andy Burnham's Ten-Year Plan — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
 - 2026-12-15 — Burnham's China reset — speakers: Andy Burnham, Xi Jinping, Anoosh Chakelian, Oli Dugmore
 - 2026-12-12 — Rishi Sunak wants your boss to spend more on AI — speakers: Will Dunn, Anoosh Chakelian, Oli Dugmore
