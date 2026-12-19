@@ -2,10 +2,10 @@
 
 - slug: `page-94-the-private-eye-podcast`
 - source: `https://audioboom.com/channels/5112392.rss`
-- fetched_at: `2026-12-08T18:20:42+00:00`
-- checked_at: `2026-12-08T18:20:42+00:00`
-- etag: `W/"dfef130a5272105ebd66db3b7717cac0"`
-- last_modified: `Tue, 08 Dec 2026 16:43:23 GMT`
+- fetched_at: `2026-12-19T17:01:54+00:00`
+- checked_at: `2026-12-19T17:01:54+00:00`
+- etag: `W/"958113fb8180fe2cd054ac24bbf671cd"`
+- last_modified: `Wed, 09 Dec 2026 11:16:25 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.private-eye.co.uk",
   "description": "Ian Hislop and Private Eye magazine venture into the world of audio with Page 94, hosted by Andrew Hunter Murray. Available from Private Eye at www.private-eye.co.uk as well as on Apple, YouTube, Spotify, Amazon and many other audio platforms.",
   "image_url": "https://audioboom.com/i/43072560.png",
-  "fetched_at": "2026-12-08T18:20:42+00:00",
+  "fetched_at": "2026-12-19T17:01:54+00:00",
   "owners": [
     "Andrew Hunter Murray",
     "Ian Hislop"
