@@ -40686,6 +40686,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:b668206d8929",
+        "feed_title": "Taskmaster The Podcast",
+        "source_rss_url": "https://feeds.captivate.fm/taskmaster-the-podcast",
+        "dedupe_key": "513e306f41094c2656027d6da8382de17588844d",
+        "episode_key": "513e306f41094c2656027d6da8382de17588844d",
+        "title": "Taskmaster the Podcast *Best of Series 22* Part One",
+        "published_at": "2026-11-19T21:30:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Series 22 of Taskmaster is over. Sad trombone.\nIt’s been another brilliant series, and Ed’s had some hilarious caravan conversations with some of your favourite contestants along the way. Here’s Part One of Taskmaster Best Bits, featuring Reece Shearsmith, Chloe Petts, Lou Sanders, Isy Suttie and Richard Ayoade.\nExpect",
+        "audio_url": "https://episodes.captivate.fm/episode/9377dcc7-8fa5-4885-9e56-f2ee4c2fc997.mp3?aw_0_1st.showid=0fabcf2a-33fb-4368-8a52-38fcfe82c2ad&aw_0_1st.episodeid=9377dcc7-8fa5-4885-9e56-f2ee4c2fc997",
+        "link_url": "https://podcasts.apple.com/gb/podcast/taskmaster-the-podcast-best-of-series-22-part-one/id1535040312?i=1000803004460&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Richard Ayoade"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:72a05d4f5513",
         "feed_title": "Daily News Quiz UK",
         "source_rss_url": "https://media.dailynewsquiz.win/uk/feed.xml",
