@@ -2,9 +2,9 @@
 
 - slug: `what-did-you-do-yesterday-with-max-rushden-david-odoherty`
 - source: `https://feeds.megaphone.fm/GLT5518536193`
-- fetched_at: `2026-12-16T17:13:05+00:00`
-- checked_at: `2026-12-16T17:13:05+00:00`
-- etag: `"djEuMi4wOjE3OTc0MjE2NDQwODY="`
+- fetched_at: `2026-12-20T04:57:37+00:00`
+- checked_at: `2026-12-20T04:57:37+00:00`
+- etag: `"djEuMi4wOjE3OTc3MzkyNDAxNjA="`
 - last_modified: `Wed, 10 Jun 2026 09:22:33 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://feeds.acast.com/public/shows/what-did-you-do-yesterday",
   "description": "A podcast where people tell us what they did yesterday.... Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/show-cover.jpg",
-  "fetched_at": "2026-12-16T17:13:05+00:00",
+  "fetched_at": "2026-12-20T04:57:37+00:00",
   "owners": [
     "Max Rushden",
     "David O'Doherty"
@@ -28,6 +28,27 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "36b7a23e1ac7769f69ee5235b9ac209263ecd7f2",
+      "title": "S6 EP15: Cormac Sinnott",
+      "published_at": "2026-12-20T04:00:00+00:00",
+      "link": "https://shows.acast.com/what-did-you-do-yesterday/episodes/s6-ep15-cormac-sinnott",
+      "description": "Joining us on this episode of '⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠What did you do yesterday?⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠' is the comedian and Winner of the 2026 BBC New Comedy Award - Corman Sinnott. We asked Cormac what he did yesterday? He told us. That's it... enjoy! Are you 'IN IT FOR LIFE'? Sign up HERE if you are. You'll get early access to the episodes every week. An exclusive bonus episode each week! Pre-sale access to any WDYDY live shows. A tea-towel designed by legendary cartoonist David Squires. Join the yesterday revolution... https://yesterdaypod.supportingcast.fm/ Get in touch with the show: EMAIL: WHATDIDYOUDOYESTERDAYPOD@GMAIL.COM Follow us on Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@yesterdaypod⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ A 'Keep It Light Media' Production Sales and general enquiries: HELLO@KEEPITLIGHTMEDIA.COM Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/show-cover.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a2be260126ad95c2367834c/e/6b26723fc12752d94a28eba2/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "161660489",
+      "itunes_duration": "1:07:14",
+      "speakers": [
+        "Cormac Sinnott",
+        "Max Rushden",
+        "David O'Doherty"
+      ],
+      "topics": [
+        "cormac",
+        "sinnott"
+      ]
+    },
     {
       "key": "f9e56e76300d4471d8fa85efae1588249392986e",
       "title": "WDWDY #100.1: How long do flies live for? (David's Yesterday)",
@@ -4646,6 +4667,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-20 — S6 EP15: Cormac Sinnott — speakers: Cormac Sinnott, Max Rushden, David O'Doherty
 - 2026-12-16 — WDWDY #100.1: How long do flies live for? (David's Yesterday) — speakers: Max Rushden, David O'Doherty
 - 2026-12-13 — S6 EP14: Nick Helm — speakers: Nick Helm, Max Rushden, David O'Doherty
 - 2026-12-09 — WDWDY #99.1: The Definitive Human (Max's Yesterday) — speakers: Max Rushden, David O'Doherty
