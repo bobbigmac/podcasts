@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-19T21:16:03+00:00`
-- checked_at: `2026-12-19T21:16:03+00:00`
-- etag: `W/"6ecd1-awg2Z3auoAQxpmARQnPakzJZ+bM"`
+- fetched_at: `2026-12-20T12:11:11+00:00`
+- checked_at: `2026-12-20T12:11:11+00:00`
+- etag: `W/"6ecb8-U1v4ojkk8070MtyFIdY9NRCmw+0"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-19T21:16:03+00:00",
+  "fetched_at": "2026-12-20T12:11:11+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -463,24 +463,21 @@
       ]
     },
     {
-      "key": "c823188367e8e35af2f104f6d86e480f96cdd659",
-      "title": "13 Adam and Joe - XFM - 2004.11.13 (Adam Buxton & Joe Cornish)",
-      "published_at": "2026-11-22T06:30:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/13-Adam-and-Joe---XFM---2004-11-13-Adam-Buxton--Joe-Cornish-e3so2m9",
-      "description": "more adam and joe adam buxton joe cornish",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795195709742-714605069b7a9.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO9167265554.mp3",
+      "key": "70c9b1ec289a6406bb3eaba0850e96fe5728664e",
+      "title": "12 Adam and Joe - XFM - 2004.11.06",
+      "published_at": "2026-11-21T06:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/12-Adam-and-Joe---XFM---2004-11-06-e3so23n",
+      "description": "more adam and joe",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795187561477-1d6111bf4c43e.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO9732275573.mp3",
       "enclosure_type": "audio/mpeg",
-      "enclosure_length": "51079520",
-      "itunes_duration": "00:52:38",
+      "enclosure_length": "50443133",
+      "itunes_duration": "00:51:59",
       "speakers": [
-        "Joe Xfm",
-        "Joe Cornish"
+        "Joe Xfm"
       ],
       "topics": [
-        "adam",
-        "buxton",
-        "cornish"
+        "adam"
       ]
     },
     {
@@ -6778,7 +6775,7 @@
 - 2026-11-23 — 16 Adam and Joe - XFM - 2004.12.18 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-23 — 15 Adam and Joe - XFM - 2004.12.11 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, joe cornish
 - 2026-11-23 — 14 Adam and Joe - XFM - 2004.11.20 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, joe cornish
-- 2026-11-22 — 13 Adam and Joe - XFM - 2004.11.13 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
+- 2026-11-21 — 12 Adam and Joe - XFM - 2004.11.06 — speakers: Joe Xfm
 - 2026-11-20 — 11 Adam and Joe - XFM - 2004.10.30 — speakers: Joe Xfm
 - 2026-11-19 — 10 Adam and Joe - XFM - 2004.10.23 — speakers: Joe Xfm
 - 2026-11-19 — 8 - Adam & Joe - XFM - 2004.05.15 — speakers: Adam Buxton, Joe Cornish

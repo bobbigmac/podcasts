@@ -2,8 +2,8 @@
 
 - slug: `the-ellie-taylor-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/`
-- fetched_at: `2026-12-20T04:57:37+00:00`
-- checked_at: `2026-12-20T04:57:37+00:00`
+- fetched_at: `2026-12-20T12:11:11+00:00`
+- checked_at: `2026-12-20T12:11:11+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-ellie-taylor-show/",
   "image_url": "",
-  "fetched_at": "2026-12-20T04:57:37+00:00",
+  "fetched_at": "2026-12-20T12:11:11+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "e2f2dcfabdf63ea88d2147acebcd22a6ae33a2a3",
+      "guid": "376ce101-c43e-4eb2-aa96-9fd4e664602a",
+      "title": "The Ellie Taylor Show (20th December)",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-ellie-taylor-show-20th-december/",
+      "description": "Where there's an Essex twang, there's hot gossip.",
+      "image_url": "https://mm.aiircdn.com/177/695686.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1797753675-the_ellie_taylor_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=376ce101-c43e-4eb2-aa96-9fd4e664602a&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "8d757ce14474c805a4ba17372ca5b39e7d7d623c",
       "guid": "2419cbf7-0b3e-4692-bce8-29063e6b835d",
@@ -1812,6 +1825,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-20 — The Ellie Taylor Show (20th December)
 - 2026-12-13 — The Ellie Taylor Show (13th December)
 - 2026-12-06 — The Ellie Taylor Show (6th December)
 - 2026-11-29 — The Ellie Taylor Show (29th November)
