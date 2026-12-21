@@ -19776,6 +19776,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:1eac8536e49a",
+        "feed_title": "Walking The Dog with Emily Dean",
+        "source_rss_url": "https://feeds.acast.com/public/shows/65fd941cc33959001681e12e",
+        "dedupe_key": "b2d43ac6da6a6910b84af8090168b08f90e38db8",
+        "episode_key": "b2d43ac6da6a6910b84af8090168b08f90e38db8",
+        "title": "Tom Basden (Part Two)",
+        "published_at": "2025-05-21T23:05:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "﻿We’re back on Hampstead Heath with the brilliant actor, writer and comedian Tom Basden! \nIn this part of our chat, Tom tells us all about his new film - The Ballad of Wallis Island - which follows how old tensions resurface when former bandmates who were former lovers reunite for a private show at the island home of a",
+        "audio_url": "https://sphinx.acast.com/p/open/s/65fd941cc33959001681e12e/e/6823532d68999864d6ac31e4/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/tom-basden-part-two/id1220510307?i=1000709343279&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Tim Key"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:e98148c65d8c",
         "feed_title": "Off Menu with Ed Gamble and James Acaster",
         "source_rss_url": "https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4",

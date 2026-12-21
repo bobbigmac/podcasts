@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-21T05:37:26+00:00`
-- checked_at: `2026-12-21T05:37:26+00:00`
-- etag: `"c5ce9f2da5d3c3e79ff0e460b6dacb35"`
-- last_modified: `Tue, 15 Dec 2026 05:00:06 GMT`
+- fetched_at: `2026-12-21T15:14:19+00:00`
+- checked_at: `2026-12-21T15:14:19+00:00`
+- etag: `"f66c55051121e742ec137a6be132af00"`
+- last_modified: `Mon, 21 Dec 2026 06:00:09 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-21T05:37:26+00:00",
+  "fetched_at": "2026-12-21T15:14:19+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "2179a7e1cc46504f330725ba921843fcee84b53b",
+      "title": "Grace Campbell: Neurotic Nepo",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0ptz7wq",
+      "description": "For as long as she can remember, Grace Campbell has been told that she doesn't suit her name. But being graceful is no fun anyway. Growing up in a world of privilege and politics (her dad is Alistair Campbell) she had a lot to feel confident about. But she was also a record-breaker when it came to feeling neurotic. A stand-up special that’s basically a night out with your craziest friend who’s had too many glasses of wine. Written and performed by Grace Campbell Produced by Laura Grimshaw Executive Producer: Jon Holmes Live Sound: David Thomas An unusual production for BBC Radio 4",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0ptynl7.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27168000",
+      "itunes_duration": "1698",
+      "speakers": [
+        "Grace Campbell"
+      ],
+      "topics": [
+        "grace",
+        "campbell",
+        "neurotic",
+        "nepo"
+      ]
+    },
     {
       "key": "8b00382bd5107a77ae7e53a55ff23a7804d50807",
       "title": "One Person Found This Helpful",
@@ -1013,6 +1034,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Grace Campbell: Neurotic Nepo — speakers: Grace Campbell
 - 2026-12-14 — One Person Found This Helpful — speakers: Frank Skinner, Christopher Macarthur-Boyd, Jo Caulfield, Garrett Millerick, Lucy Porter
 - 2026-12-07 — Not My Problem
 - 2026-11-30 — BBC New Comedy Awards Grand Final

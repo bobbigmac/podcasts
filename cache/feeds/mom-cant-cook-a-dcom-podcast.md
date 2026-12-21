@@ -2,9 +2,9 @@
 
 - slug: `mom-cant-cook-a-dcom-podcast`
 - source: `https://rss.art19.com/mom-cant-cook`
-- fetched_at: `2026-12-07T13:19:45+00:00`
-- checked_at: `2026-12-07T13:19:45+00:00`
-- last_modified: `Mon, 07 Dec 2026 07:30:00 GMT`
+- fetched_at: `2026-12-21T15:14:19+00:00`
+- checked_at: `2026-12-21T15:14:19+00:00`
+- last_modified: `Mon, 21 Dec 2026 07:30:01 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://art19.com/shows/mom-cant-cook",
   "description": "Join Luke Westaway and Andy Farrant as they talk about cinema's greatest achievement: Disney Channel Original Movies. From X-TREME rollerblading, to Mermen, to homicidal smart homes, there's something for everyone in these brilliant, baffling films. Also, usually the mom character in the film is unable to cook, and this is considered richly comic. Hence the name.",
   "image_url": "https://content.production.cdn.art19.com/images/e4/ca/b6/4f/e4cab64f-78eb-431e-8f1e-0c2c8f6957dd/c3fac786ea2d92dde669c2e1995998695c29a0cb0464f61ec027c556b7f826aaae0bfb64b6db249d634733f2761628f2baecbcf78a1542a4466ae663a73dfc7d.jpeg",
-  "fetched_at": "2026-12-07T13:19:45+00:00",
+  "fetched_at": "2026-12-21T15:14:19+00:00",
   "owners": [
     "Luke Westaway",
     "Andy Farrant"
@@ -27,6 +27,31 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "b1bf15e11c53659c2a9bfd27b150feaf023c7a5d",
+      "title": "Holiday Ever After: A Disney World Wish Come True",
+      "published_at": "2026-12-21T07:30:00+00:00",
+      "link": null,
+      "description": "Disney World is a magical place where you can buy an eight dollar churro and eat it on the Carousel of Progress. But could it also be the perfect backdrop... for love? Phillip and Lindsey are two busy single professionals who go on a first date that turns into a disaster when it turns out that he's the sort of dickhead who plans a day at a theme park so as to not spend the entire day in lines, and she's the sort of down-home salt of the earth Real American who will happily queue for 55 minutes to go on the Jungle Cruise. But when a quirk of the Walt Disney World ™ booking system puts them in adjoining $8,000 a night bungalows at Disney's Polynesian Village Resort ™, the Luminous: The Symphony of Us ™ fireworks at EPCOT ™ aren't the only sparks that are flying, and soon their relationship begins to gather more momentum than Expedition Everest - Legend of the Forbidden Mountain ™ at Disney's Animal Kingdom Theme Park ™. Sorry about that sentence, but believe me, the dialogue in this film is much, much worse. If you crave bonus episodes of Mom Can't Cook!, monthly livestream watchalongs, a shoutout at the end of the show, or now, the chance to propose a movie for us to watch, remember to check out our Patreon at Patreon.com/extrahelpings . If you've watched Holiday Ever After: A Disney World Wish Come True and have your own thoughts, please email us at momcantcookpod@gmail.com for a chance to have your comments read out on the show. Next time on Mom Can't Cook! we'll be watching our first 2027 audience wildcard pick: 1994's The Pagemaster! See you then! This episode is sponsored by Incogni! Use code MOMCANTCOOK at the link below and get 60% off annual plans: https://incogni.com/momcantcook . This episode is also sponsored by Insert Coin Clothing! Visit insertcoinclothing.com and use code HERESMYNUMBERJUSTCALLMELACEY for 10% off online orders. Codes are not applicable on charity items, bundles, gift cards, postage and some products at launch. Codes cannot be combined with other deals or promotions and are valid until the end of June 2027. Contact Multitude for Advertising Inquiries: multitude.productions/ads Check out the official Mom Can't Cook! store for sweet merch and check out Mom Can't Cook! Extra Helpings for bonus episodes, ad free episodes, monthly watchalongs and more! See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info .",
+      "image_url": "https://content.production.cdn.art19.com/images/e4/ca/b6/4f/e4cab64f-78eb-431e-8f1e-0c2c8f6957dd/c3fac786ea2d92dde669c2e1995998695c29a0cb0464f61ec027c556b7f826aaae0bfb64b6db249d634733f2761628f2baecbcf78a1542a4466ae663a73dfc7d.jpeg",
+      "enclosure_url": "https://pscrb.fm/rss/p/mgln.ai/e/35/clrtpod.com/m/tracking.swap.fm/track/IVPmvUWSCISCVAzWNnnJ/rss.art19.com/episodes/3bc66a7a-c445-4bf7-bc33-2d9521357825.mp3?rss_browser=BAhJIhlzdGF0aWMtcG9kY2FzdC1pbmRleAY6BkVU--2656328431f62129a198f06ee2107dc20a8ea57e",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "172156133",
+      "itunes_duration": "02:59:19",
+      "speakers": [
+        "Holiday Ever After",
+        "Disney World Wish Come",
+        "True Disney World",
+        "Luke Westaway",
+        "Andy Farrant"
+      ],
+      "topics": [
+        "holiday",
+        "disney",
+        "world",
+        "wish"
+      ]
+    },
     {
       "key": "9863e2482b32ddd087602a22540f8a6bbeaf84a6",
       "title": "Haul Out the Holly: Lit Up",
@@ -2433,6 +2458,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Holiday Ever After: A Disney World Wish Come True — speakers: Holiday Ever After, Disney World Wish Come, True Disney World, Luke Westaway, Andy Farrant
 - 2026-12-07 — Haul Out the Holly: Lit Up — speakers: Haul Out, Lit Up Quick, Luke Westaway, Andy Farrant
 - 2026-11-23 — The Lizzie McGuire Movie — speakers: Luke Westaway, Andy Farrant
 - 2026-11-09 — Return to Halloweentown — speakers: Luke Westaway, Andy Farrant
