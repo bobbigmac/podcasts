@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-12-17T00:03:19+00:00`
-- checked_at: `2026-12-17T00:03:19+00:00`
-- last_modified: `Thu, 17 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- last_modified: `Mon, 21 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T00:03:19+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -27,12 +27,37 @@
   ],
   "episodes": [
     {
+      "key": "0e96a11577d001181128e8d4989a8505966e6aee",
+      "title": "Paddy Pimblett On Mental Health, Beef With Topuria & Being A Dad",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "link": null,
+      "description": "What made Paddy The Baddy genuinely hate Ilia Topuria? In this episode of The Romesh Ranganathan Show, Romesh is joined by UFC star Paddy \"The Baddy\" Pimblett. He shares his secret to making weight after becoming 'fat & happy', fight-night moments & the impact Conor McGregor has had on MMA. Paddy exposes the genuine beef with Topuria and what he plans to do after retiring from the ring... They open up about their battles with mental health, how becoming a dad changes you and the impact of opening up on tougher topics. They talk about the incredible work The Baddy Foundation does too. To close they spend far too long debating vegetables, biscuits & soft drinks. A Ranga Bee Production. Chapters: 00:00 Intro 02:20 Paddy on Being Fat & Happy 07:40 Cutting Weight & Getting Fight Ready 11:03 UFC Culture 12:30 Acting Aspirations 14:45 MMA Rules 19:35 Justin Gaethje Fight 21:08 Connor McGregor's Impact on MMA 21:52 Starting Out as a Fighter 24:25 Ilia Topuria Hatred 29:03 Fatherhood as a Fighter 34:37 Paddy & Rom's Mental Health Struggles 38:53 The Baddy Foundation 40:00 Misquoted & The Great Veg Debate 49:48 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/6b0334b4-faba-11f1-a16d-bbb224bc8fe6/image/2dc4a76ba85db73bd7169dc2d93cccec.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT6648142541.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3189",
+      "speakers": [
+        "Mental Health",
+        "Ilia Topuria",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "paddy",
+        "pimblett",
+        "mental",
+        "health",
+        "beef",
+        "topuria"
+      ]
+    },
+    {
       "key": "921dfc411b708d684e4c352e798aaf3f29c9ea7b",
       "title": "The Ranganathan Christmas Special",
       "published_at": "2026-12-17T00:00:00+00:00",
       "link": null,
       "description": "Is Shanthi right that banging is the most important thing in life? In this Christmas special of The Romesh Ranganathan Show, Romesh and Shanthi are joined by Dinesh for some quality festive family time. The trio catch up on what they're each doing for Christmas, the list drama resurfaces and brings out the worst in everyone...Romesh ponders reaching back out to his therapist. The Ranganathan Christmas Mailbag game is played, where Rom gets a message from the ghosts of memories past. Meaningful gifts are exchanged too, to mixed reactions and festive fails are revealed. Whatever your Christmas looks like, bring it on with EE. Get mobile, broadband, and TV all on the UK's best networks. A Ranga Bee Production. Chapters: 00:00 Intro 03:04 The M&S mince pie and Christmas snacks 07:26 Supermarket influencers 08:20 Christmas break plans 11:36 Who helped with Shanthi's Christmas list? 16:51 Who's hosting Christmas? 22:43 The Ranganathan Christmas Mailbag 27:39 Christmas presents from the animals 30:56 The tree topper story 33:55 Reggie and Ivy presents 35:52 Uncle Husky 39:54 The King's Speeches 42:32 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/30ccda9c-f8ae-11f1-9ce7-ff828c47a46f/image/4aa037a19d6fcef92240a7dba81f16aa.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/30ccda9c-f8ae-11f1-9ce7-ff828c47a46f/image/6a9a5d1ed19e2911fb7e294bdf70365d.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://traffic.megaphone.fm/GLT8914407243.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -3028,6 +3053,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Paddy Pimblett On Mental Health, Beef With Topuria & Being A Dad — speakers: Mental Health, Ilia Topuria, Romesh Ranganathan
 - 2026-12-17 — The Ranganathan Christmas Special — speakers: Romesh Ranganathan
 - 2026-12-14 — Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum — speakers: Jimmy Carr, Romesh Ranganathan
 - 2026-12-10 — Romesh & Shanthi's Fashion Special: Christmas Nails, Co-ords & Fashion Faux Pas — speakers: Fashion Special, Christmas Nails, Romesh Ranganathan

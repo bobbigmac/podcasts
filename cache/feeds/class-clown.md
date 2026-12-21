@@ -2,9 +2,9 @@
 
 - slug: `class-clown`
 - source: `https://feeds.megaphone.fm/APL3984327377`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- last_modified: `Mon, 14 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- last_modified: `Mon, 21 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds.megaphone.fm/APL3984327377",
   "description": "Part nostalgia trip, part confessional, part masterclass in unconventional success—this is no ordinary interview podcast. In Class Clown, Seann Walsh chats to the boldest rule-breakers in entertainment, uncovering the wild tales of childhood chaos, brushes with disaster, and the personal battles that shaped them. But beneath the mischief lies a powerful thread—how the very traits that caused trouble early on became the unexpected fuel for their biggest achievements. Expect laugh-out-loud memories, raw moments of vulnerability, and the kind of hard-won wisdom you won't hear anywhere else. EXEC PRODUCER: Seann Walsh & Adam Horton PRODUCER/EDITOR: Adam Horton",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/821e4098-92ed-11f0-9e25-6b7ea076d7b7/image/726519b844ec0f15e9de3617e20eb500.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Seann Walsh"
   ],
@@ -26,6 +26,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "3c89f182247f1536ff6f4211141fd3a25a54d00c",
+      "title": "MOST PLAYED: Josh Widdicombe, Part 2",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "link": null,
+      "description": "Brand New Class Clown coming in Jan 2027! Until then deep dive with some of our most popular episodes - This week we throw it back to part 2 of Seann Walsh's sit down with Josh Widdicombe who is, simply put, one of the biggest comedians in the UK - Strictly Come Dancing, The Last Leg and of course, The Parenting Hell podcast with Rob Beckett. Get Class Clown Merch below! https://classclownpodcast.myshopify.com/ Catch Seann Walsh On tour in 2027! https://www.seannwalsh.com/ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/APL5259975069.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3405",
+      "speakers": [
+        "Josh Widdicombe",
+        "Seann Walsh"
+      ],
+      "topics": [
+        "played",
+        "josh",
+        "widdicombe"
+      ]
+    },
     {
       "key": "97f50129978f1041ded8ab865c19425c8cc975d6",
       "title": "MOST PLAYED: Josh Widdicombe",
@@ -2184,6 +2205,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — MOST PLAYED: Josh Widdicombe, Part 2 — speakers: Josh Widdicombe, Seann Walsh
 - 2026-12-14 — MOST PLAYED: Josh Widdicombe — speakers: Josh Widdicombe, Seann Walsh
 - 2026-12-07 — MOST PLAYED: STEWART LEE Part 2 — speakers: Seann Walsh
 - 2026-11-30 — MOST PLAYED: Stewart Lee Part 1 — speakers: Stewart Lee, Seann Walsh

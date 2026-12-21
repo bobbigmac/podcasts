@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-12-20T17:19:38+00:00`
-- checked_at: `2026-12-20T17:19:38+00:00`
-- etag: `"djEuMi4wOjE3OTc3NzY3NzU0OTk="`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"djEuMi4wOjE3OTc4MjYxNTk3OTM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-12-20T17:19:38+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,27 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "951258b00151969b3d747c0b33fee4973d25f182",
+      "title": "654 Avengers: Doomsday & Dune Part Three!",
+      "published_at": "2026-12-21T04:09:19+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/654-avengers-doomsday-dune-part-three",
+      "description": "Dunesday is upon us with the release of both Avengers: Doomsday and Dune: Part 3! Both big movies and both have elicited… powerful reactions from us. We also talk new Star Trek on HBO, an Attack on Titan live-action movie. Halo and Warcraft are returning in movie or TV form. Trailers for The Chronicles of Narnia: The Magician’s Nephew and Lord of the Rings: The Hunt for Gollum and more! Thanks for listening. New bonus movie commentary for GREMLINS out now with James & Maso! Available now on bigsandwich.co and patreon for members then free for everyone later in the week via patreon.com/mrsundaymovies You can now also vote in The Weekly Planet Awards for 2026! Check out the full awards survey here with very prestigious categories: https://forms.gle/Np5ZMiVcJ4wRYszq9 PLEASE be aware time-codes below may shift due to any inserted ads. Maybe skip a few extra minutes for spoiler sections. 00:00 The Start 05:44 New Star Trek HBO Series 11:33 Attack on Titan Movie Details 15:03 Warcraft Series Announced 18:39 Halo Movie Happening 21:21 Narnia: The Magician's Nephew Trailer 24:50 LOTR: The Hunt for Gollum Trailer 31:11 Rogue Trooper Movie Trailer 33:24 Avengers: Doomsday Movie Review 01:06:55 Avengers: Doomsday Spoiler Segment 01:36:42 Dune Part Three Movie Review 01:50:39 Dune Part Three Spoiler Segment 01:57:48 What We Reading, What We Gonna Read 02:05:07 Letters, It's Time For Letters (inc. Doomsday Spoilers) SUBSCRIBE HERE ►► http://goo.gl/pQ39jN James' Twitter ► http://twitter.com/mrsundaymovies Maso's Twitter ► http://twitter.com/wikipediabrown Patreon ► https://patreon.com/mrsundaymovies T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b27e4c63ba1e1e9cdede9f5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "218120181",
+      "itunes_duration": "2:31:28",
+      "speakers": [
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "avenger",
+        "doomsday",
+        "dune"
+      ]
+    },
     {
       "key": "c4f924396a94f1a37cc32f8143a71a296feb1a32",
       "title": "The Avengers 2012 - Caravan Of Garbage",
@@ -23707,6 +23728,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — 654 Avengers: Doomsday & Dune Part Three! — speakers: James Clement, Nick Mason
 - 2026-12-17 — The Avengers 2012 - Caravan Of Garbage — speakers: James Clement, Nick Mason
 - 2026-12-14 — 653 Big Movie Trailers & The Game Awards 2026 — speakers: James Clement, Nick Mason
 - 2026-12-10 — The Avengers - Caravan Of Garbage — speakers: James Clement, Nick Mason

@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"djEuMi4wOjE3OTczOTM0NTkzODc="`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"djEuMi4wOjE3OTc4MjU0NTkyODY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,50 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "1ac0c0350091878faa4a0f02a53f2c4da19ccc26",
+      "title": "Best of RHLSTP 2026 - Part 1",
+      "published_at": "2026-12-21T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 1 - In this thrilling instalment, the real Santa Claus takes time out of his busy pre-Christmas schedule to take you on a journey through his favourite RHLSTP moments of the first sixth of the year, including Richard Osman discussing Celebrity Traitors Series 1 and Mark Simmons on his most stolen joke. SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806611829-2d059871-8c17-4d23-b167-1a9739dda4ec.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285a2e18da88b9f5556709/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26665377",
+      "itunes_duration": "55:33",
+      "speakers": [
+        "Santa Claus",
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
+    {
+      "key": "26222bb2f03b9c52aba12bf302caafe97be466ca",
+      "title": "Rich and Ally's Craven Newsround Compilation - \"Anal Polyps\"",
+      "published_at": "2026-12-20T22:26:15+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "15th December 2026 - Anal Polyps - Rich is back and sitting surprisingly comfortable after being probed over the weekend. Today he and Ally look at the decision to exhume William the Conqueror and the potential problems that will come if we clone old kings and queens. Will Hahayourbuttsmells turn up? Not if we can help it. Support this with a badge - https://gofasterstripe.com/badges Titles by Andy Bobbin Music by Mike Cosgrave Directed by Chris Evans. Any similarity to John Craven’s Newsround is entirely coincidental Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797805295974-a4ff2dbe-6a58-4618-bae7-6a9c7a433976.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b2856064dfb12bd95b157c5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "19111992",
+      "itunes_duration": "19:09",
+      "speakers": [
+        "Craven Newsround Compilation",
+        "Anal Polyps",
+        "Richard Herring"
+      ],
+      "topics": [
+        "ally",
+        "craven",
+        "newsround",
+        "compilation",
+        "anal",
+        "polyps"
+      ]
+    },
     {
       "key": "48b178bc0c9277c3761d5282fbb1086c37d85740",
       "title": "Susan Calman - \"Turned by Jason Statham\"",
@@ -76,7 +120,7 @@
     },
     {
       "key": "13445eebc9e37074bc78819770c772c4f9a834fd",
-      "title": "Rich and Ally's Craven Newsround Compilation - \"Stonehenge \"",
+      "title": "Rich and Ally's Craven Newsround Compilation - \"Stonehenge\"",
       "published_at": "2026-12-12T02:00:00+00:00",
       "link": "https://rhlstp.co.uk",
       "description": "7th December 2026 - Stonehenge - Rich and Ally are here to tell you all about Richard’s Insurance Policy and also the welcome news that you can now marry a Solero in Stonehenge. But where did Stonehenge come from? And why doesn’t it have a roof? You won’t get this on the lame (main) stream media. 8th December 2026 - Doing the William Maxwell - Rich and Ally cover a daring prison escape that could have been foiled if only the guards had watched kids TV a bit more. Plus a welcome prison visit for one of our reporters. 10th December 2026 - Sucking Robotic Sockets - Rich and Ally are here to give you the news that matters - today, the imminent break down of society that we’re largely avoiding talking about because we’d rather try to work out if someone on reality TV is being racist. Are you ready to get down on your knees for your robot overlords? Rich is. If anything he’s looking forward to it. Support this with a badge - https://gofasterstripe.com/badges Titles by Andy Bobbin Music by Mike Cosgrave Directed by Chris Evans. Any similarity to John Craven’s Newsround is entirely coincidental Hosted on Acast. See acast.com/privacy for more information.",
@@ -25081,9 +25125,11 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Best of RHLSTP 2026 - Part 1 — speakers: Santa Claus, Richard Herring
+- 2026-12-20 — Rich and Ally's Craven Newsround Compilation - "Anal Polyps" — speakers: Craven Newsround Compilation, Anal Polyps, Richard Herring
 - 2026-12-16 — Susan Calman - "Turned by Jason Statham" — speakers: Susan Calman, Jason Statham, Jason Statham Rich, Richard Herring
 - 2026-12-14 — Nigel Planer (Retro) - "The Great Vowel Shift" — speakers: Nigel Planer, Richard Herring
-- 2026-12-12 — Rich and Ally's Craven Newsround Compilation - "Stonehenge " — speakers: Craven Newsround Compilation, Insurance Po, Richard Herring
+- 2026-12-12 — Rich and Ally's Craven Newsround Compilation - "Stonehenge" — speakers: Craven Newsround Compilation, Insurance Po, Richard Herring
 - 2026-12-11 — Alexei Sayle on How I've Tried to Change the World - Book Club — speakers: Richard Herring
 - 2026-12-09 — Brian Blessed (Part 2) - "Cats!" — speakers: Brian Blessed, Richard Herring
 - 2026-12-07 — Peter Baynham (Retro) - "Invisible Cereal" — speakers: Peter Baynham, Richard Herring

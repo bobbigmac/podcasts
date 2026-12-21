@@ -2,8 +2,8 @@
 
 - slug: `the-richard-herring-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-richard-herring-show/`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,7 +16,7 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-richard-herring-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-richard-herring-show/",
   "image_url": "",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,19 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "805f77cb6b5a0ffd8be7c74844289e7e12cd9bab",
+      "guid": "6433f706-1550-4059-a54c-197d61ca9bae",
+      "title": "The Richard Herring Show (21st December)",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-richard-herring-show-21st-december/",
+      "description": "Master of British comedy Richard Herring unleashes his ribald humour with off-beat co-host Lou Sanders.",
+      "image_url": "https://mm.aiircdn.com/177/865364.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1797825624-the_richard_herring_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=6433f706-1550-4059-a54c-197d61ca9bae&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "282a118d123e23153870b1b046b28bf31e1743ac",
       "guid": "bf495672-b864-4ec9-b8b2-a0e5a35ba197",
@@ -1620,6 +1633,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — The Richard Herring Show (21st December)
 - 2026-12-14 — The Richard Herring Show (14th December)
 - 2026-12-07 — The Richard Herring Show (7th December)
 - 2026-11-30 — The Richard Herring Show (30th November)

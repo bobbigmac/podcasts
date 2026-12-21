@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-18T00:32:16+00:00`
-- checked_at: `2026-12-18T00:32:16+00:00`
-- etag: `"djEuMi4wOjE3OTc1NTIxNjA0Mzg="`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"djEuMi4wOjE3OTc4MTEzNTkzMTQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-18T00:32:16+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,11 +26,32 @@
   ],
   "episodes": [
     {
+      "key": "9b588e0b7ae402574b7c8e89a7dcc53b291b4792",
+      "title": "Ep. 619 - Liv Andrusier - Olivier-nominated actress starring in Call the Midwife: Sisters in Arms",
+      "published_at": "2026-12-21T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/ep-619-liv-andrusier-olivier-nominated-actress-starring-in-c",
+      "description": "Olivier-nominated actress and singer Liv Andrusier is set for a breakout screen role as midwife Marianne Siegler in the BBC's Call the Midwife: Sisters in Arms, the eagerly awaited wartime prequel from creator Heidi Thomas, alongside Lizzie Back, Ellie McKay and Julie Hesmondhalgh. Set in 1939, as the blackout and the Blitz take hold, the three-part Christmas special begins on BBC One and BBC iPlayer on Christmas Day ( watch the trailer ). On stage, Liv earned an Olivier Award nomination for her performance in Fiddler on the Roof at Regent's Park Open Air Theatre, and this autumn she starred as Bertrande in Boublil and Schönberg's reimagined Martin Guerre at The Old Vic. Her other theatre credits include Ride at Curve Leicester and Little Women at Park Theatre, and on screen she appeared in the hit 2012 film adaptation of Les Misérables. This festive season you can also see her as Anne Egerman in Stephen Sondheim's A Little Night Music at Manchester's Royal Exchange Theatre, alongside Michelle Gomez and Michael D. Xavier, running until 30 January 2027 . Liv Andrusier is our guest in episode 619 of My Time Capsule and chats to Michael Fenton Stevens about the five things she'd like to put in a time capsule; four she'd like to preserve and one she'd like to bury and never have to think about again . Tickets for A Little Night Music at the Royal Exchange Theatre are available here - https://www.royalexchange.co.uk/event/a-little-night-music/ . Follow Liv Andrusier on Instagram: @liv.andrusier . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b255ce6c9a631d565ef4b90/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "58165206",
+      "itunes_duration": "48:28",
+      "speakers": [
+        "Liv Andrusier"
+      ],
+      "topics": [
+        "andrusier",
+        "actress",
+        "midwife",
+        "sister"
+      ]
+    },
+    {
       "key": "d4745de8b5d0a16e07cfe7ec8de62d512a1d5473",
       "title": "My Time Capsule The Dig - Ep. 31 - With Milo Edwards (Mock the Week & The News Quiz writer, Trashfuture)",
       "published_at": "2026-12-18T00:02:00+00:00",
       "link": "https://shows.acast.com/mytimecapsule/episodes/my-time-capsule-the-dig-ep-31-with-milo-edwards-mock-the-wee",
-      "description": "Milo Edwards was our guest in episode 396 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Milo is a comedian and podcaster (Trashfuture, Glue Factory, Frank Skinner's Frank Off The Radio) who has written for Mock the Week, The News Quiz, Late Night Mash and Breaking the News, and appeared on BBC Radio 4's The Naked Week. His acclaimed latest stand-up hour, Catamaran, is about love, death and discovering his parents' old love letters. Also, Mike and his producer and son John discuss the Johnny Ball episode and interact with listeners via email and voice memos . Tickets for Milo's show Catamaran at London's Soho Theatre (8th - 13th February 2027) are available here - https://sohotheatre.com/events/milo-edwards-catamaran . For everything Milo Edwards, visit - https://www.miloedwards.co.uk . Listen to Milo Edwards' original episode - https://mytimecapsulepodcast.com/episodes?q=396 . Follow Milo Edwards on Instagram: @milo_edwards . Get involved! Send The Dig an email or voice memo via https://mytimecapsulepodcast.com/dig . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "description": "Milo Edwards was our guest in episode 396 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Milo is a comedian and podcaster (Trashfuture, Glue Factory, Frank Skinner's Frank Off The Radio) who has written for Mock the Week, The News Quiz, Late Night Mash and Breaking the News, and appeared on BBC Radio 4's The Naked Week. His acclaimed latest stand-up hour, Catamaran, is about love, death and discovering his parents' old love letters. Also, Mike and his producer and son John discuss the Johnny Ball episode and interact with listeners via email and voice memos . Tickets for Milo's show Catamaran at London's Soho Theatre (8th - 13th February 2027) are available here - https://sohotheatre.com/events/milo-edwards-catamaran . For everything Milo Edwards, visit - https://www.miloedwards.co.uk . Listen to Milo Edwards' original episode - https://mytimecapsulepodcast.com/episodes?q=396 . Follow Milo Edwards on Instagram: @milo_edwards . Listen to Follow the Star By Paul Wareing, here - https://youtu.be/esJxHW75onc?si=bdF4JYmYQR6bN6ej . Get involved! Send The Dig an email or voice memo via https://mytimecapsulepodcast.com/dig . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1797523500160-3bef03a1-e69e-476b-b93c-abd3e7a81b63.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b2409274be2a2a0e0e4bcbe/media.mp3",
       "enclosure_type": "audio/mpeg",
@@ -14147,6 +14168,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Ep. 619 - Liv Andrusier - Olivier-nominated actress starring in Call the Midwife: Sisters in Arms — speakers: Liv Andrusier
 - 2026-12-18 — My Time Capsule The Dig - Ep. 31 - With Milo Edwards (Mock the Week & The News Quiz writer, Trashfuture) — speakers: Milo Edwards
 - 2026-12-14 — Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number — speakers: Johnny Ball TV, Johnny Ball
 - 2026-12-11 — My Time Capsule The Dig - Ep. 30 - With Pierre Novellie (Live at the Apollo, Spitting Image writer & The Frank Skinner Show) — speakers: Pierre Novellie

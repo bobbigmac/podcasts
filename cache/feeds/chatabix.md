@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-20T12:11:11+00:00`
-- checked_at: `2026-12-20T12:11:11+00:00`
-- etag: `"djEuMi4wOjE3OTc3NjAwNTI5ODk="`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"djEuMi4wOjE3OTc4MjIwMzk3MDA="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-20T12:11:11+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,31 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "717f5aca20551b5cf5462c1ab8da964503d4e3a4",
+      "title": "S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes",
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-942-vault-mondays-guest-former-red-arrow-pilot-dan-lo",
+      "description": "This week’s archive show is a guest episode classic - where Former Red Arrow pilot Dan Lowes joined David and Joe to blow their minds about what it's like to fly a VERY fast plane. First posted on 15th November 2022 FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b24f8ce0651d777dbaf356d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "67505423",
+      "itunes_duration": "1:10:19",
+      "speakers": [
+        "Dan Lowes",
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "vault",
+        "mondays",
+        "guest",
+        "arrow",
+        "pilot",
+        "lowes"
+      ]
+    },
     {
       "key": "9693e48ea14a23aae1f05ec1481cf7332e31672e",
       "title": "S17 Ep 946 Listener’s Mailbag - A Take That Tale and the return of One In A Million",
@@ -17245,6 +17270,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes — speakers: Dan Lowes, Joe Wilkinson, David Earl
 - 2026-12-18 — S17 Ep 946 Listener’s Mailbag - A Take That Tale and the return of One In A Million — speakers: Million Time, Joe Wilkinson, David Earl
 - 2026-12-17 — S17 Ep 945: Speed Awareness Course Quipping — speakers: Joe Wilkinson, David Earl
 - 2026-12-16 — S17 Ep 944: Wi-Fi Trouble and an Emergency Briefing — speakers: Joe Wilkinson, David Earl

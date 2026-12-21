@@ -2,10 +2,10 @@
 
 - slug: `xbox-in-ten-an-xbox-podcast`
 - source: `https://rss.pdrl.fm/4538c2/feeds.libsyn.com/171749/rss/?redirect=false`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"f9ad7029e01a47c12e7f5daec44d7df4"`
-- last_modified: `Mon, 14 Dec 2026 05:13:34 GMT`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"65cc74419dbe2da1223dd9b7ea8b2b77"`
+- last_modified: `Mon, 21 Dec 2026 05:13:48 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://xboxinten.com/",
   "description": "The Xbox In Ten Podcast is your weekly source of Xbox gaming news covered in around 10 minutes. Every Monday, this Xbox podcast covers new game releases, the previous week's Xbox gaming news and we all learn an Xbox related fun fact together.",
   "image_url": "https://static.libsyn.com/p/assets/9/0/3/d/903d3de3a0a357f0/Xbox_in_10_Podcast_-_Design_Project_-_Modfied_2.jpg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [
     "Brandon Rosa"
   ],
@@ -27,6 +27,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "4298e1ab76c3b716ab8c387e021149060fca4106",
+      "title": "Classic Halo Lead to Help Build Activision's New Halo - (Xbox In Ten: An Xbox Podcast - Ep. 395)",
+      "published_at": "2026-12-21T05:05:00+00:00",
+      "link": "https://xboxinten.libsyn.com/classic-halo-lead-to-help-build-activisions-new-halo-xbox-in-ten-an-xbox-podcast-ep-395",
+      "description": "Week of: 12-14-2026 Xbox Gaming News, Releases, and A Fun Fact",
+      "image_url": "https://static.libsyn.com/p/assets/b/0/6/2/b062d746b85397fbe55e3c100dce7605/395.png",
+      "enclosure_url": "https://traffic.libsyn.com/secure/xboxinten/395.mp3?dest-id=1152644",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "14318392",
+      "itunes_duration": "10:23",
+      "speakers": [
+        "Classic Halo Lead",
+        "Brandon Rosa"
+      ],
+      "topics": [
+        "classic",
+        "halo",
+        "lead",
+        "build",
+        "activision",
+        "xbox",
+        "podcast"
+      ]
+    },
     {
       "key": "5152bb5eae5d424c7f0c39d17127df62898f04c8",
       "title": "All Xbox Announcements From The Game Awards 2026 - (Xbox In Ten: An Xbox Podcast - Ep. 394)",
@@ -9956,6 +9981,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Classic Halo Lead to Help Build Activision's New Halo - (Xbox In Ten: An Xbox Podcast - Ep. 395) — speakers: Classic Halo Lead, Brandon Rosa
 - 2026-12-14 — All Xbox Announcements From The Game Awards 2026 - (Xbox In Ten: An Xbox Podcast - Ep. 394) — speakers: Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-12-07 — Activision's New Studio Making The Next Halo Game...Methodical Games - (Xbox In Ten: An Xbox Podcast - Ep. 393) — speakers: Next Halo Game, Methodical Games, Xbox Gaming News, Fun Fact, Brandon Rosa
 - 2026-11-30 — Xbox's Original Plan For Project Helix Details Revealed - (Xbox In Ten: An Xbox Podcast - Ep. 392) — speakers: Helix Details Revealed, Xbox Gaming News, Fun Fact, Brandon Rosa

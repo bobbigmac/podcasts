@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-14T14:00:29+00:00`
-- checked_at: `2026-12-14T14:00:29+00:00`
-- etag: `"d795fe21d4f272f870d72908f043f23c"`
-- last_modified: `Mon, 14 Dec 2026 06:00:22 GMT`
+- fetched_at: `2026-12-21T05:37:26+00:00`
+- checked_at: `2026-12-21T05:37:26+00:00`
+- etag: `"c5ce9f2da5d3c3e79ff0e460b6dacb35"`
+- last_modified: `Tue, 15 Dec 2026 05:00:06 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-14T14:00:29+00:00",
+  "fetched_at": "2026-12-21T05:37:26+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -985,25 +985,6 @@
       ]
     },
     {
-      "key": "b6d4becf4ef4f68e56b25e87404525a93d42abd5",
-      "title": "David Eagle: See No Eagle",
-      "published_at": "2025-12-15T05:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0mn8lms",
-      "description": "Comedian and folk musician David Eagle (of the three time BBC Radio 2 Folk Award Winning group \"The Young'uns\") brings his brand new comedy show to Radio 4. In episode 1 of 'See No Eagle', David's unpacking his childhood, from those memorable moments of his first go at the keyboard, to gracing the stage for the very first time (headlining the Teddy Bears picnic). Written and performed by David Eagle. Editor: David Thomas Production Co-ordinator: Jodie Charman Producer: Rajiv Karia",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0mn8khh.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "14016000",
-      "itunes_duration": "876",
-      "speakers": [
-        "David Eagle"
-      ],
-      "topics": [
-        "david",
-        "eagle"
-      ]
-    },
-    {
       "key": "686f4b61a41fc0f4c64d509d2ad4e447407a0d7b",
       "title": "John Finnemore's Souvenir Programme: 2025 Special",
       "published_at": "2025-09-15T04:00:00+00:00",
@@ -1082,5 +1063,4 @@
 - 2026-01-05 — Best of The News Quiz 2025
 - 2025-12-29 — Time of the Week — speakers: Week Chloe Slack, Anniversary Special
 - 2025-12-22 — I Don’t Do… with Julian Clary — speakers: Julian Clary
-- 2025-12-15 — David Eagle: See No Eagle — speakers: David Eagle
 - 2025-09-15 — John Finnemore's Souvenir Programme: 2025 Special — speakers: John Finnemore
