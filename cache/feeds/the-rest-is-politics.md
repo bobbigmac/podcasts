@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-21T15:14:19+00:00`
-- checked_at: `2026-12-21T15:14:19+00:00`
-- last_modified: `Mon, 21 Dec 2026 15:12:44 GMT`
+- fetched_at: `2026-12-21T22:38:48+00:00`
+- checked_at: `2026-12-21T22:38:48+00:00`
+- last_modified: `Mon, 21 Dec 2026 16:45:22 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-21T15:14:19+00:00",
+  "fetched_at": "2026-12-21T22:38:48+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -31,7 +31,7 @@
       "published_at": "2026-12-19T00:00:00+00:00",
       "link": null,
       "description": "How does Rory reflect on the big safety questions that have dominated debates about AI this year? When did the AI revolution really begin, and what does the history of chess teach us about where it is going? Do we know how to protect human intelligence from conscious, superintelligent AI entities with the potential to transform life as we know it? You can listen to Rory’s series How AI Will Change the World by becoming a TRIP+ member today at therestispolitics.com . Explore the other episodes in this series, as well as all other TRIP+ miniseries, here . Executive Producer: Bella Soames Producer: India Dunkley Assistant Producer: Evie Townend Video Editor: Kieron Leslie Instagram: ⁠@restispolitics⁠ Twitter: ⁠@restispolitics⁠ Email: ⁠therestispolitics@goalhanger.com⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/9190eeb8-fae8-11f1-92e0-afcc3d54b739/image/fde9cc627fd9d1a869923191ba3a81f6.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/9190eeb8-fae8-11f1-92e0-afcc3d54b739/image/b943f9963be7d273593454612d5f2967.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT3252376530.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",

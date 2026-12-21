@@ -2,10 +2,10 @@
 
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"121322-6629c89b8ac0a"`
-- last_modified: `Mon, 14 Dec 2026 18:52:05 GMT`
+- fetched_at: `2026-12-21T22:38:48+00:00`
+- checked_at: `2026-12-21T22:38:48+00:00`
+- etag: `"121c1a-663267658cc1f"`
+- last_modified: `Mon, 21 Dec 2026 15:25:05 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://taskmaster.tv/",
   "description": "Introducing Taskmaster: The People’s Podcast, hosted by Series 15's beloved Jenny Eclair alongside Taskmaster aficionado, Jack Bernhardt. Each week, Jenny and Jack take a deep dive into the world of Taskmaster, talking to behind-the-scenes guests, superfans and some of the most beloved Taskmaster characters. This is the official fan podcast from the producers of the BAFTA-winning comedy show. If you want to share your Taskmaster obsession, whether it's talking about your favourite task, what you loved from the latest episode or that you love to whack on a pair of stilts and cosplay as Greg Davies we're all ears. Leave us a message on the Fanswering Machine by sending a voice note on WhatsApp to 07810 025570 or emailing us at fans@taskmaster.tv. Your time starts... NOW!",
   "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-21T22:38:48+00:00",
   "owners": [
     "Jenny Eclair",
     "Jack Bernhardt"
@@ -28,6 +28,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "b136cbac7e017e7525af1148797e9af2339b5457",
+      "title": "Bumble for a Fumble - TM New Zealand S3, Ep.9",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "link": "https://taskmaster.tv/",
+      "description": "Well alright! It's back to New Zealand we go to see how the cast of series 3 fairs in their penultimate episode. There's some good goose acting, misuse of wetness, bodies to hide, and dramatically underscored suga boogas. Plus, Jenny may not have understood Paul’s Guardian of the Galaxy reference but she was at least with him on the croc front. Why not join Jenny and Jack for the fun? Next week we'll be joined by Clarenz and Jenny from the UK production team to clear up a lot of nonsensical questions around series 21 and 22. Send all your taskmaster thoughts to fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/78440f2e-6ee7-41bb-9b3f-6f6cb84dabea.mp3?aw_0_1st.showid=7e4e8d69-05dc-45a1-9d1b-7673e4f3b90e&aw_0_1st.episodeid=78440f2e-6ee7-41bb-9b3f-6f6cb84dabea",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "61558772",
+      "itunes_duration": "01:04:07",
+      "speakers": [
+        "New Zealand",
+        "Jenny Eclair",
+        "Jack Bernhardt"
+      ],
+      "topics": [
+        "fumble",
+        "zealand"
+      ]
+    },
     {
       "key": "659444242e014ce8094f95fe6513ec8bf185e4cc",
       "title": "Deconsecrated Churches - S12, Ep.3",
@@ -5156,6 +5177,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Bumble for a Fumble - TM New Zealand S3, Ep.9 — speakers: New Zealand, Jenny Eclair, Jack Bernhardt
 - 2026-12-14 — Deconsecrated Churches - S12, Ep.3 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-12-07 — I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2 — speakers: Dai Henwood, Taskmaster New Zealand, Jenny Eclair, Jack Bernhardt
 - 2026-11-30 — Munya in the Middle - S14, Ep.9 — speakers: Jenny Eclair, Jack Bernhardt

@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-20T21:35:02+00:00`
-- checked_at: `2026-12-20T21:35:02+00:00`
-- etag: `"djEuMi4wOjE3OTc3OTcxODA4OTQ="`
+- fetched_at: `2026-12-21T22:38:48+00:00`
+- checked_at: `2026-12-21T22:38:48+00:00`
+- etag: `"djEuMi4wOjE3OTc4NzA2Mzk1NDA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-20T21:35:02+00:00",
+  "fetched_at": "2026-12-21T22:38:48+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,26 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "9f3be5af19dde556227cb4355c15ff687c294c59",
+      "title": "2026: The year in politics",
+      "published_at": "2026-12-21T16:30:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/2026-the-year-in-politics",
+      "description": "2026 was the year of the northern conquest, as Keir Starmer's premiership unravelled amid mounting scandals, internal rebellions and electoral defeats, culminating in his replacement by Andy Burnham. After being twice thwarted by Starmer's allies, Burnham seized his opportunity, winning a by-election in Makerfield and becoming Prime Minister by July. Meanwhile, the political landscape was transformed, with the Greens surging and stumbling, Reform losing its polling lead and Kemi Badenoch finding her footing. Anoosh Chakelian is joined by Tom McTague and Ailbhe Rea to look back on the year in British politics. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797797002883-e6a46516-a661-46da-9ee1-9523cd82eb31.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b2831363aa2c608d3d658db/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "133908175",
+      "itunes_duration": "55:45",
+      "speakers": [
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "year",
+        "politic"
+      ]
+    },
     {
       "key": "852cf6f62364a90985ca9976734a6dc504a0f476",
       "title": "The year Nigel Farage lost his touch",
@@ -33330,6 +33350,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — 2026: The year in politics — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-19 — The year Nigel Farage lost his touch — speakers: Catherine West, Anoosh Chakelian, Oli Dugmore
 - 2026-12-17 — Andy Burnham's Ten-Year Plan — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
 - 2026-12-15 — Burnham's China reset — speakers: Andy Burnham, Xi Jinping, Anoosh Chakelian, Oli Dugmore
