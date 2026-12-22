@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-12-17T05:49:53+00:00`
-- checked_at: `2026-12-17T05:49:53+00:00`
-- last_modified: `Thu, 17 Dec 2026 00:10:00 GMT`
+- fetched_at: `2026-12-22T06:42:12+00:00`
+- checked_at: `2026-12-22T06:42:12+00:00`
+- last_modified: `Tue, 22 Dec 2026 00:15:02 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T05:49:53+00:00",
+  "fetched_at": "2026-12-22T06:42:12+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -27,6 +27,55 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "7b26eb73b7f62ee941ae1a97a888c7ff877d05ce",
+      "title": "Has Avengers Doomsday Saved The Superhero?",
+      "published_at": "2026-12-22T00:05:00+00:00",
+      "link": null,
+      "description": "Which is the real Christmas blockbuster: Avengers: Doomsday or Dune: Part Three? Why did Hollywood decide to put them head to head? And what on earth happened in entertainment in 2026? Dunesday has arrived, and Richard Osman and Marina Hyde have their thoughts. Avengers: Doomsday has posted record-breaking opening numbers, but critics have largely panned it. Has it returned Marvel to its juggernaut status? Or is it the final nail in the coffin for the superhero franchise? Meanwhile, Denis Villeneuve brings his trilogy to a close with Dune: Part Three. Is it a fitting finale to the saga? And what does it say about the big-screen epic that two such different films were released on the same day? And in a special Christmas treat, Richard and Marina play against each other in their very own Christmas quiz. Be warned: it may be challenging even for the most devoted TRIE listeners! The Rest Is Entertainment is sponsored by Octopus Energy. You know Goalhanger better than anyone, and we always love to hear from you. Tell us how we can make it better in this audience survey. It only takes around 10 minutes: https://www.questionpro.com/t/AXiH4ZBAVEv?custom3=TRIE Give the gift of The Rest Is Entertainment membership this Christmas. Treat yourself or a fellow fan to bonus episodes, ad-free listening, a members' newsletter, and more. Video Editor: Josh Smith & Adam Thornton Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ff01f32c-fd66-11f1-9bec-0f9c985e1284/image/b5808a7d0d22948a80ef3ba9974f8be9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT4493392101.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2981",
+      "speakers": [
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "avengers",
+        "doomsday",
+        "saved",
+        "superhero"
+      ]
+    },
+    {
+      "key": "3e4a024885f888a99df21815b3f78925caee845b",
+      "title": "Will New Evidence Lead To Epstein Convictions? | Emily Maitlis & Marina Hyde",
+      "published_at": "2026-12-18T00:10:00+00:00",
+      "link": null,
+      "description": "Why have no men been sent to jail for their involvement in the crimes of Jeffrey Epstein? Will new evidence change this? What does all this mean for the former Prince Andrew? In the first guest episode of Always On, Marina sits down with Emily Maitlis to unravel what she discovered in recently released tapes of Virginia Giuffre in 2011 ahead of her new documentary, Epstein: Secrets, Power And Lies . To hear the full episode, search ‘Always On’ wherever you get your podcasts . Always On is the home of Marina Hyde’s writing. Read Marina’s latest articles at https://www.marinahyde.com . Words and ideation: Marina Hyde With support from Sam, Dom, Anna, Josh, Harry, Charlie, Kieron, Bex, Gabriella, Rachel and Oliver at Goalhanger Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/7ccbe8f0-fa27-11f1-8bba-270471cf716d/image/2fa40f26c955558d32119b1051701ba3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9146875284.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1922",
+      "speakers": [
+        "Jeffrey Epstein",
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "evidence",
+        "lead",
+        "epstein",
+        "conviction",
+        "emily",
+        "maitlis",
+        "marina",
+        "hyde"
+      ]
+    },
     {
       "key": "1481c84e4c79bfdce382572e7c6baa543728b8f5",
       "title": "The Secret War Behind Hollywood Call Sheets",
@@ -7570,6 +7619,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Has Avengers Doomsday Saved The Superhero? — speakers: Richard Osman, Marina Hyde
+- 2026-12-18 — Will New Evidence Lead To Epstein Convictions? | Emily Maitlis & Marina Hyde — speakers: Jeffrey Epstein, Richard Osman, Marina Hyde
 - 2026-12-17 — The Secret War Behind Hollywood Call Sheets — speakers: Hollywood Call Sheets How, Mr Beast, Richard Osman, Marina Hyde
 - 2026-12-15 — Social Media - The New Cigarettes? — speakers: GK Barry, Richard Osman, Marina Hyde
 - 2026-12-10 — Spotify Wrapped: A Conspiracy? — speakers: Michael Cain, Richard Osman, Marina Hyde

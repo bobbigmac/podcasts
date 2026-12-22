@@ -2,9 +2,9 @@
 
 - slug: `help-i-sexted-my-boss`
 - source: `https://access.acast.com/rss/82de067d-b294-48af-b986-6a14d549f6f4/default`
-- fetched_at: `2026-12-18T09:32:58+00:00`
-- checked_at: `2026-12-18T09:32:58+00:00`
-- etag: `"ZGpFdU1pNHdPakUzT1RjMU56TTJOREF3T1RBPTo6c2F4ZXNz"`
+- fetched_at: `2026-12-22T06:42:12+00:00`
+- checked_at: `2026-12-22T06:42:12+00:00`
+- etag: `"ZGpFdU1pNHdPakUzT1RjNU1Ua3lNems0TkRZPTo6c2F4ZXNz"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://sextedmyboss.komi.io",
   "description": "Two wildly different worlds collide as William Hanson and Jordan North take on the hilarious challenges of modern life.",
   "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1766998496915-b1c86b80-743e-45a1-af8c-f17d3f75899c.jpeg",
-  "fetched_at": "2026-12-18T09:32:58+00:00",
+  "fetched_at": "2026-12-22T06:42:12+00:00",
   "owners": [
     "William Hanson",
     "Jordan North"
@@ -27,6 +27,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "54ea0a30c8104292565ef5b30df8c6bb8fcf6ad9",
+      "title": "Help It's A 90s CHRISTMAS!",
+      "published_at": "2026-12-22T06:00:00+00:00",
+      "link": "https://shows.acast.com/sextedmyboss/episodes/help-its-a-90s-christmas",
+      "description": "We're taking you right back to Christmas 1996! Jordan North and William Hanson are swapping modern-day dilemmas for some very 90s problems, from flat Tamagotchis and forgotten Christmas recordings to navigating life before Google, smartphones and common sense. Expect questionable Christmas decorations, plenty of nostalgia and a living room that looks like it's been lifted straight out of the 90s. But one thing hasn't changed... the G&Divas still have plenty of Christmassy dilemmas for the boys to tackle! Merry Christmas, G&Divas! -- G&Divas! We’re playing a live show at the Gramercy Theatre in Manhattan on Tuesday 30 March 2027. It’s Sexted and the City! For tickets and all the details, go to sextedmyboss.com/live. -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1797860866779-a79f65f7-1ed4-4372-8953-b86e4b705456.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/sextedmyboss/e/6b291deddf16343641320e7f/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=VND9Q-Keyjcwxz75ywUQrxYAEPe2Jl8Od7OoxXZ3x0M",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "47458847",
+      "itunes_duration": "49:26",
+      "speakers": [
+        "Jordan North",
+        "William Hanson"
+      ],
+      "topics": [
+        "christmas"
+      ]
+    },
     {
       "key": "f4d6dc022536390be13d492b5e5b66bd49cf8fb1",
       "title": "Carol Smillie DOESN'T HOLD BACK!! | And We're In A Brothel?!",
@@ -73,7 +92,7 @@
     {
       "key": "bd58ab2bbf606c2b9bb775f93905ee5b051ccfc9",
       "title": "We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street…",
-      "published_at": "2026-12-11T06:00:00+00:00",
+      "published_at": "2026-12-11T06:00:08+00:00",
       "link": "https://shows.acast.com/sextedmyboss/episodes/we-got-pranked-and-wendis-potato-peeler-goes-to-downing-stre",
       "description": "There's mischief afoot in the studio this week as the team turn on Jordan and William with a VERY cheeky and weird prank! But did they see through it? PLUS, Wendi's potato peeler gets a shoutout on Downing Street, and the boys spill the tea on their negative thoughts about the latest series of The Traitors. YIKES! -- Want more Sexted in your life? Join Help I Sexted My Boss Out Of Office for exclusive episodes every WEDNESDAY on Patreon! Just head to sextedmyboss.com/patreon -- Want MORE Help I Sexted My Boss?: https://sextedmyboss.komi.io/ -- FOLLOW Jordan North Instagram: https://www.instagram.com/jordannorth1 William Hanson Instagram: https://www.instagram.com/williamhansonetiquette TikTok: https://www.tiktok.com/@williamhansonetiquette If you want to get involved you can email us . You can follow us and DM on Instagram and TikTok , and watch the latest episode every Tuesday and Friday on YouTube . Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/61b9f3171a8cbeb6a63cedb9/1796920485702-7473834c-48c3-42d3-8869-77cda6e08c57.jpeg",
@@ -15664,6 +15683,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Help It's A 90s CHRISTMAS! — speakers: Jordan North, William Hanson
 - 2026-12-18 — Carol Smillie DOESN'T HOLD BACK!! | And We're In A Brothel?! — speakers: Hold Back, Jordan North, William Hanson
 - 2026-12-15 — Help I Shaved In An Earthquake | And A Twink On The Brink — speakers: William Hanson, Jordan North
 - 2026-12-11 — We Got PRANKED!!! And Wendi’s Potato Peeler Goes To Downing Street… — speakers: William Hanson, Jordan North

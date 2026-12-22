@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-21T05:37:26+00:00`
-- checked_at: `2026-12-21T05:37:26+00:00`
-- etag: `"djEuMi4wOjE3OTc4MjIwMzk3MDA="`
+- fetched_at: `2026-12-22T06:42:12+00:00`
+- checked_at: `2026-12-22T06:42:12+00:00`
+- etag: `"djEuMi4wOjE3OTc5MDg0Mzk1NDA="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-21T05:37:26+00:00",
+  "fetched_at": "2026-12-22T06:42:12+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,27 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "725bf57975d83d42a90701c05326162af0ce36db",
+      "title": "S17 Ep 948: A Voice Note And A Lot Of Nostalgia",
+      "published_at": "2026-12-22T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/drivel-3-dec-a-voice-note-and-a-lot-of-nostalgia",
+      "description": "Today’s show kicks off with some chat about Joe being too chippy on the pod and a voice note that David recorded in his car, right after being insulted by another driver. After all that, the chat then turns to Christmas in the 80’s, David’s mum’s old hair salon, inappropriate comments from grandparents, cosy childhood memories and a lot of reminiscing about childhood home towns. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b24f939fc957d9d5e1244db/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "51425697",
+      "itunes_duration": "53:34",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "voice",
+        "note",
+        "nostalgia"
+      ]
+    },
     {
       "key": "717f5aca20551b5cf5462c1ab8da964503d4e3a4",
       "title": "S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes",
@@ -17270,6 +17291,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — S17 Ep 948: A Voice Note And A Lot Of Nostalgia — speakers: Joe Wilkinson, David Earl
 - 2026-12-21 — S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes — speakers: Dan Lowes, Joe Wilkinson, David Earl
 - 2026-12-18 — S17 Ep 946 Listener’s Mailbag - A Take That Tale and the return of One In A Million — speakers: Million Time, Joe Wilkinson, David Earl
 - 2026-12-17 — S17 Ep 945: Speed Awareness Course Quipping — speakers: Joe Wilkinson, David Earl

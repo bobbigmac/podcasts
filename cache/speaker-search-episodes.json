@@ -30901,6 +30901,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:44fe54e43519",
+        "feed_title": "Backlisted",
+        "source_rss_url": "https://anchor.fm/s/11bb9da04/podcast/rss",
+        "dedupe_key": "86f0c685ed40cba1b128790f869253ab0df1fa98",
+        "episode_key": "86f0c685ed40cba1b128790f869253ab0df1fa98",
+        "title": "The Bloater by Rosemary Tonks",
+        "published_at": "2021-01-18T01:00:59Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Rosemary Tonks is the subject of this episode of Backlisted. Our starting point is her fascinating third novel The Bloater (1968) - which is long out of print, unfortunately - but we also discuss her remarkable poetry, her friendship with Delia Derbyshire of the BBC Radiophonic Workshop, her eccentric career in fiction",
+        "audio_url": "https://anchor.fm/s/11bb9da04/podcast/play/131943034/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440147884-44100-2-96e83322dcb4bf17.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/the-bloater-by-rosemary-tonks/id1063252175?i=1000505590856&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Stewart Lee"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:bc4e44118149",
         "feed_title": "How To Change The World with Alan Johnson",
         "source_rss_url": "https://podcast.global.com/show/4623813/episodes/feed",
@@ -37841,6 +37863,28 @@
         "description": "Andy Zaltzman, Nish Kumar and Alice Fraser look at the final moments of the US election. Is Donald Trump still functioning? Is this the end of polls? Can we all vote?\nAlso, the British Royal Family: Rich.\nWhy not check out 15 years of top stories: https://www.thebuglepodcast.com/topstories.\nFeaturing:\nAndy Zaltzman\nNis",
         "audio_url": "https://sphinx.acast.com/p/open/s/5e7b777ba085cbe7192b0607/e/67291f405e15233c408d8941/media.mp3",
         "link_url": "https://podcasts.apple.com/gb/podcast/the-pollsters-have-given-up-bugle-4319/id265799883?i=1000675665263&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:d07373912565",
+        "feed_title": "Comfort Eating with Siobhán McSweeney",
+        "source_rss_url": "https://feeds.acast.com/public/shows/c724f78c-8484-5e91-ab3f-7b530b4240dc",
+        "dedupe_key": "e6ce01460e9da4cd85cc17d0b083054f9dc251b3",
+        "episode_key": "e6ce01460e9da4cd85cc17d0b083054f9dc251b3",
+        "title": "Revisited – S1 E2: Nish Kumar, comedian",
+        "published_at": "2024-08-13T04:00:12Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "The Comfort Eating team is taking a break. So for the next few weeks, we’re looking back at a few of our favourite episodes. In this episode of Comfort Eating with Grace Dent, comedian Nish Kumar tells Grace about some of the most important moments in his life – and the comfort food that saw him through them. They lame",
+        "audio_url": "https://sphinx.acast.com/p/open/s/c724f78c-8484-5e91-ab3f-7b530b4240dc/e/66aca4828f08a0af63bb47e4/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/revisited-s1-e2-nish-kumar-comedian/id1571446706?i=1000665105077&uo=4",
         "duration_seconds": null,
         "enclosure_bytes": null,
         "enclosure_type": null,
