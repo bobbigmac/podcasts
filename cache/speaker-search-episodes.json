@@ -12302,6 +12302,28 @@
     ],
     "harry-hill": [
       {
+        "feed_slug": "external:apple:eb09114a066f",
+        "feed_title": "Always Be Comedy",
+        "source_rss_url": "https://feeds.megaphone.fm/GLT5955068990",
+        "dedupe_key": "a4002fc8107ec90b5c320fe8a353100604303f99",
+        "episode_key": "a4002fc8107ec90b5c320fe8a353100604303f99",
+        "title": "#195 Harry Hill (Christmas Special!)",
+        "published_at": "2026-12-22T03:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Its a Christmas miracle, Harry Hill is back on the ABC Pod!\n\n\n\nYou can watch his short film The Jillon here! - https://www.youtube.com/watch?v=9VYEm5cTZfM\n\n\n\nalwaysbecomedy.com/tickets\n\n@alwaysbecomedy\n\ntheteam@alwaysbecomedy.com\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+        "audio_url": "https://traffic.megaphone.fm/KILM8008927221.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/195-harry-hill-christmas-special/id1676359714?i=1000808782512&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Harry Hill"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:ab0ae144d682",
         "feed_title": "Paddy Will Help",
         "source_rss_url": "https://feeds.megaphone.fm/NSR4493902641",
