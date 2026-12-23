@@ -2,9 +2,9 @@
 
 - slug: `bugle`
 - source: `https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607`
-- fetched_at: `2026-12-17T13:00:01+00:00`
-- checked_at: `2026-12-17T13:00:01+00:00`
-- etag: `"djEuMi4wOjE3OTc0OTQ0Mzk2NDM="`
+- fetched_at: `2026-12-23T20:40:56+00:00`
+- checked_at: `2026-12-23T20:40:56+00:00`
+- etag: `"djEuMi4wOjE3OTgwNDU3MTM1MDc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://thebuglepodcast.com/",
   "description": "Audio Newspaper for a Visual World",
   "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
-  "fetched_at": "2026-12-17T13:00:01+00:00",
+  "fetched_at": "2026-12-23T20:40:56+00:00",
   "owners": [
     "Andy Zaltzman"
   ],
@@ -27,6 +27,25 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "6d5ce94361cb777edb65eae971d86ea00d350465",
+      "title": "The Bugle's 2026 Highlights Part 1",
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "link": "https://shows.acast.com/thebugle/episodes/end-of-the-year-review-part-1",
+      "description": "Another turbulent year of failing democracies, AI meltdowns and edging ever closer to the end of the world but while we're still on this floating rock we call Earth why don't we take a look back at some of the biggest moments of 2026 on The Bugle. Starting all the back in January, in Part 1 we'll take a look at pictures of dead Scottish poets news, the Melania Trump film, the return of the F*ck-eulogy and Donald Trump vs the FIFA World Cup. Thank you for listening, and we’ll be back next week for Part 2, and remember you can help us stay alive by donating at thebuglepodcast.com if you liked this why not check out The Bugle's sister podcast The Gargle. 🎧 Support The Bugle! Become a Team Bugle subscriber for bonus episodes, exclusive video editions, and the righteous satisfaction of funding satire: http://thebuglepodcast.com Produced by Chris Skinner, Laura Turner and Harry Gordon. Get Bugle merch, including mugs, Christmas T Shirts and our exclusive 12\" vinyl record NOW! https://www.thebuglepodcast.com/store Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/5e7b777ba085cbe7192b0607/e/6b2be68743df548eba4e619f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "38033867",
+      "itunes_duration": "39:37",
+      "speakers": [
+        "Andy Zaltzman"
+      ],
+      "topics": [
+        "bugle",
+        "highlights"
+      ]
+    },
     {
       "key": "054ee01a54b5d703b0dfd10831c700267bf906fd",
       "title": "The Bugle Hot Potato 2026…",
@@ -14861,6 +14880,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — The Bugle's 2026 Highlights Part 1 — speakers: Andy Zaltzman
 - 2026-12-17 — The Bugle Hot Potato 2026… — speakers: Andy Zaltzman
 - 2026-12-09 — Too Volcanically Unstoppable for our Regular Broadcast! — speakers: Too Volcanically Unstoppable, Regular Broadcast, Andy Zaltzman
 - 2026-12-02 — The Longest Sentence in Bugle History! (400 episodes and still breaking new records) — speakers: Bugle History, Andy Zaltzman

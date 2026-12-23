@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-23T13:45:40+00:00`
-- checked_at: `2026-12-23T13:45:40+00:00`
-- etag: `"djEuMi4wOjE3OTgwMzE0NTc5OTI="`
+- fetched_at: `2026-12-23T20:40:56+00:00`
+- checked_at: `2026-12-23T20:40:56+00:00`
+- etag: `"djEuMi4wOjE3OTgwNDM0MzkzMzA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-23T13:45:40+00:00",
+  "fetched_at": "2026-12-23T20:40:56+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,25 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "bfb7b2d390963238fc2aff0f4095d3be194046e0",
+      "title": "What to expect from politics in 2027",
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/what-to-expect-from-politics-in-2027",
+      "description": "Will 2027 spell the end of Burnham’s honeymoon? How will the May local elections play out? And will the rise of the right continue in Europe? Anoosh Chakelian is joined by Ben Walker to discuss. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1798031180511-c6e49b66-27df-41a8-b69d-4343d751c3e8.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b2bc55714792e3eaa64bfb5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "110617896",
+      "itunes_duration": "46:03",
+      "speakers": [
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "politic"
+      ]
+    },
     {
       "key": "9f3be5af19dde556227cb4355c15ff687c294c59",
       "title": "2026: The year in politics",
@@ -33350,6 +33369,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — What to expect from politics in 2027 — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-21 — 2026: The year in politics — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-19 — The year Nigel Farage lost his touch — speakers: Catherine West, Anoosh Chakelian, Oli Dugmore
 - 2026-12-17 — Andy Burnham's Ten-Year Plan — speakers: Andy Burnham, Anoosh Chakelian, Oli Dugmore
