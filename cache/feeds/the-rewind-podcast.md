@@ -2,9 +2,9 @@
 
 - slug: `the-rewind-podcast`
 - source: `https://anchor.fm/s/fe089f90/podcast/rss`
-- fetched_at: `2026-12-21T22:38:48+00:00`
-- checked_at: `2026-12-21T22:38:48+00:00`
-- etag: `W/"1d7e7-Se4k0aVpNNMs4BcL4XHz9gJgWZY"`
+- fetched_at: `2026-12-23T13:45:40+00:00`
+- checked_at: `2026-12-23T13:45:40+00:00`
+- etag: `W/"1e019-Feeol5pJlK5r7XUVmDOXLWwlQLc"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://secondwindgroup.com/",
   "description": "Welcome to The Rewind, Second Wind's premiere entertainment podcast. Join Darren Mooney, Jack Packard, and Marty Sliva as they chat everything movies and TV.",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519780/72ddaa403b9f2079.png",
-  "fetched_at": "2026-12-21T22:38:48+00:00",
+  "fetched_at": "2026-12-23T13:45:40+00:00",
   "owners": [
     "Darren Mooney",
     "Jack Packard",
@@ -28,6 +28,31 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "7035dbf16ef13168f1f2636a8715b6d5f02166e5",
+      "title": "Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast",
+      "published_at": "2026-12-23T13:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/sw-the-rewind/episodes/Lets-Talk-About-Avengers-Doomsday-and-Dune-Part-Three--The-Rewind-Podcast-e3us63f",
+      "description": "This week on The Rewind, Jack, Darren, and Marty chat about the remarkable career of Michael Caine, and discuss what they've been watching over the past few weeks. Second Wind is fully independent, employee-owned and fan-funded. Consider supporting us on Patreon for as little as $1/month at ⁠⁠⁠⁠⁠⁠⁠ patreon.com/SecondWindGroup⁠⁠",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42519780/72ddaa403b9f2079.png",
+      "enclosure_url": "https://anchor.fm/s/fe089f90/podcast/play/132044335/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Ff129caf5-501b-31c8-2987-89e09c9b9b55.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "342264416",
+      "itunes_duration": "03:57:40",
+      "speakers": [
+        "Michael Caine",
+        "Darren Mooney",
+        "Jack Packard",
+        "Marty Sliva"
+      ],
+      "topics": [
+        "avengers",
+        "doomsday",
+        "dune",
+        "rewind",
+        "podcast"
+      ]
+    },
     {
       "key": "c8cc391b8766dc92641760fbb656944fb159bd5d",
       "title": "Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast",
@@ -1523,6 +1548,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Let's Talk About Avengers: Doomsday and Dune: Part Three | The Rewind Podcast — speakers: Michael Caine, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-12-09 — Remembering Michael Caine + Catching Up on What We've Been Watching | The Rewind Podcast — speakers: Michael Caine Catching, Michael Caine, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-11-18 — Temperature Check on Robert Pattinson as James Bond | The Rewind Podcast — speakers: Robert Pattinson, Darren Mooney, Jack Packard, Marty Sliva
 - 2026-11-04 — Remembering Patrick Stewart + the Wonder of Wildwood | The Rewind Podcast — speakers: Patrick Stewart, Darren Mooney, Jack Packard, Marty Sliva

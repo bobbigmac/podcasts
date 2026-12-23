@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-12-16T17:13:05+00:00`
-- checked_at: `2026-12-16T17:13:05+00:00`
-- etag: `"djEuMi4wOjE3OTczNzE4NDE1ODc="`
+- fetched_at: `2026-12-23T13:45:40+00:00`
+- checked_at: `2026-12-23T13:45:40+00:00`
+- etag: `"djEuMi4wOjE3OTc5NDUyMzUyMjg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-12-16T17:13:05+00:00",
+  "fetched_at": "2026-12-23T13:45:40+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,123 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "430d7faf7fecfcf16da0215eb3c8b7dcafe695f4",
+      "title": "Raising The Cannons",
+      "published_at": "2026-12-22T13:13:55+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/raising-the-cannons",
+      "description": "This week, Katherine's Telling Everybody Everything about Raising The Cannons on Netflix - the docuseries that follows corny Nick Cannon and most of the mothers of his 12 children who get to see him sometimes. Katherine didn't want to watch this and she's clearly being rage-baited by the streamer over the holidays but she's done it for science. And for you. xx Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797945093173-ab46ee2d-a118-4b64-a4a9-ed2ed0363369.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b2a7793243cf4ec6a16b4a6/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "62420868",
+      "itunes_duration": "43:20",
+      "speakers": [
+        "Telling Everybody Everything",
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "cannon"
+      ]
+    },
+    {
+      "key": "7b377b4e2280f550f5928bea97491e102f31f365",
+      "title": "London Today Had More Umbrellas Than People",
+      "published_at": "2026-12-21T20:47:11+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/london-today-had-more-umbrellas-than-people",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. Katherine missed a lymphatic drainage massage today but made up for it by walking all around London where she was poked in the eye by no fewer than one hundred umbrella corners. Bobby helps the elves to build Fred and Fenna's bikes in the background while Katherine is reminded that she's a terrible delegator. Was it safe to be walking around today alone dressed like Jim Henson and carrying big Louis Vuitton bags? Actually, it was fine. The tube seems a lot less violent that reported on Tik Tok. Also, your dilemmas about using a man for s*x, lobster salad in-laws, and a 21 year old daughter moving too fast romantically. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797885662415-907613f4-207b-4c00-a36f-a60c13b7f31a.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b29904fe0595a6daa656323/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "62207082",
+      "itunes_duration": "43:11",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "london",
+        "today",
+        "umbrellas",
+        "people"
+      ]
+    },
+    {
+      "key": "b6c23dc766c0c326bf94a904a733b10aef7c5d0e",
+      "title": "Santa's Grotto",
+      "published_at": "2026-12-20T21:10:50+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/santas-grotto",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. The children visited The Langham Hotel today for the iconic Hamley's Santa's Grotto. It was magical as you can imagine but Bobby and Katherine were running on empty after a late night celeb Christmas party so they brought their wonderful nanny too! How gauche! Fenna Grace declared Katherine to be on the naughty list and why not, I mean the sacks remain lost and there are only five sleeps left! Plus, your dilemmas on finances in marriage and more. xx Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797800896573-644fbc79-6cb1-405f-89b5-1a60427ac760.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b28445ac12752d94af4da64/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49794948",
+      "itunes_duration": "34:34",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "santa",
+        "grotto"
+      ]
+    },
+    {
+      "key": "3734164f190db0c7707b4af3ed26eae671086b81",
+      "title": "Sweet, Sweet Oxys",
+      "published_at": "2026-12-19T08:38:25+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/sweet-sweet-oxys",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. Today, she's up with Holland at 5am reflecting on a busy press day with a Grinch body. After a successful Top Trumps premiere (watch it from Dec 27th on TLC), she attended a local pub to honour her favourite TFL employee. Plus, she's missing oxycodone and understands why it's so regulated. Also, your dilemmas on a bad dad, bad sex, and bad flirting. xx Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797668857364-0ddf69c1-57de-4ca7-8481-4f3a498659d4.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b26428118da88b9f56fbb3c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "65702265",
+      "itunes_duration": "45:37",
+      "speakers": [
+        "Sweet Oxys",
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "sweet",
+        "oxys"
+      ]
+    },
+    {
+      "key": "d58111cfe740fda1273962dea2b98535075f3a7d",
+      "title": "Killers Hero Wife",
+      "published_at": "2026-12-17T21:12:33+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/killers-hero-wife",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. Some teenager gift suggestions today along with a few stocking items for MEN. What does Bobby really want? Surely he'd love a wife like Dave Keurig's Emilie who heroically clutched her newborn daughter and jumped from a window while their Brentwood home was burgled last Friday. Plus, your dilemmas on being 'tolerated' by in-laws, a son feeling down and judged at Christmas, and a mother who's definitely being catfished by a man with sick grandkids. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797541617869-85545089-e8c9-4a36-a4a9-305ccd333b44.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b245041f96cf174f6d8e6fd/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "41413403",
+      "itunes_duration": "28:45",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "killers",
+        "hero",
+        "wife"
+      ]
+    },
+    {
+      "key": "0ecde69dec911b3bf27e558970fede980bd7bd17",
+      "title": "Bobby's Eye",
+      "published_at": "2026-12-16T20:59:24+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/bobbys-eye",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. We are solving SO MANY holiday dilemmas and WOW the bar is so low, you guys WTF. Today, Katherine continues to heal from her mini-BBL and forgets that she's filming both tomorrow and the next day while stuck in a compression garment with padding that makes her look like the Grinch. Because we can't have one healthy parent while the other is injured, Bobby has also hurt his eye. Plus, your dating dilemmas and a husband whose sister is a little TOO obsessed. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1797454247744-9f2e5a6b-e911-4e6b-94d7-8df64d9a3dc8.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b22fbadfebf8fd87523143d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "42768845",
+      "itunes_duration": "29:41",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "bobby"
+      ]
+    },
     {
       "key": "9a0567df7c680677858fe8dc04861620c3ffa038",
       "title": "Trousersnake",
@@ -6746,6 +6863,12 @@
 
 ## Episodes (newest first)
 
+- 2026-12-22 — Raising The Cannons — speakers: Telling Everybody Everything, Katherine Ryan
+- 2026-12-21 — London Today Had More Umbrellas Than People — speakers: Katherine Ryan
+- 2026-12-20 — Santa's Grotto — speakers: Katherine Ryan
+- 2026-12-19 — Sweet, Sweet Oxys — speakers: Sweet Oxys, Katherine Ryan
+- 2026-12-17 — Killers Hero Wife — speakers: Katherine Ryan
+- 2026-12-16 — Bobby's Eye — speakers: Katherine Ryan
 - 2026-12-15 — Trousersnake — speakers: Katherine Ryan
 - 2026-12-14 — Walked Home From BBL — speakers: Walked Home, Katherine Ryan
 - 2026-12-10 — Anthony Joshua and The Lobster Salad — speakers: Anthony Joshua, Lobster Salad, Katherine Ryan
