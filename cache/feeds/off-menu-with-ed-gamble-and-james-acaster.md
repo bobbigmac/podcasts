@@ -2,9 +2,9 @@
 
 - slug: `off-menu-with-ed-gamble-and-james-acaster`
 - source: `https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"djEuMi4wOjE3OTczOTM2Mzk2NTc="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc4NDkwMjAzMDM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.offmenupodcast.co.uk",
   "description": "Comedians Ed Gamble and James Acaster invite special guests into their magical restaurant to each choose their favourite starter, main course, side dish, dessert and drink. Ever wanted to eat your dream meal? It's time to order Off Menu.",
   "image_url": "https://assets.pippa.io/shows/61ba04aa1a8cbee88a3cf0d8/1706014099620-22ed642c41b38c519da69bd0fe5a33e7.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Ed Gamble",
     "James Acaster",
@@ -33,7 +33,7 @@
       "title": "Miranda Hart (Christmas Special)",
       "published_at": "2026-12-16T04:00:00+00:00",
       "link": "https://shows.acast.com/offmenu/episodes/miranda-hart-christmas-special",
-      "description": "We’re getting into the festive spirit with our final guest of the year. Another National Treasure. British comedy royalty once again. And someone James murdered on ‘Celebrity Traitors’. It’s Miranda Hart! Such fun. We’ll be back with our Best of 2026 episodes between Christmas and New Year’s. In the meantime, Merry Christmas ya filthy animals. Miranda Hart’s book ‘The Christmas Tree That Loved to Dance’ is out now, published by Penguin Books. Buy it here . Miranda Hart hosts ‘Celebrity Parlour Games’ which is on BBC One and BBC iPlayer, Christmas Eve at 9.30pm. Watch it here . Follow Miranda on Instagram @realmirandahart Watch the video version of this episode on the Off Menu YouTube . Off Menu is now on YouTube: @offmenupodcast Follow Off Menu on Instagram and TikTok : @offmenuofficial. And go to our website www.offmenupodcast.co.uk for a list of restaurants recommended on the show. Ed Gamble is on tour in 2027 with ‘Fresh Hell’. For dates and tickets go to edgamble.co.uk Watch Craig Simons’ (the UK’s number one James Acaster tribute act) new special on YouTube @craigsimonslive Off Menu is a comedy podcast hosted by Ed Gamble and James Acaster. Produced, recorded and edited by Ben Williams for Plosive . Assistant producer is Amy Townsend-Lowcock. Video production by Ben Williams and Megan McCarthy for Plosive . Artwork by Paul Gilbey (photography and design). Hosted on Acast. See acast.com/privacy for more information.",
+      "description": "We’re getting into the festive spirit with our final guest of the year. Another National Treasure. British comedy royalty once again. And someone James murdered on ‘Celebrity Traitors’. It’s Miranda Hart! Such fun. We’ll be back with our Best of 2026 episodes between Christmas and New Year’s. In the meantime, Merry Christmas ya filthy animals. Miranda Hart’s book ‘The Christmas Tree That Loved to Dance’ is out now, published by Penguin Books. Buy it here . Miranda Hart hosts ‘Celebrity Parlour Games’ which is on BBC One and BBC iPlayer, Christmas Eve at 9.30pm. Watch it here . Follow Miranda on Instagram @realmirandahart Watch the video version of this episode on the Off Menu YouTube . Off Menu is now on YouTube: @offmenupodcast Follow Off Menu on Instagram and TikTok : @offmenuofficial. And go to our website www.offmenupodcast.co.uk for a list of restaurants recommended on the show. Ed Gamble is on tour in 2027 with ‘Fresh Hell’. For dates and tickets go to edgamble.co.uk Watch Craig Simons’ (the UK’s number one James Acaster tribute act) new special on YouTube @craigsimonslive Head to theseatingplan.fun for a listener-made animation of all the guests who have ever appeared on Off Menu. Off Menu is a comedy podcast hosted by Ed Gamble and James Acaster. Produced, recorded and edited by Ben Williams for Plosive . Assistant producer is Amy Townsend-Lowcock. Video production by Ben Williams and Megan McCarthy for Plosive . Artwork by Paul Gilbey (photography and design). Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/61ba04aa1a8cbee88a3cf0d8/1796987307672-85e7c3b7-0518-48c1-a011-e3a003a0233e.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b1685028bb2c8f3b02a2ec1/media.mp3",
       "enclosure_type": "audio/mpeg",

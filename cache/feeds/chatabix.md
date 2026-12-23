@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-22T06:42:12+00:00`
-- checked_at: `2026-12-22T06:42:12+00:00`
-- etag: `"djEuMi4wOjE3OTc5MDg0Mzk1NDA="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc5OTQ4Mzk0ODA="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-22T06:42:12+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,28 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "3973f270398e16f4ba4196452333b12a006187b2",
+      "title": "S17 Ep 949: Coffee Tasting and A Walk Around Bath",
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-949-coffee-tasting-and-a-walk-around-bath",
+      "description": "With Joe having a walk in the Bath countryside and David driving to his office, it’s a mobile start to today’s episode. But once they’re all settled, the conversation turns to David’s morning at a coffee tasting with his wife, Joe not embracing this youth, dog fouling and anti-social drivers, potential new co-hosts for Chatabix, starting a cosy new business and becoming a stylist for women comedians. FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b24fa3d1c379582ccf4a1ed/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "49489293",
+      "itunes_duration": "51:33",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "coffee",
+        "tasting",
+        "walk",
+        "bath"
+      ]
+    },
     {
       "key": "725bf57975d83d42a90701c05326162af0ce36db",
       "title": "S17 Ep 948: A Voice Note And A Lot Of Nostalgia",
@@ -17291,6 +17313,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — S17 Ep 949: Coffee Tasting and A Walk Around Bath — speakers: Joe Wilkinson, David Earl
 - 2026-12-22 — S17 Ep 948: A Voice Note And A Lot Of Nostalgia — speakers: Joe Wilkinson, David Earl
 - 2026-12-21 — S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes — speakers: Dan Lowes, Joe Wilkinson, David Earl
 - 2026-12-18 — S17 Ep 946 Listener’s Mailbag - A Take That Tale and the return of One In A Million — speakers: Million Time, Joe Wilkinson, David Earl

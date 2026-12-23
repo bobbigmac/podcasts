@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-18T09:32:58+00:00`
-- checked_at: `2026-12-18T09:32:58+00:00`
-- last_modified: `Fri, 18 Dec 2026 05:00:23 GMT`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- last_modified: `Wed, 23 Dec 2026 04:37:28 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-18T09:32:58+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "ca9c9737b551f3b95218a7e62739f050ac682105",
+      "title": "Please Keep Me Anonymous with Steph and Angela",
+      "published_at": "2026-12-23T04:30:00+00:00",
+      "link": null,
+      "description": "It’s sisters before misters this week - sorry, Chris! - as Rosie’s besties Steph and Angela are in the house! Wine in hand, Chris is four-wheeling with the girls this week. Just five minutes in, you’ll never want to eat ham again, and later on you might find yourself questioning your grammar… BUT it’s completely worth it, because you’re about to hear some hilarious stories from two women who have known Rosie since her 'flashing years'! If you want to get involved and have your stories and voice notes featured on the podcast, get in touch! Email: shaggedmarriedannoyed@gmail.com WhatsApp: 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel: youtube.com/@shagged.married.annoyed For more information on how EE can keep your home connected this Christmas, and to explore their range of products and services, visit the EE website at https://ee.co.uk/why-ee/your-christmas Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/7d695036-fa2c-11f1-9084-372c527cb58b/image/a183e9b3e4f4db720785a426ca4f16e5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR7664190592.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2956",
+      "speakers": [
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "anonymous",
+        "steph",
+        "angela"
+      ]
+    },
     {
       "key": "17d875544c8d50454b5d40b9cfbc2ab7f0987526",
       "title": "It's the thought that counts... or is it?",
@@ -73,7 +94,7 @@
       "title": "Who forgot non-school uniform day?",
       "published_at": "2026-12-11T04:30:00+00:00",
       "link": null,
-      "description": "On this week’s Shagged Married Annoyed , Chris and Rosie tackle the bloody elf, parents who go above and beyond, and the absolute nightmare of forgetting non-school uniform day! Chris has officially wrapped up his tour and has plenty more tales to tell. He’s also been getting the kids into riddles, and Rosie even attempts to crack one on the podcast! Meanwhile, Rosie has finished filming her TV show, made a new friend and, naturally, has a few drunken stories to share. This week’s Beefs are lamp-themed, voice notes tackle the TFL saying, and one listener has gone the extra mile and sent in a jingle! All this and plenty more! Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed For more information on how EE can keep your home connected this Christmas, and to explore their range of products and services, visit the EE website at https://ee.co.uk/ee-one Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "description": "On this week’s Shagged Married Annoyed , Chris and Rosie tackle the bloody elf, parents who go above and beyond, and the absolute nightmare of forgetting non-school uniform day! Chris has officially wrapped up his tour and has plenty more tales to tell. He’s also been getting the kids into riddles, and Rosie even attempts to crack one on the podcast! Meanwhile, Rosie has finished filming her TV show, made a new friend and, naturally, has a few drunken stories to share. This week’s Beefs are lamp-themed, voice notes tackle the TFL saying, and one listener has gone the extra mile and sent in a jingle! All this and plenty more! Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed For more information on how EE can keep your home connected this Christmas, and to explore their range of products and services, visit the EE website at https://ee.co.uk/why-ee/your-christmas Learn more about your ad choices. Visit podcastchoices.com/adchoices",
       "image_url": null,
       "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR9361292207.mp3",
       "enclosure_type": "audio/mpeg",
@@ -9754,6 +9775,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Please Keep Me Anonymous with Steph and Angela — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-18 — It's the thought that counts... or is it? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-16 — Please Keep Me Anonymous with Daisy May Cooper — speakers: Daisy May Cooper, Chris Ramsey, Rosie Ramsey
 - 2026-12-11 — Who forgot non-school uniform day? — speakers: Chris Ramsey, Rosie Ramsey

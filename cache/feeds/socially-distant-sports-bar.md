@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-20T04:57:37+00:00`
-- checked_at: `2026-12-20T04:57:37+00:00`
-- etag: `"djEuMi4wOjE3OTc3MjUxOTkyNTU="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc5ODQ3NTkyODU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-20T04:57:37+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,26 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "273270760dd4bd750948f594015e6ecf9058d6d4",
+      "title": "Earnest, We're Freezing To Death",
+      "published_at": "2026-12-23T00:12:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/earnest-were-freezing-to-death",
+      "description": "PART 1: EARNEST, WE'RE FREEZING TO DEATH It's the final Socially Distant Sports Bar before Christmas 2026, and Mike Bubbins, Elis James and Steff Garrero are getting into the festive spirit. Well, two of them are. Because Mike has arrived with another of his magnificent rants. And this time, he manages to describe Elis' wife, Elis' daughter and Steff's daughter using a word beginning with W . Some podcasts might struggle to recover from that. Not Distant Pod. Having already been somewhat economical with the truth about taking it easy on his annual mates' Christmas night out, Mike then turns his attention to the knitting community. And, quite possibly, several generations of your ancestors. Merry Christmas, everyone. Eventually, we get around to some sport. Mike returns to one of his favourite subjects — handcrafted cricket bats . Again. Elis takes us back to the days before Welsh rugby was divided into regions, when Llanelli could put 97 points past Newbridge and nobody thought anything of it. And Steff heads to Antarctica, where some hardy souls have decided that the obvious thing to do in temperatures that would make most of us refuse to leave the house is play a game of rugby. Earnest, we're freezing to death. Clips Mike: Bats. Again. 😁 https://www.instagram.com/reel/Dd6gtW9otOw/?stkn=MWZsYnY3c2wwMm9kbg== Elis: Llanelli 97 Newbridge 10, 1996 https://youtu.be/3ejTi_leuKY?is=vu7S9DylmF0i-_rC Steff: North Island v South Island at Scott Base, Antarctica https://www.instagram.com/reel/DaxRLRkIGn0/?lqvp=MTZyN3A2Z2R2anBmZw== Cricket bats. Antarctic rugby. A 97-point performance. And Mike Bubbins attempting to alienate the entire knitting community just days before Christmas. It's beginning to look a lot like Distant Pod. Part 2, I Pity The Fools , will be out on Friday, featuring Mr. T, the A-Team and the winner of the 2026 William Hill Sports Book of the Year. And if you want the whole episode early and advert-free, including Part 3, Can You Hear The Porn I'm Watching? , subscribe to Distant Pod Bonus Club on Apple Podcasts . Thanks for listening, and Merry Christmas! 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b251d6a1c379582cc09b06b/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "62974328",
+      "itunes_duration": "1:05:35",
+      "speakers": [
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "death"
+      ]
+    },
     {
       "key": "8ad06332e259ceefd9ea43ccc194d1a18a520224",
       "title": "Rubbish Christmas Telly: Pint Size",
@@ -16878,6 +16898,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Earnest, We're Freezing To Death — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-20 — Rubbish Christmas Telly: Pint Size — speakers: Rubbish Christmas Telly, Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-18 — If It’s Good Enough for Beefheart — speakers: Mike Bubbins, Elis James, Steff Garrero
 - 2026-12-16 — Did You Ever Have Toll Roads in Senegal? — speakers: Mike Bubbins, Steff Garrero, Elis James

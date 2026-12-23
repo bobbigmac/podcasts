@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-21T22:38:48+00:00`
-- checked_at: `2026-12-21T22:38:48+00:00`
-- last_modified: `Mon, 21 Dec 2026 16:45:22 GMT`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- last_modified: `Wed, 23 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-21T22:38:48+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,28 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "642dacb69accdefa382025c5791fd32c69ccf5d3",
+      "title": "600. Rory and Alastair’s Big Political Christmas Quiz",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "link": null,
+      "description": "Can you beat Rory and Alastair in our Christmas Quiz covering a turbulent year in domestic and international politics? Which ghosts of The Rest Is Politics past will be returning to put Rory and Alastair’s knowledge to the test? What trends have Rory and Alastair spotted in British and global politics in 2026, and what challenges do they think lie ahead in 2027? Join Rory and Alastair for this very special festive edition of The Rest Is Politics. __________ Enjoy Rory and Alastair’s interview with Rowan Williams by searching ‘Leading’ on Spotify, Apple, or YouTube. Give The Rest Is Politics Plus this Christmas. Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access, a members' newsletter, and more. Annual gifts come with a special edition T-shirt. Available here . You know Goalhanger better than anyone, and we always love to hear from you. Tell us here how we can make it better in this audience survey. It only takes around 10 minutes.⁠ Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Bex Tyrrell Video Editor: Gabriela Conroy-Gibbs, Oli Ortega, Alice Poole Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/160ca000-fd2e-11f1-b382-bbb5177cac42/image/430ebb6cdcd94e1550522c6c894a1828.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT5180961415.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3608",
+      "speakers": [
+        "Christmas Quiz"
+      ],
+      "topics": [
+        "rory",
+        "alastair",
+        "political",
+        "christmas",
+        "quiz"
+      ]
+    },
     {
       "key": "d25c222188cc544fb87e5e29d801105295f4cead",
       "title": "The AI Story: How Did We Get Here?",
@@ -13785,6 +13807,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — 600. Rory and Alastair’s Big Political Christmas Quiz — speakers: Christmas Quiz
 - 2026-12-19 — The AI Story: How Did We Get Here?
 - 2026-12-17 — 599. Rory and Alastair React to Burnham Abolishing the House of Lords — speakers: Alastair React
 - 2026-12-16 — 598. Should Germany Ban the AfD and Can Anyone Stop Le Pen? — speakers: David Lisnard

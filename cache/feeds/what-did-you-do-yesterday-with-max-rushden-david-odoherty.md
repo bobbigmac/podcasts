@@ -2,9 +2,9 @@
 
 - slug: `what-did-you-do-yesterday-with-max-rushden-david-odoherty`
 - source: `https://feeds.megaphone.fm/GLT5518536193`
-- fetched_at: `2026-12-20T04:57:37+00:00`
-- checked_at: `2026-12-20T04:57:37+00:00`
-- etag: `"djEuMi4wOjE3OTc3MzkyNDAxNjA="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc5OTg0Mzk2NTY="`
 - last_modified: `Wed, 10 Jun 2026 09:22:33 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://feeds.acast.com/public/shows/what-did-you-do-yesterday",
   "description": "A podcast where people tell us what they did yesterday.... Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/show-cover.jpg",
-  "fetched_at": "2026-12-20T04:57:37+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Max Rushden",
     "David O'Doherty"
@@ -28,6 +28,25 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "fd45d2bc23cbfa62a670b570341c25de62a8e8a9",
+      "title": "WDWDY #101.1: As you know I'm a bad boy (Max's Yesterday)",
+      "published_at": "2026-12-23T04:00:00+00:00",
+      "link": "https://shows.acast.com/what-did-you-do-yesterday/episodes/wdwdy-1011-as-you-know-im-a-bad-boy-maxs-yesterday",
+      "description": "On this midweek mayhem episode we find out what Max did with his yesterday... Get in touch: WHATDIDYOUDOYESTERDAYPOD@GMAIL.COM Follow us on Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@yesterdaypod⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ Subscribe, follow, and leave a review. Five stars ideally please. xx Are you 'IN IT FOR LIFE'? Sign up HERE if you are. You'll get early access to the episodes every week. An exclusive bonus episode each week! Pre-sale access to any WDYDY live shows. A tea-towel designed by legendary cartoonist David Squires. Join the yesterday revolution... https://yesterdaypod.supportingcast.fm/ Find the full transcript of shows at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ www.everythingisshowbiz.com ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ A 'Keep It Light Media' Production Sales and general enquiries: HELLO@KEEPITLIGHTMEDIA.COM Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/1797934107359-38b96570-b2cc-40a7-a82d-711908705ba5.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a2be260126ad95c2367834c/e/6b2a4d4f3e52a5fbbe751b00/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "123018540",
+      "itunes_duration": "51:08",
+      "speakers": [
+        "Max Rushden",
+        "David O'Doherty"
+      ],
+      "topics": [
+        "yesterday"
+      ]
+    },
     {
       "key": "36b7a23e1ac7769f69ee5235b9ac209263ecd7f2",
       "title": "S6 EP15: Cormac Sinnott",
@@ -4667,6 +4686,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — WDWDY #101.1: As you know I'm a bad boy (Max's Yesterday) — speakers: Max Rushden, David O'Doherty
 - 2026-12-20 — S6 EP15: Cormac Sinnott — speakers: Cormac Sinnott, Max Rushden, David O'Doherty
 - 2026-12-16 — WDWDY #100.1: How long do flies live for? (David's Yesterday) — speakers: Max Rushden, David O'Doherty
 - 2026-12-13 — S6 EP14: Nick Helm — speakers: Nick Helm, Max Rushden, David O'Doherty

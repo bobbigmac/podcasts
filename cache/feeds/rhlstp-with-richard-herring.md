@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-21T05:37:26+00:00`
-- checked_at: `2026-12-21T05:37:26+00:00`
-- etag: `"djEuMi4wOjE3OTc4MjU0NTkyODY="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc5OTgyNTkzNjQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-21T05:37:26+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,24 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "0c014adee12b9e72cc26a3fa98239a441c9dc745",
+      "title": "Best of RHLSTP 2026 - Part 2",
+      "published_at": "2026-12-23T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 2 - Having picked up hosting duties from Santa, Richard is here after another busy year to leave another compilation episode under your Christmas tree. Don't open this episode until Christmas! That would be against the rules (of Christmas). However - just as a hint - you MAY enjoy this particular episode if you like Andy Hamilton talking about the casting process for Outnumbered, or Stevie Martin discussing the confusion about her and Steve Martin's adjacent names. SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806738308-8cde9e5a-9c51-4d5c-9dc0-dfef887d40ee.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285aa8c12752d94afdfea3/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "21553528",
+      "itunes_duration": "44:54",
+      "speakers": [
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
     {
       "key": "1ac0c0350091878faa4a0f02a53f2c4da19ccc26",
       "title": "Best of RHLSTP 2026 - Part 1",
@@ -25125,6 +25143,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Best of RHLSTP 2026 - Part 2 — speakers: Richard Herring
 - 2026-12-21 — Best of RHLSTP 2026 - Part 1 — speakers: Santa Claus, Richard Herring
 - 2026-12-20 — Rich and Ally's Craven Newsround Compilation - "Anal Polyps" — speakers: Craven Newsround Compilation, Anal Polyps, Richard Herring
 - 2026-12-16 — Susan Calman - "Turned by Jason Statham" — speakers: Susan Calman, Jason Statham, Jason Statham Rich, Richard Herring

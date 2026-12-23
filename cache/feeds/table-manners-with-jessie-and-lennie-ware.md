@@ -2,9 +2,9 @@
 
 - slug: `table-manners-with-jessie-and-lennie-ware`
 - source: `https://feeds.acast.com/public/shows/tablemanners`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"djEuMi4wOjE3OTczODI4Mzk3ODM="`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"djEuMi4wOjE3OTc5ODc2MzkzNDE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.acast.com/tablemanners",
   "description": "Jessie Ware hosts a podcast about food, family, and everything in between, with a bit of help from her chef extraordinaire mum Lennie. Each week guests from music, culture and politics drop by for a bite and a bit of a natter.",
   "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1759243684460-725c2b42-a8c7-4e1c-9782-a4e2932242be.jpeg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,11 +26,29 @@
   ],
   "episodes": [
     {
+      "key": "c28f9dd31ceb1f28a9d6376207fe5f2d3bd892ff",
+      "title": "Prue Leith",
+      "published_at": "2026-12-23T01:00:00+00:00",
+      "link": "https://shows.acast.com/tablemanners/episodes/prue-leith",
+      "description": "It's our Christmas special and to celebrate this year we have the wonderful Dame Prue Leith joining us for a festive spread! Prue is one of Britain's best-loved food writers and restaurateurs who took to our screens as a judge on The Great British Bake Off for many years. We chatted about her Christmas traditions, tips for cooking for her family of 15, her incredible self-designed ‘Lazy Susan', growing up in South Africa and what Christmas is like, her new-found love of oysters, and the perfect way to serve your Boxing Day leftovers (apparently everything tastes better on toast!). A huge thank you to Prue for such a lovely, festive afternoon - you can watch Prue & Sandi’s South African Adventure on Channel 4 now. Wishing all our lovely listeners & viewers a very Merry Christmas! Listen & watch Table Manners here - https://tablemanners.komi.io/ Follow Table Manners on: Instagram - https://www.instagram.com/tablemannerspodcast/ TikTok - https://www.tiktok.com/@tablemannerspodcast Facebook - https://www.facebook.com/tablemannerspodcast YouTube - https://www.youtube.com/@TableMannersPodcast Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1797966545028-215c258a-28f9-4dab-9d82-7d06c8618c83.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b2acaa4ff584a8a714fc8a8/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "52190563",
+      "itunes_duration": "54:21",
+      "speakers": [
+        "Prue Leith"
+      ],
+      "topics": [
+        "leith"
+      ]
+    },
+    {
       "key": "7a38250f90502ddfc55907a5b383ffb3083cf9b4",
       "title": "Rosie Huntington-Whiteley",
       "published_at": "2026-12-16T01:00:00+00:00",
       "link": "https://shows.acast.com/tablemanners/episodes/rosie-huntington-whiteley",
-      "description": "This week we have the gorgeous Rosie Huntington-Whiteley joining us for lunch! Rosie is known for her incredible modelling career and those iconic Victoria’s Secret shows, but she’s also an actress, business woman and has recently launched her own lifestyle brand. We chatted about her growing up in the Devon countryside, her love of roast dinners, horse riding and skiing, what it was like returning to the Victoria’s Secret runway all these years later, her love of handwritten notes and how to find the perfect Christmas present for her fiancé Jason Statham! Such a lovely afternoon with you Rosie - thank you for coming round. Rosie’s new lifestyle brand ‘Mémoire' is available online now. Hosted on Acast. See acast.com/privacy for more information.",
+      "description": "This week we have the gorgeous Rosie Huntington-Whiteley joining us for lunch! Rosie is known for her incredible modelling career and those iconic Victoria’s Secret shows, but she’s also an actress, business woman and has recently launched her own lifestyle brand. We chatted about her growing up in the Devon countryside, her love of roast dinners, horse riding and skiing, what it was like returning to the Victoria’s Secret runway all these years later, her love of handwritten notes and how to find the perfect Christmas present for her fiancé Jason Statham! Such a lovely afternoon with you Rosie - thank you for coming round. Rosie’s new lifestyle brand ‘Mémoire' is available online now. Listen & watch Table Manners here - https://tablemanners.komi.io/ Follow Table Manners on: Instagram - https://www.instagram.com/tablemannerspodcast/ TikTok - https://www.tiktok.com/@tablemannerspodcast Facebook - https://www.facebook.com/tablemannerspodcast YouTube - https://www.youtube.com/@TableMannersPodcast Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1797371034566-9ce235d0-db16-4489-b5bb-34ab901cc6ec.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b21707b1f2bd8aab216fcbc/media.mp3",
       "enclosure_type": "audio/mpeg",
@@ -50,7 +68,7 @@
       "title": "Jack Lowden",
       "published_at": "2026-12-09T01:00:00+00:00",
       "link": "https://shows.acast.com/tablemanners/episodes/jack-lowden",
-      "description": "This week we have the talented Jack Lowden popping round for dinner. You may know him as River Cartwright in Slow Horses but he’s now taking on one of the most iconic roles of all time as Mr Darcy in the new adaptation of Pride & Prejudice on Netflix. We chatted about following in Colin Firth’s footsteps, growing up in Scotland, his early days in theatre, his love of horse riding and the very elaborate Traitors-style games he and his friends get up to every New Year! We also heard about his childhood favourites from mince and tatties to macaroni cheese pie sandwiches(!), plus I learn the hard way what ‘strimming’ means…! Such a lovely evening with our new Mr Darcy - thank you Jack. Pride & Prejudice is available to watch now on Netflix. Hosted on Acast. See acast.com/privacy for more information.",
+      "description": "This week we have the talented Jack Lowden popping round for dinner. You may know him as River Cartwright in Slow Horses but he’s now taking on one of the most iconic roles of all time as Mr Darcy in the new adaptation of Pride & Prejudice on Netflix. We chatted about following in Colin Firth’s footsteps, growing up in Scotland, his early days in theatre, his love of horse riding and the very elaborate Traitors-style games he and his friends get up to every New Year! We also heard about his childhood favourites from mince and tatties to macaroni cheese pie sandwiches(!), plus I learn the hard way what ‘strimming’ means…! Such a lovely evening with our new Mr Darcy - thank you Jack. Pride & Prejudice is available to watch now on Netflix. Listen & watch Table Manners here - https://tablemanners.komi.io/ Follow Table Manners on: Instagram - https://www.instagram.com/tablemannerspodcast/ TikTok - https://www.tiktok.com/@tablemannerspodcast Facebook - https://www.facebook.com/tablemannerspodcast YouTube - https://www.youtube.com/@TableMannersPodcast Hosted on Acast. See acast.com/privacy for more information.",
       "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1796756876539-53da4b29-1c2f-4103-a828-0fb78399aed5.jpeg",
       "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b1853b655747374e21dc97a/media.mp3",
       "enclosure_type": "audio/mpeg",
@@ -7671,6 +7689,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Prue Leith — speakers: Prue Leith
 - 2026-12-16 — Rosie Huntington-Whiteley — speakers: Rosie Huntington-Whiteley
 - 2026-12-09 — Jack Lowden — speakers: Jack Lowden
 - 2026-12-02 — Suzy Eddie Izzard — speakers: Suzy Eddie Izzard

@@ -2,9 +2,9 @@
 
 - slug: `russell-howards-five-brilliant-things`
 - source: `https://feeds.megaphone.fm/russell-howards-wonderbox`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- last_modified: `Wed, 16 Dec 2026 02:07:26 GMT`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- last_modified: `Wed, 23 Dec 2026 02:06:30 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.russell-howard.co.uk/podcast",
   "description": "Each week Russell sits down with fantastic guests to chat about their Brilliant Things; the items, places and people that make life worth living.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/23eaf27a-5340-11ef-bdcb-e77005dd8522/image/4509669d9180a2785fc06dd9a492fe0f.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Russell Howard"
   ],
@@ -26,6 +26,26 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "b3c53812e7259e23e80542a31ac89861941dd48b",
+      "title": "Xmas Compilation Show",
+      "published_at": "2026-12-23T02:00:00+00:00",
+      "link": null,
+      "description": "Happy Christmas everyone! We are all knees-deep in brandy butter so to celebrate an excellent year of shows here are Russell's favourite bits from over the past 52 shows. Thanks so much for listening! We'll be back next week with a brand new episode... have a great festive time! Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR2161342776.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3166",
+      "speakers": [
+        "Xmas Compilation Show Happy",
+        "Russell Howard"
+      ],
+      "topics": [
+        "xmas",
+        "compilation"
+      ]
+    },
     {
       "key": "3a66bd4e7114973e9faae025d308f6ca1e35ba01",
       "title": "Josh Jones",
@@ -3778,6 +3798,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Xmas Compilation Show — speakers: Xmas Compilation Show Happy, Russell Howard
 - 2026-12-16 — Josh Jones — speakers: Josh Jones, Russell Howard
 - 2026-12-09 — Dr Karan Rajan — speakers: Karan Rajan, Russell Howard
 - 2026-12-02 — Jesse Burgess — speakers: Jesse Burgess, Russell Howard

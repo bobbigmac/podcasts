@@ -2,10 +2,10 @@
 
 - slug: `three-bean-salad`
 - source: `https://feeds.captivate.fm/three-bean-salad/`
-- fetched_at: `2026-12-16T05:56:34+00:00`
-- checked_at: `2026-12-16T05:56:34+00:00`
-- etag: `"b2b63-662b6014bfb65"`
-- last_modified: `Wed, 16 Dec 2026 01:15:05 GMT`
+- fetched_at: `2026-12-23T05:58:56+00:00`
+- checked_at: `2026-12-23T05:58:56+00:00`
+- etag: `"b3cc3-66342d23a860d"`
+- last_modified: `Wed, 23 Dec 2026 01:15:06 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://three-bean-salad.captivate.fm",
   "description": "A podcast from comedians Mike Wozniak, Henry Paker and Benjamin Partridge. Each week the three beans tackle a different theme, suggested by the listening audience.",
   "image_url": "https://artwork.captivate.fm/094ddcb6-a101-4950-9535-1fc0457a2f0c/d2ab872030e0f1f3a275b9a53574d8fc.jpg",
-  "fetched_at": "2026-12-16T05:56:34+00:00",
+  "fetched_at": "2026-12-23T05:58:56+00:00",
   "owners": [
     "Mike Wozniak",
     "Henry Paker",
@@ -29,6 +29,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d3b267a40e414485c53b0729138c08613c72c00e",
+      "title": "Ratmas 2026",
+      "published_at": "2026-12-23T01:15:00+00:00",
+      "link": "https://three-bean-salad.captivate.fm/episode/ratmas-2026",
+      "description": "Ratmas is upon us! Just for a special treat the Bean Machine has decided to unleash a recording of the Ratmas Live show recorded at London’s King’s Place with support from U2 reading The Wind In The Willows and doing all the voices (not included). GENUINE WARNING: this show features anecdotes about encounters between humans and rats and, while perhaps less blood-curdling than last year’s offering, a rat story is, at the end of the day, a rat story so this may not be your cup of tea. Many other types of cups of tea can be found over on Patreon or in the beans back-catalogue. Front-catalogue continues in the New Year. Thanks to Freddie Tapner for playing the piano. Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad New merch now available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com @beansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
+      "image_url": "https://artwork.captivate.fm/b8b7bf75-965d-4fb9-8097-e249375bf135/Ratmas-Special-Nose-Headlight.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/ac52971a-66e6-4caa-8e3d-1487244bd30a.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=ac52971a-66e6-4caa-8e3d-1487244bd30a",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "52855953",
+      "itunes_duration": "55:03",
+      "speakers": [
+        "Mike Wozniak",
+        "Henry Paker",
+        "Benjamin Partridge"
+      ],
+      "topics": [
+        "ratmas"
+      ]
+    },
     {
       "key": "1a1c7254e1df21be37304ba7dbe0229462254f8d",
       "title": "Humidity",
@@ -4738,6 +4758,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Ratmas 2026 — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-16 — Humidity — speakers: Punta Gorda, Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-09 — Dogs Again — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-02 — Nuts 'n' Seeds — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
