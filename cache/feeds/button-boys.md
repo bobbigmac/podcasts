@@ -2,9 +2,9 @@
 
 - slug: `button-boys`
 - source: `https://feeds.megaphone.fm/buttonboys`
-- fetched_at: `2026-12-17T00:03:19+00:00`
-- checked_at: `2026-12-17T00:03:19+00:00`
-- last_modified: `Thu, 17 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-24T01:28:21+00:00`
+- checked_at: `2026-12-24T01:28:21+00:00`
+- last_modified: `Thu, 24 Dec 2026 00:09:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/buttonboyspod",
   "description": "Friends, comedians and avid gamers Glenn Moore, Sarah Keyworth and Pierre Novellie sit down each week to discuss gaming. Button Boys offers unheard of recommendations, their worst gripes, nostalgia and much more in each episode plus bonus content for their dedicated Patreon supporters. If you love gaming and comedy you've come to the right place.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T00:03:19+00:00",
+  "fetched_at": "2026-12-24T01:28:21+00:00",
   "owners": [
     "Glenn Moore",
     "Sarah Keyworth",
@@ -29,6 +29,26 @@
     "games/video-games"
   ],
   "episodes": [
+    {
+      "key": "b66c3fc5a7a391f96816a8a8c15390dcb0154303",
+      "title": "The Butties 2026",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "link": null,
+      "description": "You've been patiently waiting all year, but the time has finally come. It's the 2026 annual Butties Awards. Move aside, EGOT. The BEGOT is now the hottest ticket in town. It wouldn't be an awards ceremony without categories and boy oh boy, do the Boys have categories. From Best Nightclub to Most Detailed Privates, we've got you covered. But before that, the Boys take an uncharacteristic deep dive into the announcements at the latest Game Awards. Legolas, The Simpsons, Disney characters and some other topics that aren't deeply rooted in their childhoods. And of course, they catch up on the games they've been playing this week, with Pierre back in alien Silicon Valley, Sarah joining forces with some magical mice and Glenn trying out a newly released retro-style, hard-as-nails cult hit. Merry Christmas and happy holidays from Pierre, Sarah, Glenn and Producer Ben! To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Games Mentioned in this week's episode: Grand Theft Auto VI Control Resonant Exodus Grand Theft Auto: San Andreas Command & Conquer Fallout 3 The Simpsons: Hit & Run BioShock Memento Mori Star Wars: Knights of the Old Republic Kingdom Hearts IV It Takes Another Two Hela: Of Mice & Magic Unravel It Takes Two Luigi's Mansion Sandustry Factorio Queen's Domain Demon's Souls King's Field Dark Souls Terra Invicta 9 Kings Fable My Arms Are Longer Now Prince of Persia: The Sands of Time Remake inKONBINI: One Store. Many Stories Darwin's Paradox! Penguin Colony Clive Barker's Hellraiser: Revival 007 First Light Call of Duty: Modern Warfare 4 Silent Hill: Townfall Hell Let Loose: Vietnam Cyberpunk 2077 Planet of Lana Marvel's Wolverine Big Hops Star Wars: Galactic Racer The Blood of Dawnwalker Resident Evil Requiem Bloodborne Crisol: Theater of Idols Rivage End of Abyss Gears of War: E-Day Mixtape Crimson Desert God of War The Lord of the Rings: Legolas Mewgenics Esoteric Ebb Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR7166768692.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3419",
+      "speakers": [
+        "Glenn Moore",
+        "Sarah Keyworth",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "butties"
+      ]
+    },
     {
       "key": "abfe985d51a4931ea6d61b5c7d798c09a49c95cf",
       "title": "Christmas with the Button Boys",
@@ -1780,6 +1800,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — The Butties 2026 — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-17 — Christmas with the Button Boys — speakers: Ho ho ho, Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-10 — Friends With Benefits: The Games We Loved But Never Owned — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-03 — The Rest Is Still Unwritten: Emergent Gameplay — speakers: Emergent Gameplay Welcome, Button Boys, Glenn Moore, Sarah Keyworth, Pierre Novellie
