@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-23T20:40:56+00:00`
-- checked_at: `2026-12-23T20:40:56+00:00`
-- etag: `W/"6f0f4-CGndL3huwaTqcQ1zPIT/cK1cXp4"`
+- fetched_at: `2026-12-24T10:18:28+00:00`
+- checked_at: `2026-12-24T10:18:28+00:00`
+- etag: `W/"6f63d-0/6OIgrSCayQYsBbevWxaB5T6tM"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,42 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-23T20:40:56+00:00",
+  "fetched_at": "2026-12-24T10:18:28+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "942ba21d2671d0f1dc35d53b04d9ca5a247ae262",
+      "title": "Josh Widdicombe Christmas #1 - James Acaster Classic Scrape 30, Elis James, Matthew Crosby",
+      "published_at": "2026-12-24T06:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-Christmas-1---James-Acaster-Classic-Scrape-30--Elis-James--Matthew-Crosby-e3utgdb",
+      "description": "James Acaster shares a Christmas Scrape, Elis joins Josh in the studio and Matthew Crosby reads from the autobiography of Des O' Connor.Broadcast on 23rd December 2013.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1798053090602-916e4e48831fa.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO1044485075.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "41771220",
+      "itunes_duration": "00:43:02",
+      "speakers": [
+        "Elis James",
+        "Matthew Crosby",
+        "James Acaster"
+      ],
+      "topics": [
+        "josh",
+        "widdicombe",
+        "christmas",
+        "james",
+        "acaster",
+        "classic",
+        "scrape",
+        "elis",
+        "matthew",
+        "crosby"
+      ]
+    },
     {
       "key": "df152e77df94dbdd0640079396834cad57169559",
       "title": "47 Adam and Joe - XFM - 2005.12.24 (Adam Buxton & Joe Cornish)",
@@ -6772,6 +6801,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — Josh Widdicombe Christmas #1 - James Acaster Classic Scrape 30, Elis James, Matthew Crosby — speakers: Elis James, Matthew Crosby, James Acaster
 - 2026-12-17 — 47 Adam and Joe - XFM - 2005.12.24 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-12-12 — 42 Adam and Joe - XFM - 2005.11.19 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-11 — 41 Adam and Joe - XFM - 2005.11.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm

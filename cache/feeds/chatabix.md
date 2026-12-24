@@ -2,9 +2,9 @@
 
 - slug: `chatabix`
 - source: `https://feeds.megaphone.fm/GLT7256806225`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc5OTQ4Mzk0ODA="`
+- fetched_at: `2026-12-24T10:18:28+00:00`
+- checked_at: `2026-12-24T10:18:28+00:00`
+- etag: `"djEuMi4wOjE3OTgwODEyMzk3MTM="`
 - last_modified: `Wed, 13 May 2026 02:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://shows.acast.com/chatabix",
   "description": "Joe Wilkinson & David Earl's Daily Podcast",
   "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-24T10:18:28+00:00",
   "owners": [
     "Joe Wilkinson",
     "David Earl"
@@ -29,6 +29,28 @@
     "chat"
   ],
   "episodes": [
+    {
+      "key": "294f8e4f6ffd31910d6a99d001675106e85d04b7",
+      "title": "S17 Ep 950: The Chatabix Christmas Quiz of the Year",
+      "published_at": "2026-12-24T03:00:00+00:00",
+      "link": "https://shows.acast.com/chatabix/episodes/s17-ep-950-tv-joes-quiz-of-2026",
+      "description": "Well it’s almost Christmas and TV Joe is here to wrap things up for us with his great big Quiz of 2026. But before all that, there’s news of two broken elbows, a whistle-stop review of our TV highlights and some dubious connections with famous musicians and footballers. Then it’s on with the quizzing - which this year appears to be coming from an old peoples home. Will David or Joe be victorious - stay tuned to find out… A very merry Christmas from us to all you lovely Chatabiscuits and we’ll see you again in the new year! FOR ALL THINGS CHATABIX'Y FOLLOW/SUBSCRIBE/CONTACT: YouTube Instagram TikTok Patreon Merch Email us at chatabix@yahoo.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a042bd3aeff4cb21ba01798/show-cover.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a042bd3aeff4cb21ba01798/e/6b24faecfc957d9d5e132584/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "87505188",
+      "itunes_duration": "1:31:09",
+      "speakers": [
+        "Joe Wilkinson",
+        "David Earl"
+      ],
+      "topics": [
+        "chatabix",
+        "christmas",
+        "quiz",
+        "year"
+      ]
+    },
     {
       "key": "3973f270398e16f4ba4196452333b12a006187b2",
       "title": "S17 Ep 949: Coffee Tasting and A Walk Around Bath",
@@ -17313,6 +17335,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — S17 Ep 950: The Chatabix Christmas Quiz of the Year — speakers: Joe Wilkinson, David Earl
 - 2026-12-23 — S17 Ep 949: Coffee Tasting and A Walk Around Bath — speakers: Joe Wilkinson, David Earl
 - 2026-12-22 — S17 Ep 948: A Voice Note And A Lot Of Nostalgia — speakers: Joe Wilkinson, David Earl
 - 2026-12-21 — S17 Ep 947 Vault Mondays: Guest - Former Red Arrow Pilot, Dan Lowes — speakers: Dan Lowes, Joe Wilkinson, David Earl

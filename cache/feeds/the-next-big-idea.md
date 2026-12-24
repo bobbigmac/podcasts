@@ -2,9 +2,9 @@
 
 - slug: `the-next-big-idea`
 - source: `https://feeds.megaphone.fm/LI1683199352`
-- fetched_at: `2026-12-17T13:00:01+00:00`
-- checked_at: `2026-12-17T13:00:01+00:00`
-- last_modified: `Thu, 17 Dec 2026 10:30:00 GMT`
+- fetched_at: `2026-12-24T10:18:28+00:00`
+- checked_at: `2026-12-24T10:18:28+00:00`
+- last_modified: `Thu, 24 Dec 2026 01:46:18 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://nextbigideaclub.com/",
   "description": "The Next Big Idea is a weekly series of in-depth interviews with the world’s leading thinkers. Join hosts Rufus Griscom and Caleb Bissinger — along with our curators, Malcolm Gladwell, Adam Grant, Susan Cain, and Daniel Pink — for conversations that might just change the way you see the world. New episodes every Monday and Thursday. For ad inquiries, please reach out to: Network+NBI@yapmedia.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/a6ab495a-883e-11ec-8c25-c7992afe5f38/image/09bc0267e5751affd95e56450e5e5d5b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T13:00:01+00:00",
+  "fetched_at": "2026-12-24T10:18:28+00:00",
   "owners": [
     "Rufus Griscom",
     "Caleb Bissinger"
@@ -27,6 +27,30 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "2801b08a85cec8c576855a32c098a60ac5358d91",
+      "title": "Flash Briefing: AGs Take On AI, GPT Reads Lips and Booze Is Back",
+      "published_at": "2026-12-21T10:30:00+00:00",
+      "link": null,
+      "description": "In our final Flash Briefing of the year, we dig into the bipartisan group of state attorneys general who are suing the biggest AI labs. Then we ask whether OpenAI's newest model can really guess your phone passcode just by watching your thumbs. And finally, a Swedish study gives us the scientific permission slip we've been waiting for: pour that second holiday cocktail. 🎥 The Next Big Idea is on YouTube! You can find our episodes ⁠here⁠ . 📱 Follow Rufus on ⁠LinkedIn⁠ , subscribe to our ⁠Substack⁠ , or send us an email at ⁠podcast@nextbigideaclub.com⁠ . 🤝 Support us by supporting our sponsors: Airwallex — Automate how your company receives, spends, and manages money. Get started at airwallex.com/goglobal Granola — If meetings are eating up your day, Granola is a no-brainer. You can try it totally free for three months — just head to granola.ai/idea Northwest Registered Agent — Don't pay hundreds or thousands of dollars for what you can get from Northwest for free. Start using free resources to build something amazing at northwestregisteredagent.com/NBIFree",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/YAP8449383463.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1481",
+      "speakers": [
+        "Flash Briefing",
+        "Rufus Griscom",
+        "Caleb Bissinger"
+      ],
+      "topics": [
+        "flash",
+        "briefing",
+        "reads",
+        "lips",
+        "booze"
+      ]
+    },
     {
       "key": "9ad1997f3f12dfe5b81fa3909e11cebed9af1b5d",
       "title": "The Co-Creation (Part 2): AI, Aliens and the Future of Life on Earth",
@@ -9001,6 +9025,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-21 — Flash Briefing: AGs Take On AI, GPT Reads Lips and Booze Is Back — speakers: Flash Briefing, Rufus Griscom, Caleb Bissinger
 - 2026-12-17 — The Co-Creation (Part 2): AI, Aliens and the Future of Life on Earth — speakers: Olivia Judson, Rufus Griscom, Caleb Bissinger
 - 2026-12-14 — The Co-Creation (Part 1): A Grand New Vision of the Nature of Life — speakers: Grand New Vision, Life There, Rufus Griscom, Caleb Bissinger
 - 2026-12-07 — Why You Should Do an Annual Life Review — speakers: Tiago Forte, Rufus Griscom, Caleb Bissinger

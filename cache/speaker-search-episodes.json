@@ -23753,6 +23753,28 @@
         "external": true
       },
       {
+        "feed_slug": "external:apple:c6031f1ae9bf",
+        "feed_title": "Hawksbee and Jacobs Daily",
+        "source_rss_url": "https://feeds.acast.com/public/shows/70927d7b-21c4-4c32-92e5-0c6de82d96ca",
+        "dedupe_key": "81a4757ce69a74a3d9091ec3112c18062d4b877e",
+        "episode_key": "81a4757ce69a74a3d9091ec3112c18062d4b877e",
+        "title": "A Fiddly Show",
+        "published_at": "2020-12-03T16:23:10Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Paul and Max are joined by former cricketer turned sports agent Luke Sutton as well as comedian Alex Horne. Max also took Cruyff or Binney to yet another level! Hosted on Acast. See acast.com/privacy for more information.",
+        "audio_url": "https://sphinx.acast.com/hawksbeeandjacobs/afiddlyshow/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/a-fiddly-show/id348889102?i=1000501227719&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Alex Horne"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:bb2224026702",
         "feed_title": "Ed Gamble & Matthew Crosby on Radio X",
         "source_rss_url": "https://feeds.captivate.fm/ed-gamble-matthew",

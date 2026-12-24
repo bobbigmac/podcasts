@@ -2,10 +2,10 @@
 
 - slug: `pottering-with-tom-allen`
 - source: `https://audioboom.com/channels/5160692.rss`
-- fetched_at: `2026-12-17T05:49:53+00:00`
-- checked_at: `2026-12-17T05:49:53+00:00`
+- fetched_at: `2026-12-24T10:18:28+00:00`
+- checked_at: `2026-12-24T10:18:28+00:00`
 - etag: `W/"2ca0cd599f18c18ea4bb33c49d10a511"`
-- last_modified: `Thu, 17 Dec 2026 05:08:34 GMT`
+- last_modified: `Thu, 24 Dec 2026 05:08:17 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.youtube.com/playlist?list=PL8UPnuAFhcFR8WjLQUSLBMr2k9jyCtkLY",
   "description": "Join Tom Allen as he invites you into his garden for a chat and a potter with some very special guests.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/96c95be4-12fa-11f1-a70f-779d3b6647d9/image/687eaa0f174bf28c3b1ea09ec627d8ff.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-17T05:49:53+00:00",
+  "fetched_at": "2026-12-24T10:18:28+00:00",
   "owners": [
     "Tom Allen"
   ],
@@ -27,6 +27,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "ac285a33d9da9918b507ca9760feeffe67d06e46",
+      "title": "Series Three: The Clippings | Part One",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "link": null,
+      "description": "Whilst Pottering is taking a little festive break, we’re bringing you some of the more horticultural highlights from the third series, some Clippings if you will. 🪴 Join us this week to hear from Jake Lambert, Dorothy Atkinson, Anna Haugh, Rev Richard Coles, Nina Conti, Ivo Graham, Sindhu Vee, Jenna Russell, Mark Gatiss and Uncle Andy. What a truly glorious gathering of guests! So, dust off those wellies, pour yourself a glass of egg nog, and join me in the garden for some Pottering. 🌿 Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR4646793599.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1869",
+      "speakers": [
+        "Tom Allen"
+      ],
+      "topics": [
+        "series",
+        "clippings"
+      ]
+    },
     {
       "key": "3d249919ea856d7823cba5ced0e90690dc776b66",
       "title": "Claire Richards",
@@ -1361,6 +1380,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — Series Three: The Clippings | Part One — speakers: Tom Allen
 - 2026-12-17 — Claire Richards — speakers: Claire Richards, Tom Allen
 - 2026-12-10 — Gaby Roslin — speakers: Gaby Roslin, Tom Allen
 - 2026-12-03 — Felicity Ward — speakers: Tom Allen

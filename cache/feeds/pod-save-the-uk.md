@@ -2,10 +2,10 @@
 
 - slug: `pod-save-the-uk`
 - source: `https://feeds.megaphone.fm/CROOKEDMEDIAINC1721577053`
-- fetched_at: `2026-12-17T05:49:53+00:00`
-- checked_at: `2026-12-17T05:49:53+00:00`
-- etag: `W/"d68afd619bfecea0a6c4a336f7ae1689"`
-- last_modified: `Thu, 17 Dec 2026 02:04:00 GMT`
+- fetched_at: `2026-12-24T10:18:28+00:00`
+- checked_at: `2026-12-24T10:18:28+00:00`
+- etag: `W/"01380c2b8dd2a2b29b25ed9583bb0ff0"`
+- last_modified: `Tue, 22 Dec 2026 05:04:55 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://crooked.com/podcast-series/pod-save-the-uk/",
   "description": "Pod Save the UK is your weekly fix of political news, big ideas and a shot of inspiration. Each week hosts, comedian Nish Kumar and journalist Coco Khan are joined by politicians, experts, and famous friends to unpick the latest news, look for solutions, and inspire action. From Crooked Media – the creators of Pod Save America – tune in to new episodes of Pod Save the UK every Thursday wherever you pod.",
   "image_url": "https://audioboom.com/i/43625311/s=1400x1400/el=1/rt=fill.png",
-  "fetched_at": "2026-12-17T05:49:53+00:00",
+  "fetched_at": "2026-12-24T10:18:28+00:00",
   "owners": [
     "Nish Kumar",
     "Coco Khan"
@@ -677,10 +677,10 @@
       "link": "https://audioboom.com/posts/8920527",
       "description": "As Ben Rhodes says on this week’s episode, “we’re in a revolutionary moment globally”. Joining Nish and Coco from sister show Pod Save the World, Ben shares (and despairs) about the state of UK and US politics, and tells us what we can take from the Democrats’ disaster of 2024. Isn’t it time that progressives got their own populist? Plus, we hear about Ben’s new book, ‘All We Say’, tracing American history through some of its most famous–and infamous–speeches. We talk to him about the similarities between Britain and America both losing their way when it comes to national identity, and how our leaders need to tell it like it is. We can handle the truth! Also on the show: New Statesman Editor Tom McTague dissects Starmer’s swan song, explains his last minute decision not to challenge Burnham for leadership, and sets out why it all went wrong for a man who won a landslide victory less than two years ago. USEFUL LINKS Grab a copy of Ben’s new book, All We Say: https://www.penguin.co.uk/books/470622/all-we-say-by-rhodes-ben/9781847928887 Ailbhe Rea’s recent piece in the New Statesman: https://www.newstatesman.com/politics/labour/2026/06/what-happens-now Tom McTague’s interview with Keir Starmer: https://www.newstatesman.com/politics/2025/06/what-keir-starmer-cant-say GUESTS Ben Rhodes Tom McTague CHECK OUT THESE DEALS FROM OUR SPONSORS SAILY: https://www.saily.com/podsave HRF Power Plays: Search Power Plays wherever you get your podcasts. VANTA: https://www.vanta.com/PSTUK WISE: https://www.wise.com BT: Search ‘Why BT’ to find out more. Pod Save the UK is an Intelligence Squared production for Crooked Media. Get in touch - contact us via email: podsavetheuk@crooked.com we’d love to hear from you as we plan to do a mailbag episode soon: end any questions, thoughts, or musings our way! Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43712998/s=1400x1400/el=1/rt=fill.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8920527.mp3?modified=1783984613&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8920527.mp3?modified=1797915891&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "3923",
+      "itunes_duration": "3511",
       "speakers": [
         "Ben Rhodes",
         "Nish Kumar",
