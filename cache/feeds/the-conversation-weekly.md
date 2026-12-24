@@ -2,10 +2,10 @@
 
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
-- fetched_at: `2026-12-17T19:44:45+00:00`
-- checked_at: `2026-12-17T19:44:45+00:00`
-- etag: `"276367-662d67c5e25e4"`
-- last_modified: `Thu, 17 Dec 2026 16:00:09 GMT`
+- fetched_at: `2026-12-24T18:43:46+00:00`
+- checked_at: `2026-12-24T18:43:46+00:00`
+- etag: `"2778f2-6634f2f95f521"`
+- last_modified: `Wed, 23 Dec 2026 16:00:12 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
   "description": "A show for curious minds, from The Conversation. Each week, host Gemma Ware speaks to an academic expert about a topic in the news to understand how we got here.",
   "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
-  "fetched_at": "2026-12-17T19:44:45+00:00",
+  "fetched_at": "2026-12-24T18:43:46+00:00",
   "owners": [
     "Gemma Ware"
   ],
@@ -27,6 +27,24 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "fb783d58771062ca5bdde531210f3f3360a1fd1d",
+      "title": "Why we're all obsessed with dystopias",
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "link": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+      "description": "We’ve become remarkably good at imagining how the world might go wrong. From TV series like Severance, Black Mirror, or the new Blade Runner 2099, to film franchises like Dune or The Hunger Games, and even the winner of this year’s Booker Prize, the novel The End of Everything by M. John Harrison – some of the biggest cultural phenomena of the 21st century have been dystopian. At a time when we’re already anxious about artificial intelligence, climate change and the prospect of another pandemic, why do we choose to spend our downtime immersing ourselves in fictional worlds where things get even worse? In this episode, we explore our cultural obsession with dystopian storytelling with Matt Leggatt , a senior lecturer in English and American literature at the University of Winchester in the UK. This episode was written and produced by Gemma Ware. Our executive producer of podcasts is Grace Jennings-Edquist. Sound mixing is by Michelle Macklem, and our theme music is by Neeta Sarl. Ashlynne McGhee is our head of editorial innovation, and Misha Ketchell and Stephen Khan are our editors-in-chief. The Conversation is a nonprofit news outlet dedicated to sharing the work of academic experts with a wider audience. If you like what we do, please consider supporting us. How ‘eco‑dystopian’ novels from Asia and Africa are pushing boundaries The End of Everything by M. John Harrison wins the 2026 Booker prize – a wonder of weird fiction for our incomprehensible times What would world collapse look like? These six post‑apocalyptic novels imagine it very differently Mentioned in this episode: Donation",
+      "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/daa0e0c5-c2db-4637-ac01-68315e741632.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "37804449",
+      "itunes_duration": "26:15",
+      "speakers": [
+        "Gemma Ware"
+      ],
+      "topics": [
+        "dystopia"
+      ]
+    },
     {
       "key": "050a367d35e38deb5c01fcfabc2161dc938e6c10",
       "title": "Can we power AI data centres without burning more fossil fuels?",
@@ -6592,6 +6610,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-23 — Why we're all obsessed with dystopias — speakers: Gemma Ware
 - 2026-12-17 — Can we power AI data centres without burning more fossil fuels? — speakers: Gemma Ware
 - 2026-12-10 — Nobel laureate Francis Halzen on turning Antarctic ice into a telescope — speakers: Francis Halzen, Gemma Ware
 - 2026-12-03 — AI poses existential questions for scientists — speakers: Gemma Ware

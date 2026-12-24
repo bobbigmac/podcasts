@@ -2,9 +2,9 @@
 
 - slug: `the-next-big-idea`
 - source: `https://feeds.megaphone.fm/LI1683199352`
-- fetched_at: `2026-12-24T10:18:28+00:00`
-- checked_at: `2026-12-24T10:18:28+00:00`
-- last_modified: `Thu, 24 Dec 2026 01:46:18 GMT`
+- fetched_at: `2026-12-24T18:43:46+00:00`
+- checked_at: `2026-12-24T18:43:46+00:00`
+- last_modified: `Thu, 24 Dec 2026 10:30:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://nextbigideaclub.com/",
   "description": "The Next Big Idea is a weekly series of in-depth interviews with the world’s leading thinkers. Join hosts Rufus Griscom and Caleb Bissinger — along with our curators, Malcolm Gladwell, Adam Grant, Susan Cain, and Daniel Pink — for conversations that might just change the way you see the world. New episodes every Monday and Thursday. For ad inquiries, please reach out to: Network+NBI@yapmedia.com",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/a6ab495a-883e-11ec-8c25-c7992afe5f38/image/09bc0267e5751affd95e56450e5e5d5b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-24T10:18:28+00:00",
+  "fetched_at": "2026-12-24T18:43:46+00:00",
   "owners": [
     "Rufus Griscom",
     "Caleb Bissinger"
@@ -27,6 +27,28 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "4d59caa021bdc197c1e79b79636beecd0edc069b",
+      "title": "Best Of: An Obituary Writer’s Guide to Living",
+      "published_at": "2026-12-24T10:30:00+00:00",
+      "link": null,
+      "description": "For two decades, Ann Wroe has written weekly obituaries for The Economist. Some of her subjects are luminaries (Queen Elizabeth II, Paul Newman). Others are little-knowns (cheesemakers, storm chasers, typewriter repairmen). But all of them, in Ann’s words, “have enhanced the world by their existence.” Her obituaries are celebrations of life, and Ann is a soul-catcher — souls, for her, being the best word for the “unique and essential part of ourselves, our self-conscious and transcendent core.” It’s a job that requires empathy, patience, almost tactile curiosity, and, well, love. It’s a job from which we can all learn a great deal. (This episode first aired in November 2024.) 📕 Lifescapes: A Biographer’s Search for the Soul 🎥 The Next Big Idea is on YouTube! You can find our episodes ⁠here⁠ . 📱 Follow Rufus on ⁠LinkedIn⁠ , subscribe to our ⁠Substack⁠ , or send us an email at ⁠podcast@nextbigideaclub.com⁠ . 🤝 Support us by supporting our sponsors: Airwallex — Automate how your company receives, spends, and manages money. Get started at airwallex.com/goglobal Granola — If meetings are eating up your day, Granola is a no-brainer. You can try it totally free for three months — just head to granola.ai/idea",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/YAP2270490881.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3199",
+      "speakers": [
+        "Ann Wroe",
+        "Rufus Griscom",
+        "Caleb Bissinger"
+      ],
+      "topics": [
+        "obituary",
+        "writer",
+        "guide"
+      ]
+    },
     {
       "key": "2801b08a85cec8c576855a32c098a60ac5358d91",
       "title": "Flash Briefing: AGs Take On AI, GPT Reads Lips and Booze Is Back",
@@ -9025,6 +9047,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — Best Of: An Obituary Writer’s Guide to Living — speakers: Ann Wroe, Rufus Griscom, Caleb Bissinger
 - 2026-12-21 — Flash Briefing: AGs Take On AI, GPT Reads Lips and Booze Is Back — speakers: Flash Briefing, Rufus Griscom, Caleb Bissinger
 - 2026-12-17 — The Co-Creation (Part 2): AI, Aliens and the Future of Life on Earth — speakers: Olivia Judson, Rufus Griscom, Caleb Bissinger
 - 2026-12-14 — The Co-Creation (Part 1): A Grand New Vision of the Nature of Life — speakers: Grand New Vision, Life There, Rufus Griscom, Caleb Bissinger
