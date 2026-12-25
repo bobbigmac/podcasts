@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- last_modified: `Wed, 23 Dec 2026 04:37:28 GMT`
+- fetched_at: `2026-12-25T10:28:29+00:00`
+- checked_at: `2026-12-25T10:28:29+00:00`
+- last_modified: `Fri, 25 Dec 2026 04:36:43 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-25T10:28:29+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "ae4d27cf5f051e56526376e7f94b1e4ec48744d6",
+      "title": "Please Keep Me Anonymous with Carl Hutchinson",
+      "published_at": "2026-12-25T04:30:00+00:00",
+      "link": null,
+      "description": "Merry Christmas Everyone! Chris and Rosie are joined by Chris’ mate and comedian Carl Hutchinson. He’s got a blue tick, don’t you know! In this episode, Chris proves he's Golf obsessed, while Carl shares brilliant anecdotes from his time on tour. Rev the Jaguar! Carl’s podcast with fellow comedian Jason Cook, Things You Didn’t Know , is available wherever you get your podcasts. For tickets to Car's Tour visit Carlhutchinson.net If you want to get involved and have your stories and voice notes featured on the podcast, get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/52eb1a64-f893-11f1-9e45-e341827deb61/image/fa98361c52fa4feaf03c10f2582ae9a8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR1576443953.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2546",
+      "speakers": [
+        "Carl Hutchinson",
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "anonymous",
+        "carl",
+        "hutchinson"
+      ]
+    },
     {
       "key": "ca9c9737b551f3b95218a7e62739f050ac682105",
       "title": "Please Keep Me Anonymous with Steph and Angela",
@@ -9775,6 +9797,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — Please Keep Me Anonymous with Carl Hutchinson — speakers: Carl Hutchinson, Chris Ramsey, Rosie Ramsey
 - 2026-12-23 — Please Keep Me Anonymous with Steph and Angela — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-18 — It's the thought that counts... or is it? — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-16 — Please Keep Me Anonymous with Daisy May Cooper — speakers: Daisy May Cooper, Chris Ramsey, Rosie Ramsey

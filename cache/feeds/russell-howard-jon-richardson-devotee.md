@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-24T10:18:28+00:00`
-- checked_at: `2026-12-24T10:18:28+00:00`
-- etag: `W/"6f63d-0/6OIgrSCayQYsBbevWxaB5T6tM"`
+- fetched_at: `2026-12-25T10:28:29+00:00`
+- checked_at: `2026-12-25T10:28:29+00:00`
+- etag: `W/"6f1cc-7e5EM4ggwMw6diwEMsIEax55Ta8"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-24T10:18:28+00:00",
+  "fetched_at": "2026-12-25T10:28:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -299,27 +299,6 @@
         "educating",
         "ricky",
         "gervais"
-      ]
-    },
-    {
-      "key": "8edcc1477496dac5993c57a4878b301c86737f71",
-      "title": "24 Adam and Joe - XFM - 2005.03.12 (Adam Buxton & Joe Cornish)",
-      "published_at": "2026-11-26T07:00:00+00:00",
-      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/24-Adam-and-Joe---XFM---2005-03-12-Adam-Buxton--Joe-Cornish-e3t1m2h",
-      "description": "NEW RSK FEED: https://open.spotify.com/episode/47IBW7aeWlaBarGpi0RlpJ?si=Wmy9nJoPTym25IBE-0TptQ",
-      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1795649403870-22d9564b48ca1.jpg",
-      "enclosure_url": "https://traffic.megaphone.fm/APO8868386145.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "43226417",
-      "itunes_duration": "00:44:32",
-      "speakers": [
-        "Joe Xfm",
-        "Joe Cornish"
-      ],
-      "topics": [
-        "adam",
-        "buxton",
-        "cornish"
       ]
     },
     {
@@ -6814,7 +6793,6 @@
 - 2026-12-02 — 32 Adam and Joe - XFM - 2005.05.21 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-12-02 — 31 Adam and Joe - XFM 2005.05.14 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-29 — Fall Asleep to All of Karl Pilkingtons Educating Ricky with Ricky Gervais — speakers: Ricky Gervais
-- 2026-11-26 — 24 Adam and Joe - XFM - 2005.03.12 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
 - 2026-11-26 — 23 Adam and Joe - XFM - 2005.03.05 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm
 - 2026-11-25 — Fall Asleep to Karl Pilkington, Ricky Gervais & Stephen Merchant - Level Audio — speakers: Karl Pilkington, Stephen Merchant Level Audio
 - 2026-11-25 — 22 Adam and Joe - XFM - 2005.02.26 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm

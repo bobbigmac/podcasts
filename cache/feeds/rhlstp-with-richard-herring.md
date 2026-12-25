@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc5OTgyNTkzNjQ="`
+- fetched_at: `2026-12-25T10:28:29+00:00`
+- checked_at: `2026-12-25T10:28:29+00:00`
+- etag: `"djEuMi4wOjE3OTgxNzEwNTkyNjY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-25T10:28:29+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "456433676cd7f5adbd91ff68df3a452b410b56ff",
+      "title": "Best of RHLSTP 2026 - Part 3",
+      "published_at": "2026-12-25T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 3 - Merry Christmas one and all! We couldn't make much sense of your Christmas list, so we just picked up another one of those RHLSTP compilations. We think you enjoyed that two days ago, and two days before that, right? Look, it's even got your favourites, Jameela Jamil on blagging becoming a DJ and David Mitchell talking about hell! Oh, no, come back... SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806788877-608d85b8-8ef3-4179-94da-98fd2833ce62.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285acf18da88b9f555ae92/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "24506827",
+      "itunes_duration": "51:03",
+      "speakers": [
+        "Merry Christmas",
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
     {
       "key": "0c014adee12b9e72cc26a3fa98239a441c9dc745",
       "title": "Best of RHLSTP 2026 - Part 2",
@@ -25143,6 +25162,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — Best of RHLSTP 2026 - Part 3 — speakers: Merry Christmas, Richard Herring
 - 2026-12-23 — Best of RHLSTP 2026 - Part 2 — speakers: Richard Herring
 - 2026-12-21 — Best of RHLSTP 2026 - Part 1 — speakers: Santa Claus, Richard Herring
 - 2026-12-20 — Rich and Ally's Craven Newsround Compilation - "Anal Polyps" — speakers: Craven Newsround Compilation, Anal Polyps, Richard Herring

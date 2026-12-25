@@ -2,10 +2,10 @@
 
 - slug: `all-killa-no-filla`
 - source: `https://allkillanofilla.libsyn.com/rss`
-- fetched_at: `2026-12-19T12:01:19+00:00`
-- checked_at: `2026-12-19T12:01:19+00:00`
-- etag: `"bc118461af0b52b353606cfdfa459dbc"`
-- last_modified: `Sat, 19 Dec 2026 08:27:42 GMT`
+- fetched_at: `2026-12-25T10:28:29+00:00`
+- checked_at: `2026-12-25T10:28:29+00:00`
+- etag: `"3d2a049809b7b93219f166bddc676321"`
+- last_modified: `Fri, 25 Dec 2026 06:06:12 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://allkillanofilla.podomatic.com",
   "description": "Join comedians Rachel Fairburn and Kiri Pritchard - McLean as they explore a shared passion, serial killers. Each episode the pair will talk all things murder and macabre and have a right laugh doing it.",
   "image_url": "https://static.libsyn.com/p/assets/f/7/f/0/f7f0f9cb9da4b5bb16c3140a3186d450/All_Killa_logo_copy.png",
-  "fetched_at": "2026-12-19T12:01:19+00:00",
+  "fetched_at": "2026-12-25T10:28:29+00:00",
   "owners": [
     "Kiri Pritchard-McLean",
     "Rachel Fairburn"
@@ -29,6 +29,27 @@
     "true-crime"
   ],
   "episodes": [
+    {
+      "key": "5b24db919302d39c6e91cb39d796a83420a9f965",
+      "title": "All Killa No Filla - Episode 136 - The Final Episode",
+      "published_at": "2026-12-25T06:00:00+00:00",
+      "link": "https://allkillanofilla.libsyn.com/all-killa-no-filla-episode-136-the-final-episode",
+      "description": "Join comedians Rachel Fairburn and Kiri Pritchard-McLean as they explore a shared passion, serial killers. Each episode the pair will talk all things murder and macabre and have a right laugh doing it. Or should that be, the pair did talk all things murder? Because the time for cases is over. The notebooks have been stashed away. The streaming subscriptions have been cancelled. The merch dumped in the nearest charity shop. In this final ever episode, legends from across the world provide the source material with hilarious memories and burning questions. Will there be some tears? Maybe. Will there be some laughs? Definitely. Will Rachel be glad to finally turn her back on dry bumming? Poor choice of words... Merry Christmas, Nadolig Llawen, and farewell x",
+      "image_url": "https://static.libsyn.com/p/assets/f/b/4/1/fb415fd620828cd327a2322813b393ee/All_Killa_title_card-20261218-nu3vlps62y.jpg",
+      "enclosure_url": "https://traffic.libsyn.com/secure/allkillanofilla/All_Killa_No_Filla_-_Episode_136_-_The_Final_Episode_mixdown.mp3?dest-id=459476",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "248890270",
+      "itunes_duration": "02:52:50",
+      "speakers": [
+        "Rachel Fairburn",
+        "Kiri Pritchard-McLean"
+      ],
+      "topics": [
+        "killa",
+        "filla",
+        "final"
+      ]
+    },
     {
       "key": "788b7fc93e487d2dd9e22e6defc2754df5e26943",
       "title": "All Killa No Filla - Episode 135 - Jack the Stripper",
@@ -4568,6 +4589,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — All Killa No Filla - Episode 136 - The Final Episode — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-11-30 — All Killa No Filla - Episode 135 - Jack the Stripper — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-10-31 — All Killa No Filla - Episode 134 - Halloween Special Part 2 - Albert Pierrepoint — speakers: Rachel Fairburn, Kiri Pritchard-McLean
 - 2026-10-31 — All Killa No Filla - Episode 134 - Halloween Special Part 1 - Albert Pierrepoint — speakers: Rachel Fairburn, Kiri Pritchard-McLean
