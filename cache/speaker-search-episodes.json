@@ -28299,6 +28299,28 @@
     ],
     "stewart-lee": [
       {
+        "feed_slug": "external:apple:86e8d6833f90",
+        "feed_title": "Strong Message Here",
+        "source_rss_url": "https://podcasts.files.bbci.co.uk/m0024cp6.rss",
+        "dedupe_key": "88fface33248cac2a6f0548316722d98a4e3ad24",
+        "episode_key": "88fface33248cac2a6f0548316722d98a4e3ad24",
+        "title": "Listeners' Strong Messages (with Stewart Lee and Natalie Haynes)",
+        "published_at": "2026-12-23T19:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Twas the night before Christmas, and up on the shelf, was a hessian mailbag, for Stewart, the elf.\nThat's right, it's festive mailbag time, and Stewart and Natalie join Armando in his grotto to deal with some of the words and phrases that have been bothering our listeners.\nWe also get to find out about Stewart's other ",
+        "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvcypz.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/listeners-strong-messages-with-stewart-lee-and/id1774462541?i=1000809115389&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Stewart Lee"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:c3609c3b7c4f",
         "feed_title": "Class Clown",
         "source_rss_url": "https://feeds.megaphone.fm/APL3984327377",
@@ -31308,6 +31330,28 @@
         "feed_image_url": null,
         "description": "Filmmaker Werner Herzog's journal Of Walking in Ice is the subject of this episode, recorded at the End of the Road festival at Larmer Tree Gardens in Dorset on September 1st 2019. Joining John and Andy is writer and critic Luke Turner (Out of the Woods). Other books under discussion are Time Lived, Without Its Flow by",
         "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6314108607.mp3?updated=1689873632",
+        "link_url": "https://podcasts.apple.com/gb/podcast/of-walking-in-ice-by-werner-herzog/id1063252175?i=1000449940383&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Stewart Lee"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
+        "feed_slug": "external:apple:44fe54e43519",
+        "feed_title": "Backlisted",
+        "source_rss_url": "https://anchor.fm/s/11bb9da04/podcast/rss",
+        "dedupe_key": "3bcc1d79d689d755254f521a16e560af2edd1db1",
+        "episode_key": "3bcc1d79d689d755254f521a16e560af2edd1db1",
+        "title": "Of Walking in Ice by Werner Herzog",
+        "published_at": "2019-09-16T06:00:26Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Filmmaker Werner Herzog's journal Of Walking in Ice is the subject of this episode, recorded at the End of the Road festival at Larmer Tree Gardens in Dorset on September 1st 2019. Joining John and Andy is writer and critic Luke Turner (Out of the Woods). Other books under discussion are Time Lived, Without Its Flow by",
+        "audio_url": "https://anchor.fm/s/11bb9da04/podcast/play/131943312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440148015-44100-2-12e6e61351932bed.mp3",
         "link_url": "https://podcasts.apple.com/gb/podcast/of-walking-in-ice-by-werner-herzog/id1063252175?i=1000449940383&uo=4",
         "duration_seconds": null,
         "enclosure_bytes": null,
@@ -35377,6 +35421,28 @@
       }
     ],
     "nish-kumar": [
+      {
+        "feed_slug": "external:apple:5b707c818a78",
+        "feed_title": "Top Stories!",
+        "source_rss_url": "https://rss.pdrl.fm/4128f0/feeds.acast.com/public/shows/6310d4dfae5d1300124c4e12",
+        "dedupe_key": "34868a687f8d742552003ce43f554c62ee3c4aff",
+        "episode_key": "34868a687f8d742552003ce43f554c62ee3c4aff",
+        "title": "UK Government Away Days",
+        "published_at": "2026-12-25T00:07:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Welcome back to Top Stories. The show where we delve into the archives of a previous Bugle issue this episode, we’re going back to February 24, 2018, Bugle issue. 4060 and Andy was joined alongside co-hosts Nish Kumar and Alice Fraser. Where they broke the Top Story that week, the countdown to \"Britain taking back cont",
+        "audio_url": "https://sphinx.acast.com/p/open/s/6310d4dfae5d1300124c4e12/e/6b297bd1657fc2eff7366280/media.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/uk-government-away-days/id1647976369?i=1000808761308&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Nish Kumar"
+        ],
+        "topics": [],
+        "external": true
+      },
       {
         "feed_slug": "external:apple:fd34618db7bf",
         "feed_title": "Scared To Dance Podcast",

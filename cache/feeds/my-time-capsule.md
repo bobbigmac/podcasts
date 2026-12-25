@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-21T05:37:26+00:00`
-- checked_at: `2026-12-21T05:37:26+00:00`
-- etag: `"djEuMi4wOjE3OTc4MTEzNTkzMTQ="`
+- fetched_at: `2026-12-25T01:18:46+00:00`
+- checked_at: `2026-12-25T01:18:46+00:00`
+- etag: `"djEuMi4wOjE3OTgwNzA1NTk0NDI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-21T05:37:26+00:00",
+  "fetched_at": "2026-12-25T01:18:46+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,75 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "5aa2222dffd2b41577f3d42b87040d50cb77f747",
+      "title": "Christmas Stories by Charles Dickens - Read by Michael Fenton Stevens",
+      "published_at": "2026-12-24T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/christmas-stories-by-charles-dickens-read-by-michael-fenton",
+      "description": "A Christmas gift from all of us at My Time Capsule. Michael Fenton Stevens reads four of Charles Dickens's lesser-known Christmas stories, written for the special Christmas editions of his magazine Household Words in 1852 and 1853, when Dickens imagined a group of friends gathered round the fire taking turns to tell a tale . Nobody's Story (1853, about 15 mins) - Dickens's sharp little parable about the ordinary working man history forgets, and the great and the good who never listen to him . The Poor Relation's Story (1852, about 26 mins) - the family's poor relation, who happens to be called Michael, tells the company about his contented life, though not everything is quite as it seems . The Child's Story (1852, about 10 mins) - a short, moving fable of a traveller's journey from childhood to old age, and the companions who join and leave him along the way . The Schoolboy's Story (1853, about 24 mins) - the tale of Old Cheeseman, the boy who grew up at his school and became one of its masters, and how his old schoolfellows turned on him . Pour yourself something warm, pull up a chair by the fire and enjoy. Merry Christmas from Michael and John, and thank you for listening this year . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music from #Uppbeat (free for Creators!): https://uppbeat.io/t/brock-hewitt-stories-in-sound/joy-to-the-world License code: HCAE9GFVEVQJ5HSM . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1797612300729-512dfd5c-ca22-4bdb-961e-b4e5055fd604.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b256439ad7843f389558c79/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "90582642",
+      "itunes_duration": "1:15:28",
+      "speakers": [
+        "Charles Dickens Read",
+        "Michael Fenton Stevens",
+        "Charles Dic"
+      ],
+      "topics": [
+        "christmas",
+        "stories",
+        "charles",
+        "dickens",
+        "read",
+        "michael",
+        "fenton",
+        "stevens"
+      ]
+    },
+    {
+      "key": "a4176bb50a0e0cda1d0b39411404ccd2a158472e",
+      "title": "My Christmas Time Capsule 2026 - Part 2",
+      "published_at": "2026-12-24T00:01:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/my-christmas-time-capsule-2026-part-2",
+      "description": "WARNING: ADULT CHAT ABOUT ST NICK! Uncanny's Danny Robins, Think of a Number's Johnny Ball, broadcaster Iain Lee, Olympic medallist Eilidh Doyle, The Repair Shop's Mark Stuckey, Outlander and Upstart Crow actor Tim Downie, Brookside's Julie Peasgood, Poldark and Brideshead Revisited actor Richard Hope, Casualty co-creator Paul Unwin, former BBC One and ITV boss Peter Fincham, BBC New Comedy Award winner Eli Hart, award-winning comedian Milo Edwards and running writer Lisa Jackson are the guests in part two of our festive special. Michael Fenton Stevens has asked thirteen more of his favourite people for just one thing each: the part of Christmas they'd wrap up and save forever, or the part they'd dig a hole in the garden for . Paul Unwin talks about Loughborough Community Centre @ Max Roach, the Brixton charity where he spends time every Christmas and which supports hundreds of local children and families. Find out more or donate here: https://lccmaxroach.co.uk/ . Missed part 1? It's in the feed now, with Charlie Higson, David Arnold, Cathy Shipton, Tim Bentinck and more . The Dig is back on New Year's Day. Send us your questions and your best and worst Christmas present stories: https://mytimecapsulepodcast.com/dig.html . Merry Christmas from Michael and John, and thank you for listening this year . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1797868569388-216424ff-c19d-4744-b34a-da32cd05c7ef.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b294c89ff6cb79ec84d4a49/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "73609320",
+      "itunes_duration": "1:01:20",
+      "speakers": [
+        "Danny Robins",
+        "Johnny Ball"
+      ],
+      "topics": [
+        "christmas",
+        "time",
+        "capsule"
+      ]
+    },
+    {
+      "key": "36cf3f56751de690581a15aacde4d6d0e633765a",
+      "title": "My Christmas Time Capsule 2026 - Part 1",
+      "published_at": "2026-12-23T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/my-christmas-time-capsule-2026-part-1",
+      "description": "WARNING: ADULT CHAT ABOUT ST NICK! The Fast Show's Charlie Higson, James Bond composer David Arnold, Casualty's Cathy Shipton, The Archers' Tim Bentinck and Sunny Ormonde, magician Ben Hanlin, impressionist Lewis Macleod, My Parents Are Aliens star Carla Mendonça, Live at the Apollo comedian Scott Bennett, Spitting Image's Jessica Martin and Michael's little brother Patrick Stevens are the guests in part one of our two-part festive special. Michael Fenton Stevens asks them for something they love about Christmas and want to keep forever, or something they'd happily bury next to the Brussels sprouts . Jessica Martin's new novel, Mud, Myth and Murder, the first of the Martha Weston Mysteries, is out now: https://www.waterstones.com/book/9781066785100 . Part 2 is out on Christmas Eve, with Danny Robins, Johnny Ball, Iain Lee, Tim Downie and many more. Merry Christmas from Michael and John . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1797868016636-a60369f9-76d1-4cdd-b577-9f16472e1af7.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b294b9eff6cb79ec84ce112/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "56343426",
+      "itunes_duration": "46:56",
+      "speakers": [
+        "Charlie Higson",
+        "David Arnold"
+      ],
+      "topics": [
+        "christmas",
+        "time",
+        "capsule"
+      ]
+    },
     {
       "key": "9b588e0b7ae402574b7c8e89a7dcc53b291b4792",
       "title": "Ep. 619 - Liv Andrusier - Olivier-nominated actress starring in Call the Midwife: Sisters in Arms",
@@ -14168,6 +14237,9 @@
 
 ## Episodes (newest first)
 
+- 2026-12-24 — Christmas Stories by Charles Dickens - Read by Michael Fenton Stevens — speakers: Charles Dickens Read, Michael Fenton Stevens, Charles Dic
+- 2026-12-24 — My Christmas Time Capsule 2026 - Part 2 — speakers: Danny Robins, Johnny Ball
+- 2026-12-23 — My Christmas Time Capsule 2026 - Part 1 — speakers: Charlie Higson, David Arnold
 - 2026-12-21 — Ep. 619 - Liv Andrusier - Olivier-nominated actress starring in Call the Midwife: Sisters in Arms — speakers: Liv Andrusier
 - 2026-12-18 — My Time Capsule The Dig - Ep. 31 - With Milo Edwards (Mock the Week & The News Quiz writer, Trashfuture) — speakers: Milo Edwards
 - 2026-12-14 — Ep. 618 - Johnny Ball - TV presenter of Play School and Think of a Number — speakers: Johnny Ball TV, Johnny Ball

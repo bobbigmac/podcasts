@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc5ODQ3NTkyODU="`
+- fetched_at: `2026-12-25T01:18:46+00:00`
+- checked_at: `2026-12-25T01:18:46+00:00`
+- etag: `"djEuMi4wOjE3OTgxNTczMTkzMzc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-25T01:18:46+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,27 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "f6a7655eac13bad8c6fd22dd16ec8d2bb379d87f",
+      "title": "I Pity The Fools",
+      "published_at": "2026-12-25T00:08:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/i-pity-the-fools",
+      "description": "Welcome to the second half of the final Socially Distant Sports Bar before Christmas 2026, with Mike Bubbins, Elis James and Steff Garrero. This week, a discussion about B-Teams and C-Teams leads us rather neatly to the A-Team , as Steff brings in a documentary about one of the most recognisable television personalities of the 1980s. Then Elis rounds off the literary year with a book about a group of people who spend their weekends being shouted at by thousands of strangers. Football referees. Documentary of the Week Steff: Untold — Mr. T: I Pity the Fool Steff has chosen another instalment of Netflix's excellent Untold documentary series, this time telling the extraordinary story of Mr. T . The mohawk. The gold chains. The catchphrases. The man who became a global superstar as B. A. Baracus in The A-Team and Clubber Lang in Rocky III . But behind the larger-than-life character is the fascinating story of Laurence Tureaud, a man whose journey from a tough upbringing in Chicago to becoming one of the most recognisable faces on the planet was anything but straightforward. The documentary explores his extraordinary rise, the creation of the Mr. T persona and the life behind one of the great characters of 1980s popular culture. For anyone who grew up watching The A-Team , it's a magnificent trip down memory lane. And if you're Mike Bubbins, it's essentially compulsory viewing. We pity the fool who doesn't watch it. https://www.netflix.com/watch/81788481 Book of the Week Elis: The Impossible Job by William Ralston Elis has chosen a rather appropriate way to finish our year of sporting books. The Impossible Job: The Truly Unbelievable World of Football Referees by William Ralston is the winner of the 2026 William Hill Sports Book of the Year . And it's a fascinating look inside one of the most misunderstood jobs in sport. Ralston takes us into the world of professional football refereeing, exploring the pressure, scrutiny, abuse, decision-making and impossible expectations placed on the people responsible for keeping the game under control. What does it take to referee at the highest level? How do officials cope with making split-second decisions that will be replayed thousands of times? And why do football fans seem to believe that absolutely everyone in the stadium understands the laws better than the person with the whistle? It's a revealing, funny and occasionally disturbing insight into a profession where doing your job perfectly often means nobody notices you were there. And where making one mistake can mean millions of people know your name by teatime. https://amzn.eu/d/049DB3Ym Mr. T. Football referees. Two very different professions involving an extraordinary amount of shouting. That's it for the regular feed before Christmas. But if you want more, Part 3, Can You Hear The Porn I'm Watching? , is available exclusively to Distant Pod Bonus Club subscribers on Apple Podcasts , along with early and advert-free episodes every Tuesday. Thanks for listening, and Merry Christmas from Elis, Mike and Steff! 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b251ea31c379582cc0a543c/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "101819520",
+      "itunes_duration": "42:25",
+      "speakers": [
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "pity",
+        "fools"
+      ]
+    },
     {
       "key": "273270760dd4bd750948f594015e6ecf9058d6d4",
       "title": "Earnest, We're Freezing To Death",
@@ -16898,6 +16919,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — I Pity The Fools — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-23 — Earnest, We're Freezing To Death — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-20 — Rubbish Christmas Telly: Pint Size — speakers: Rubbish Christmas Telly, Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-18 — If It’s Good Enough for Beefheart — speakers: Mike Bubbins, Elis James, Steff Garrero
