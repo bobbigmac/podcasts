@@ -2,10 +2,10 @@
 
 - slug: `friday-night-comedy`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9pj.rss`
-- fetched_at: `2026-12-25T18:42:48+00:00`
-- checked_at: `2026-12-25T18:42:48+00:00`
-- etag: `"05559e3ea25e47b9ecbc8dd6fd177333"`
-- last_modified: `Thu, 24 Dec 2026 19:00:06 GMT`
+- fetched_at: `2026-12-26T01:09:50+00:00`
+- checked_at: `2026-12-26T01:09:50+00:00`
+- etag: `"f4cee5d98414a6f0fc11941e6571aca4"`
+- last_modified: `Fri, 25 Dec 2026 19:00:07 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9pj",
   "description": "Topical comedy from the sharpest satirical minds in the business. Listen first on BBC Sounds, every Friday. Is the news driving you up the wall? You’re not alone. Let the comedians take the strain and work out what’s been funny this week. Features BBC Radio 4’s The News Quiz, Dead Ringers, The Naked Week and Too Long; Didn’t Read. Listen on BBC Sounds, seven days earlier than anywhere else, and subscribe to make sure that you don’t miss an episode.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0mmyqmx.jpg",
-  "fetched_at": "2026-12-25T18:42:48+00:00",
+  "fetched_at": "2026-12-26T01:09:50+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,30 @@
     "radio"
   ],
   "episodes": [
+    {
+      "key": "025b27df20e0bb03f0fcbc655b5b20f050e3fb18",
+      "title": "Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers",
+      "published_at": "2026-12-25T19:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pv1c5v",
+      "description": "The Dead Ringers team return with the first of two Christmas specials. This week: Ten Year Plan, TV licence, tinsel, and turkey. And a well loved TV celebrity faces accusations of being a plasticine wrong ‘un. Cast: Jon Culshaw, Jan Ravens, Lewis MacLeod, Duncan Wisbey and Jess Robinson Producer: Jon Holmes Executive Producer: Richard Morris Production Coordinator: Giulia Lopes Mazzu Written by: Nev Fountain and Tom Jamieson, Laurence Howarth, Jon Holmes, Cooper Mawhinney Sweryt, Tom Coles, Sophie Dickson and Alice Bright Additional material: Claire Rammelkamp and Jon Holmes Dead Ringers is a BBC Studios production for Radio 4. It was created by Bill Dare.",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0mmyqmx.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pv1kpx.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27056000",
+      "itunes_duration": "1691",
+      "speakers": [
+        "Dead Ringers"
+      ],
+      "topics": [
+        "dead",
+        "ringers",
+        "christmas",
+        "specials",
+        "ding",
+        "dong",
+        "merrily"
+      ]
+    },
     {
       "key": "26bdf7b7a4b86b7d4e997413b272c57e107a90d9",
       "title": "The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham",
@@ -5463,6 +5487,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-25 — Dead Ringers Christmas Specials 2026: Ep 1. Ding Dong Merrily Dead Ringers — speakers: Dead Ringers
 - 2026-12-18 — The Naked Week 6. Licence Fee, Fi, Fo, Fum, I Smell The Blood Of Andy Burn-ham — speakers: Licence Fee Fi, Andrew Hunter Murray, Jon Holmes
 - 2026-12-11 — The Naked Week 5. This week's The Naked Week has been replaced by a repeat of Grand Designs — speakers: Andrew Hunter Murray, Jon Holmes
 - 2026-12-04 — The Naked Week 4. Brejoining the Brexit Brouhaha — speakers: Brexit Brouhaha, Andrew Hunter Murray, Jon Holmes
