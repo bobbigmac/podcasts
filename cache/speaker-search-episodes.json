@@ -32234,6 +32234,28 @@
     ],
     "lee-mack": [
       {
+        "feed_slug": "external:apple:0c80455443b0",
+        "feed_title": "Liverpool News Today | 2 Min News | The Daily News Now!",
+        "source_rss_url": "https://feeds.fastcast.ai/roanoke-daily-news-now.xml",
+        "dedupe_key": "4f1083d2464c4af107cd564f58468aaac5c4b5aa",
+        "episode_key": "4f1083d2464c4af107cd564f58468aaac5c4b5aa",
+        "title": "Tranmere Host Accrington • Lee Mack on Southport • King Charles Christmas Speech | Liverpool News",
+        "published_at": "2026-12-25T15:41:16Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "Tranmere Rovers host Accrington Stanley in League Two with the home side in stronger recent form, comedian Lee Mack discussed his life off-screen and why he will never perform in Southport, and King Charles delivered his Christmas speech.\n\n\n\n\n    ⸻\n\n\n\n\n    Stories & Sources\n\n\n\n\n    15:00 GMT 26 DecemberTranmere Rovers ",
+        "audio_url": "https://api.fastcast.ai/audio/38eda5dd-70bc-404f-95a7-9b0ed16f03ff.mp3",
+        "link_url": "https://podcasts.apple.com/gb/podcast/tranmere-host-accrington-lee-mack-on-southport-king/id1851353774?i=1000809398026&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "Lee Mack"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:d5a7e6acbb25",
         "feed_title": "The Romesh Ranganathan Show",
         "source_rss_url": "https://feeds.megaphone.fm/romesh",
