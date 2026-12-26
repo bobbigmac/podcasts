@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-26T01:09:50+00:00`
-- checked_at: `2026-12-26T01:09:50+00:00`
-- etag: `W/"6f674-jSMqxmHxc9AfylzJhuPlnLawLI8"`
+- fetched_at: `2026-12-26T17:40:19+00:00`
+- checked_at: `2026-12-26T17:40:19+00:00`
+- etag: `W/"6fb1e-mXBgZ8OuAoTiMkLHPfLcdi1AmtM"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,37 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-26T01:09:50+00:00",
+  "fetched_at": "2026-12-26T17:40:19+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "b7c97bcc95403aec5913d360ba8776f53881b98b",
+      "title": "Josh Widdicombe XFM Christmas 3 – James Acaster, Romesh Ranganathan",
+      "published_at": "2026-12-26T06:30:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Josh-Widdicombe-XFM-Christmas-3--James-Acaster--Romesh-Ranganathan-e3utgr1",
+      "description": "James Acaster plays another game of Call My Josh and Romesh Ranganathan joins them in the studio.22nd December 2014.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1798053401105-d023802c2830f8.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO7401258605.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "34217578",
+      "itunes_duration": "00:35:15",
+      "speakers": [
+        "James Acaster"
+      ],
+      "topics": [
+        "josh",
+        "widdicombe",
+        "christmas",
+        "james",
+        "acaster",
+        "romesh",
+        "ranganathan"
+      ]
+    },
     {
       "key": "6d7894328f4e5aee82814a96bade3c5dd28eacf2",
       "title": "Josh Widdicombe XFM Christmas part 2 – James Acaster, Rhys James",
@@ -6805,6 +6829,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-26 — Josh Widdicombe XFM Christmas 3 – James Acaster, Romesh Ranganathan — speakers: James Acaster
 - 2026-12-25 — Josh Widdicombe XFM Christmas part 2 – James Acaster, Rhys James — speakers: James Acaster, Rhys James Rhys James, Call My Josh
 - 2026-12-24 — Josh Widdicombe Christmas #1 - James Acaster Classic Scrape 30, Elis James, Matthew Crosby — speakers: Elis James, Matthew Crosby, James Acaster
 - 2026-12-17 — 47 Adam and Joe - XFM - 2005.12.24 (Adam Buxton & Joe Cornish) — speakers: Joe Xfm, Joe Cornish
