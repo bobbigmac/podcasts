@@ -2,8 +2,8 @@
 
 - slug: `the-lucy-porter-show`
 - source: `https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/`
-- fetched_at: `2026-12-20T12:11:11+00:00`
-- checked_at: `2026-12-20T12:11:11+00:00`
+- fetched_at: `2026-12-27T05:42:22+00:00`
+- checked_at: `2026-12-27T05:42:22+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-lucy-porter-show/",
   "image_url": "",
-  "fetched_at": "2026-12-20T12:11:11+00:00",
+  "fetched_at": "2026-12-27T05:42:22+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "fbade4d1f095cb87b4b9f54e94ae78a5964687bc",
+      "guid": "50ed741a-d4af-4318-b42f-399f385557e6",
+      "title": "The Lucy Porter Show (27th December)",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-lucy-porter-show-27th-december/",
+      "description": "Ever wondered what 'Woman's Hour' would be like if it were uncensored?",
+      "image_url": "https://mm.aiircdn.com/177/420888.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1798347784-the_lucy_porter_show.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=50ed741a-d4af-4318-b42f-399f385557e6&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "60d44e68bd93045321f67fc24d59af09a03e7e76",
       "guid": "fef8ce5a-2c0f-467e-988d-2f39d9fde3a9",
@@ -1825,6 +1838,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — The Lucy Porter Show (27th December)
 - 2026-12-20 — The Lucy Porter Show (20th December)
 - 2026-12-13 — The Lucy Porter Show (13th December)
 - 2026-12-06 — The Lucy Porter Show (6th December)

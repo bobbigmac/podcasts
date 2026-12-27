@@ -2,9 +2,9 @@
 
 - slug: `what-did-you-do-yesterday-with-max-rushden-david-odoherty`
 - source: `https://feeds.megaphone.fm/GLT5518536193`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc5OTg0Mzk2NTY="`
+- fetched_at: `2026-12-27T05:42:22+00:00`
+- checked_at: `2026-12-27T05:42:22+00:00`
+- etag: `"djEuMi4wOjE3OTgzNDQwMzk1NTc="`
 - last_modified: `Wed, 10 Jun 2026 09:22:33 GMT`
 - max_episodes_per_feed: `2000`
 
@@ -18,7 +18,7 @@
   "link": "https://feeds.acast.com/public/shows/what-did-you-do-yesterday",
   "description": "A podcast where people tell us what they did yesterday.... Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/show-cover.jpg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-27T05:42:22+00:00",
   "owners": [
     "Max Rushden",
     "David O'Doherty"
@@ -28,6 +28,27 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "faf345dc58bcefce722f916f1cdf8af8e2cc3946",
+      "title": "S6 EP16: Lloyd Griffith",
+      "published_at": "2026-12-27T04:00:00+00:00",
+      "link": "https://shows.acast.com/what-did-you-do-yesterday/episodes/s6-ep16-lloyd-griffith",
+      "description": "Joining us on this episode of '⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠What did you do yesterday?⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠' is the comedian, actor and presenter - Lloyd Griffith. We asked Lloyd what he did yesterday? He told us. That's it... enjoy! Are you 'IN IT FOR LIFE'? Sign up HERE if you are. You'll get early access to the episodes every week. An exclusive bonus episode each week! Pre-sale access to any WDYDY live shows. A tea-towel designed by legendary cartoonist David Squires. Join the yesterday revolution... https://yesterdaypod.supportingcast.fm/ Get in touch with the show: EMAIL: WHATDIDYOUDOYESTERDAYPOD@GMAIL.COM Follow us on Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@yesterdaypod⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ A 'Keep It Light Media' Production Sales and general enquiries: HELLO@KEEPITLIGHTMEDIA.COM Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6a2be260126ad95c2367834c/1798287456824-dfd66edb-c47b-425c-9010-acc266b13a8c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/6a2be260126ad95c2367834c/e/6b2fb2e3526200ae1865b333/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "171398729",
+      "itunes_duration": "1:11:17",
+      "speakers": [
+        "Lloyd Griffith",
+        "Max Rushden",
+        "David O'Doherty"
+      ],
+      "topics": [
+        "lloyd",
+        "griffith"
+      ]
+    },
     {
       "key": "fd45d2bc23cbfa62a670b570341c25de62a8e8a9",
       "title": "WDWDY #101.1: As you know I'm a bad boy (Max's Yesterday)",
@@ -4686,6 +4707,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — S6 EP16: Lloyd Griffith — speakers: Lloyd Griffith, Max Rushden, David O'Doherty
 - 2026-12-23 — WDWDY #101.1: As you know I'm a bad boy (Max's Yesterday) — speakers: Max Rushden, David O'Doherty
 - 2026-12-20 — S6 EP15: Cormac Sinnott — speakers: Cormac Sinnott, Max Rushden, David O'Doherty
 - 2026-12-16 — WDWDY #100.1: How long do flies live for? (David's Yesterday) — speakers: Max Rushden, David O'Doherty

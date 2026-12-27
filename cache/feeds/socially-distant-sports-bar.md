@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-25T01:18:46+00:00`
-- checked_at: `2026-12-25T01:18:46+00:00`
-- etag: `"djEuMi4wOjE3OTgxNTczMTkzMzc="`
+- fetched_at: `2026-12-27T05:42:22+00:00`
+- checked_at: `2026-12-27T05:42:22+00:00`
+- etag: `"djEuMi4wOjE3OTgzMzAwNTkzMjI="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-25T01:18:46+00:00",
+  "fetched_at": "2026-12-27T05:42:22+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,31 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "f70b511f547f1331ed433ebb49582849eb643fa0",
+      "title": "Swimming In Fish Piss: Pint Size",
+      "published_at": "2026-12-27T00:07:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/swimming-in-fish-piss-pint-size",
+      "description": "Welcome to Pint-Sized Distant Pod. We've been back through our archive of episodes and we've selected our favourite stories, anecdotes and funny bits. If you're new to the pod, then feel free to use these as a jump off point to find your way around our earlier episodes. This clip is taken from \"Episode 255: Sexy But Contrite\" 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b25202ff96cf174f63dada8/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "30535680",
+      "itunes_duration": "12:43",
+      "speakers": [
+        "Pint Size Welcome",
+        "Sized Distant Pod",
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "fish",
+        "piss",
+        "pint",
+        "size"
+      ]
+    },
     {
       "key": "f6a7655eac13bad8c6fd22dd16ec8d2bb379d87f",
       "title": "I Pity The Fools",
@@ -16919,6 +16944,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — Swimming In Fish Piss: Pint Size — speakers: Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-25 — I Pity The Fools — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-23 — Earnest, We're Freezing To Death — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-20 — Rubbish Christmas Telly: Pint Size — speakers: Rubbish Christmas Telly, Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
