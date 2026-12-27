@@ -2,9 +2,9 @@
 
 - slug: `a-woodturners-journey`
 - source: `https://feeds.acast.com/public/shows/65a70f72224eec0017895999`
-- fetched_at: `2026-12-13T21:30:37+00:00`
-- checked_at: `2026-12-13T21:30:37+00:00`
-- etag: `"djEuMi4wOjE3OTcxNDg4MzkzODU="`
+- fetched_at: `2026-12-27T19:45:06+00:00`
+- checked_at: `2026-12-27T19:45:06+00:00`
+- etag: `"djEuMi4wOjE3OTgzODQ1NjIyMjY="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/a-woodturners-journey",
   "description": "At A Woodturners Journey, we strive to explore woodturning from all different perspectives. Markus and Chris are both obsessed with creating things on their lathe as well as finding areas to improve their efficiencies and style. Their goal is to stay up to date with the newest things going on around the world of woodturning. They also love to interview fellow woodturners and find out about their journey so far. Woodturning is a wonderful rabbit hole and one we never see ourselves finding the bottom of. Join us in our journey. If you have any comments, questions or feedback please send us an email AWoodturnersJourney@gmail.com or find us on Instagram @AWoodturnersJourney Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/65a70f72224eec0017895999/1753456862248-de8d6122-5891-411e-a350-5fd3daf5fc7d.jpeg",
-  "fetched_at": "2026-12-13T21:30:37+00:00",
+  "fetched_at": "2026-12-27T19:45:06+00:00",
   "owners": [
     "Chris Jacobsen"
   ],
@@ -26,6 +26,26 @@
     "hobbies"
   ],
   "episodes": [
+    {
+      "key": "3eef23961f02402de6125a1c552b928609bcd406",
+      "title": "Ep. 54 - Paid Vacation Time",
+      "published_at": "2026-12-27T15:16:02+00:00",
+      "link": "https://shows.acast.com/a-woodturners-journey/episodes/ep-54-paid-vacation-time",
+      "description": "Enjoy episode 54. Mike returns from vacation! We welcome Bodiedesigns.shop as an official sponsor. We also talk about what newer woodturners can do to help them to improve their learning in different ways on the lathe. Please reach out and give us your thoughts or suggestions on any challenges you have been experiencing with your woodturning journey. We’re here to help or at least find an expert who can provide better insight. SPONSOR: BODIEDESIGNS.SHOP - Your source for 3d printed woodturning accessories YOUTUBE CHANNEL: https://www.youtube.com/@AWoodturnersJourney Please email us at: AWoodturnersJourney@gmail.com Follow us on Instagram at: www.instagram.com/awoodturnersjourney Chris - www.instagram.com/hiramwoodworking & www.instagram.com/whatwoodyouturn Markus - www.instagram.com/redchairwoodworks Mike Holstrom - bodiedesigns.shop (15% off of orders over $50 with discount code “podcast”) www.instagram.com/bodiedesignsww Please share with a friend, subscribe everywhere you can, and let us know what you think with a comment or a 5-star review. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/65a70f72224eec0017895999/1753456862248-de8d6122-5891-411e-a350-5fd3daf5fc7d.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/65a70f72224eec0017895999/e/6b312bb2c96cb92e4876adbf/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "61677026",
+      "itunes_duration": "1:04:14",
+      "speakers": [
+        "Chris Jacobsen"
+      ],
+      "topics": [
+        "paid",
+        "vacation",
+        "time"
+      ]
+    },
     {
       "key": "47de4d12fed2e13619e99e2ff73e0e2a7c96b913",
       "title": "Ep. 53 - Perseverance",
@@ -1062,6 +1082,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — Ep. 54 - Paid Vacation Time — speakers: Chris Jacobsen
 - 2026-12-13 — Ep. 53 - Perseverance — speakers: Martin Saban-Smith, Chris Jacobsen
 - 2026-11-29 — Ep 52 - Starting Point — speakers: Chris Jacobsen
 - 2026-11-15 — Ep 51 - River of Dreams — speakers: Mike Holstrom, Chris Jacobsen

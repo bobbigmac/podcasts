@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-27T13:13:25+00:00`
-- checked_at: `2026-12-27T13:13:25+00:00`
-- etag: `W/"6ff8f-BPk7qCr/9ylQoVTs/HizlNI9v54"`
+- fetched_at: `2026-12-27T19:45:06+00:00`
+- checked_at: `2026-12-27T19:45:06+00:00`
+- etag: `W/"70572-TG1+1AED0+rKWZSYo9jjBTTDa/8"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,37 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-27T13:13:25+00:00",
+  "fetched_at": "2026-12-27T19:45:06+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "f165635b3cbd2c468f4c28a527d40052ca70e4a6",
+      "title": "Russell Howard & Jon Richardson XMAS Special #1",
+      "published_at": "2026-12-27T19:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Russell-Howard--Jon-Richardson-XMAS-Special-1-e3v5k85",
+      "description": "British comedians Russell Howard and Jon Richardson are longtime friends, former flatmates, and past co-hosts who famously worked together on BBC Radio 6 Music from 2006 to 2008. They frequently share comedic anecdotes about their early days living together and their contrasting personalities.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1798380634687-849307f2c60ce.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO8466395005.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "83972983",
+      "itunes_duration": "01:26:32",
+      "speakers": [
+        "Richardson Xmas",
+        "Russell Howard",
+        "Jon Richardson"
+      ],
+      "topics": [
+        "russell",
+        "howard",
+        "richardson",
+        "xmas",
+        "special"
+      ]
+    },
     {
       "key": "b7c97bcc95403aec5913d360ba8776f53881b98b",
       "title": "Josh Widdicombe XFM Christmas 3 – James Acaster, Romesh Ranganathan",
@@ -6849,6 +6873,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — Russell Howard & Jon Richardson XMAS Special #1 — speakers: Richardson Xmas, Russell Howard, Jon Richardson
 - 2026-12-26 — Josh Widdicombe XFM Christmas 3 – James Acaster, Romesh Ranganathan — speakers: James Acaster
 - 2026-12-25 — Josh Widdicombe XFM Christmas part 2 – James Acaster, Rhys James — speakers: James Acaster, Rhys James Rhys James, Call My Josh
 - 2026-12-24 — Josh Widdicombe Christmas #1 - James Acaster Classic Scrape 30, Elis James, Matthew Crosby — speakers: Elis James, Matthew Crosby, James Acaster

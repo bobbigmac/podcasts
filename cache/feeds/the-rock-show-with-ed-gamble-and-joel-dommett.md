@@ -2,8 +2,8 @@
 
 - slug: `the-rock-show-with-ed-gamble-and-joel-dommett`
 - source: `https://www.fubarradio.com/player/on-demand/the-rock-show-with-ed-gamble-and-joel-dommett/`
-- fetched_at: `2026-12-27T13:13:25+00:00`
-- checked_at: `2026-12-27T13:13:25+00:00`
+- fetched_at: `2026-12-27T19:45:06+00:00`
+- checked_at: `2026-12-27T19:45:06+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/the-rock-show-with-ed-gamble-and-joel-dommett/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/the-rock-show-with-ed-gamble-and-joel-dommett/",
   "image_url": "",
-  "fetched_at": "2026-12-27T13:13:25+00:00",
+  "fetched_at": "2026-12-27T19:45:06+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "78639677b3000011a37d08456f5c48d5c08547ab",
+      "guid": "c1eb23ab-83ed-4a54-9943-e87c48fe09c2",
+      "title": "The Rock Show with Ed Gamble and Joel Dommett (27th December)",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/the-rock-show-with-ed-gamble-and-joel-dommett-27th-december/",
+      "description": "FUBAR's dons of rock Ed and Joel give you a rock education every week - and you'll have a bloody good laugh while you're at it.",
+      "image_url": "https://mm.aiircdn.com/177/173528.png",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1798380201-the_rock_show_with_ed_gamble_and_joel_dommett.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=c1eb23ab-83ed-4a54-9943-e87c48fe09c2&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "c9db89638924ad5cd4429842423dd5b9702b1377",
       "guid": "b7af9b3a-2b84-41a5-a1de-b8d3ae35db7d",
@@ -1448,6 +1461,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — The Rock Show with Ed Gamble and Joel Dommett (27th December)
 - 2026-12-20 — The Rock Show with Ed Gamble and Joel Dommett (20th December)
 - 2026-12-13 — The Rock Show with Ed Gamble and Joel Dommett (13th December)
 - 2026-12-06 — The Rock Show with Ed Gamble and Joel Dommett (6th December)
