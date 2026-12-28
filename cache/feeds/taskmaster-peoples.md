@@ -2,10 +2,10 @@
 
 - slug: `taskmaster-peoples`
 - source: `https://feeds.captivate.fm/taskmaster-the-peoples-podcast/`
-- fetched_at: `2026-12-21T22:38:48+00:00`
-- checked_at: `2026-12-21T22:38:48+00:00`
-- etag: `"121c1a-663267658cc1f"`
-- last_modified: `Mon, 21 Dec 2026 15:25:05 GMT`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
+- etag: `"12253d-663aeae950c54"`
+- last_modified: `Mon, 28 Dec 2026 09:56:04 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://taskmaster.tv/",
   "description": "Introducing Taskmaster: The People’s Podcast, hosted by Series 15's beloved Jenny Eclair alongside Taskmaster aficionado, Jack Bernhardt. Each week, Jenny and Jack take a deep dive into the world of Taskmaster, talking to behind-the-scenes guests, superfans and some of the most beloved Taskmaster characters. This is the official fan podcast from the producers of the BAFTA-winning comedy show. If you want to share your Taskmaster obsession, whether it's talking about your favourite task, what you loved from the latest episode or that you love to whack on a pair of stilts and cosplay as Greg Davies we're all ears. Leave us a message on the Fanswering Machine by sending a voice note on WhatsApp to 07810 025570 or emailing us at fans@taskmaster.tv. Your time starts... NOW!",
   "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
-  "fetched_at": "2026-12-21T22:38:48+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [
     "Jenny Eclair",
     "Jack Bernhardt"
@@ -28,6 +28,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "1f4f10dafde46cde60f1c54385d62fa348e2e7d4",
+      "title": "Catching up with the UK Taskmaster Production Team",
+      "published_at": "2026-12-27T05:00:00+00:00",
+      "link": "https://taskmaster.tv/",
+      "description": "Jenny and Jack welcome Assistant Producer Jenny and Researcher Clarenz from the UK production team to get answers for all the Series 21 and 22 questions everyone else seems too afraid to ask; like was the loft always there? Did Joel really have the same egg for 6 months? Can the production team gleek? Do the they run a sweepstakes on who will win each series? Plus, Jenny and Jenny talk papier-mâché and Jack finds himself frustrated by Clarenz's NDA (Nipple Disclosure Agreement) regarding Kumail Nanjiani. Next week we'll be discussing the much anticipated New Years Treat! Send all your thoughts to fans@taskmaster.tv.",
+      "image_url": "https://artwork.captivate.fm/474d1ff5-76c4-4983-a6f9-9ff03b1d2208/1694182197404-7d823a16925964567ceff2523e2f0a1b.jpeg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/db474036-a760-4891-8b34-d0ec80d71226.mp3?aw_0_1st.showid=7e4e8d69-05dc-45a1-9d1b-7673e4f3b90e&aw_0_1st.episodeid=db474036-a760-4891-8b34-d0ec80d71226",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "44312104",
+      "itunes_duration": "46:10",
+      "speakers": [
+        "Producer Jenny",
+        "Researcher Clarenz",
+        "Jenny Eclair",
+        "Jack Bernhardt"
+      ],
+      "topics": [
+        "taskmaster",
+        "production",
+        "team"
+      ]
+    },
     {
       "key": "b136cbac7e017e7525af1148797e9af2339b5457",
       "title": "Bumble for a Fumble - TM New Zealand S3, Ep.9",
@@ -5177,6 +5200,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — Catching up with the UK Taskmaster Production Team — speakers: Producer Jenny, Researcher Clarenz, Jenny Eclair, Jack Bernhardt
 - 2026-12-21 — Bumble for a Fumble - TM New Zealand S3, Ep.9 — speakers: New Zealand, Jenny Eclair, Jack Bernhardt
 - 2026-12-14 — Deconsecrated Churches - S12, Ep.3 — speakers: Jenny Eclair, Jack Bernhardt
 - 2026-12-07 — I’ve Got a Genny - Taskmaster NZ Series 4, Ep.2 — speakers: Dai Henwood, Taskmaster New Zealand, Jenny Eclair, Jack Bernhardt

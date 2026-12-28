@@ -2,9 +2,9 @@
 
 - slug: `the-weekly-planet`
 - source: `https://feeds.acast.com/public/shows/d41a80b2-1fe3-45dc-9966-79caeb36e911`
-- fetched_at: `2026-12-27T05:42:22+00:00`
-- checked_at: `2026-12-27T05:42:22+00:00`
-- etag: `"djEuMi4wOjE3OTgzNDA5NTQwODE="`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
+- etag: `"djEuMi4wOjE3OTg0Mjg2MzkzNTg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/theweeklyplanet",
   "description": "The Weekly Planet covers all things movies, TV shows and comics. Often considered the first and worst podcast on the Planet Broadcasting Network.",
   "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
-  "fetched_at": "2026-12-27T05:42:22+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [
     "James Clement",
     "Nick Mason"
@@ -27,6 +27,32 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "b2f61aa5061cae566465903a1fd0d6a34c3ecb19",
+      "title": "655 The Avengers: Doomsday Fallout & Best/Worst Awards of 2026",
+      "published_at": "2026-12-28T03:30:00+00:00",
+      "link": "https://shows.acast.com/theweeklyplanet/episodes/655-the-avengers-doomsday-fallout-bestworst-awards-of-202",
+      "description": "BIG episode alert! It's the last main podcast ep of the year, but you better believe it's absolutely jam-packed with red-hot comic book movie news related to Avengers: Doomsday, trailers for Anything But Ghosts and the live-action 2027 adaptation of The Legend of Zelda, a bunch of shows that just got cancelled and the passing of Lance Henriksen and Clint Eastwood. Plus our most prestigious awards detailing the best/worst movies, shows, wigs, weirdest things that happened and much, much more. Thank you so much for listening! New bonus episode and a STAR WARS booque clubbe with James & Maso out now! Available to listen or watch as a fully edited video on bigsandwich.co, patreon.com/mrsundaymovies or via YouTube Memberships on youtube.com/mrsundaymovies PLEASE be aware timecodes may shift by a few mins due to inserted ads 00:00 The Start 08:51 Clint Eastwood RIP 14:22 Lance Henriksen RIP 17:58 Big List of Cancelled Shows 23:06 Avengers: Doomsday Fallout 39:43 The Legend of Zelda Trailer 43:52 Anything But Ghosts Trailer 47:23 The Best & Worst Awards of 2026 01:51:50 What We Reading, What We Gonna Read 01:59:12 Letters, It's Time For Letters SUBSCRIBE HERE ►► http://goo.gl/pQ39jN James' Twitter ► http://twitter.com/mrsundaymovies Maso's Twitter ► http://twitter.com/wikipediabrown Patreon ► https://patreon.com/mrsundaymovies T-Shirts/Merch ► https://www.teepublic.com/stores/mr-sunday-movies The Weekly Planet iTunes ► https://itunes.apple.com/us/podcast/the-weekly-planet/id718158767?mt=2&ign-mpt=uo%3D4 The Weekly Planet Direct Download ► https://play.acast.com/s/theweeklyplanet Amazon Affiliate Link ► https://amzn.to/2nc12P4 Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/6176c7c3b67d9b58f5f7eee5/9462e5f3-8a0d-45b4-8cf2-3a03aa31a4b7.jpg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/theweeklyplanet/e/6b2fbbce526200ae1868d1d5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "207801396",
+      "itunes_duration": "2:24:18",
+      "speakers": [
+        "Doomsday Fallout",
+        "Worst Awards",
+        "James Clement",
+        "Nick Mason"
+      ],
+      "topics": [
+        "avengers",
+        "doomsday",
+        "fallout",
+        "best",
+        "worst",
+        "awards"
+      ]
+    },
     {
       "key": "951258b00151969b3d747c0b33fee4973d25f182",
       "title": "654 Avengers: Doomsday & Dune Part Three!",
@@ -23728,6 +23754,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — 655 The Avengers: Doomsday Fallout & Best/Worst Awards of 2026 — speakers: Doomsday Fallout, Worst Awards, James Clement, Nick Mason
 - 2026-12-21 — 654 Avengers: Doomsday & Dune Part Three! — speakers: James Clement, Nick Mason
 - 2026-12-17 — The Avengers 2012 - Caravan Of Garbage — speakers: James Clement, Nick Mason
 - 2026-12-14 — 653 Big Movie Trailers & The Game Awards 2026 — speakers: James Clement, Nick Mason

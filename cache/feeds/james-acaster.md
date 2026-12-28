@@ -2,8 +2,8 @@
 
 - slug: `james-acaster`
 - source: `https://www.fubarradio.com/player/on-demand/james-acaster/`
-- fetched_at: `2026-12-28T01:03:48+00:00`
-- checked_at: `2026-12-28T01:03:48+00:00`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -16,13 +16,26 @@
   "link": "https://www.fubarradio.com/player/on-demand/james-acaster/",
   "description": "Built from the official FUBAR on-demand page at https://www.fubarradio.com/player/on-demand/james-acaster/",
   "image_url": "",
-  "fetched_at": "2026-12-28T01:03:48+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "0e1c8872e2b7e00ddac6d53bff9e311328f4879d",
+      "guid": "aaeb4d75-3e6c-4d9a-8b61-9332d4176dc0",
+      "title": "James Acaster (28th December)",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "link": "https://www.fubarradio.com/player/on-demand/items/james-acaster-28th-december/",
+      "description": "Hear James Acaster and his mates squirm as they defend the cringiest songs on their playlists in this hilarious music roast",
+      "image_url": "https://mmo.aiircdn.com/80/67bf35ded661e.jpg",
+      "enclosure_url": "https://aod.sharp-stream.com/content/fubar_radio/storage/1798455879-james_acaster.mp3?aw_0_1st.ri=sharpstream&aw_0_1st.organization=sharpstream&awEpisodeId=aaeb4d75-3e6c-4d9a-8b61-9332d4176dc0&awCollectionId=fubar_radio-standalone&providerId=fubar_radio",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": 0,
+      "itunes_duration": null
+    },
     {
       "key": "ce823ebdf88d43e1f8765fda72a530af77093309",
       "guid": "3c51c173-a451-472f-85f8-79d1fb61de65",
@@ -2930,6 +2943,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — James Acaster (28th December)
 - 2026-12-21 — James Acaster (21st December)
 - 2026-12-14 — James Acaster (14th December)
 - 2026-12-07 — James Acaster (7th December)

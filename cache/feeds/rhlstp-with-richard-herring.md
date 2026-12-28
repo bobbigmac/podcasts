@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-25T10:28:29+00:00`
-- checked_at: `2026-12-25T10:28:29+00:00`
-- etag: `"djEuMi4wOjE3OTgxNzEwNTkyNjY="`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
+- etag: `"djEuMi4wOjE3OTg0MzAyNTkyNzg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-25T10:28:29+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,24 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "181f72f150e245ccde0dc6cab74d01c70f3a0dbd",
+      "title": "Best of RHLSTP 2026 - Part 4",
+      "published_at": "2026-12-28T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 4 - What's that? Christmas? And then the 26th and the 27th of December? No, no - today, we're returning to the 2026 Edinburgh season of RHLSTP programming, featuring Chris Cantrill on his later-Edinburgh Comedy Award-winning show Rewilding, and Rosalie Minnitt on audience interaction as her character Clementine. SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806817907-f2302168-d80c-4ba8-a39e-860ec665bc0c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285af4baf5fbc056cd22d6/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "25349224",
+      "itunes_duration": "52:48",
+      "speakers": [
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
     {
       "key": "456433676cd7f5adbd91ff68df3a452b410b56ff",
       "title": "Best of RHLSTP 2026 - Part 3",
@@ -25162,6 +25180,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Best of RHLSTP 2026 - Part 4 — speakers: Richard Herring
 - 2026-12-25 — Best of RHLSTP 2026 - Part 3 — speakers: Merry Christmas, Richard Herring
 - 2026-12-23 — Best of RHLSTP 2026 - Part 2 — speakers: Richard Herring
 - 2026-12-21 — Best of RHLSTP 2026 - Part 1 — speakers: Santa Claus, Richard Herring

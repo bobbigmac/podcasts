@@ -2,10 +2,10 @@
 
 - slug: `comedy-of-the-week`
 - source: `https://podcasts.files.bbci.co.uk/p02pc9x6.rss`
-- fetched_at: `2026-12-21T15:14:19+00:00`
-- checked_at: `2026-12-21T15:14:19+00:00`
-- etag: `"f66c55051121e742ec137a6be132af00"`
-- last_modified: `Mon, 21 Dec 2026 06:00:09 GMT`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
+- etag: `"a62472e6fe0ddfbd6b04226d694a691a"`
+- last_modified: `Mon, 28 Dec 2026 06:00:03 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p02pc9x6",
   "description": "Brighten your week with the latest BBC Radio 4 comedy.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-  "fetched_at": "2026-12-21T15:14:19+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -26,6 +26,27 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "946829249e45f672082e8b4c8ce808524c3d064a",
+      "title": "Crybabies Present... A Very Merry Switchmas",
+      "published_at": "2026-12-28T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pvgbx3",
+      "description": "He was just a charming book seller, and he was just a Dickensian workhouse owner. So when they agree to swap houses for the holidays, their worlds - and opinions towards child labour laws - get turned upside down. Will Leviticus Wicker find love away from the big city? Will the workhouse orphans soften Harry Rambler's heart? This Christmas, these two won’t just bring home presents, but a whole new perspective. And possibly a bout of Scarlet Fever. A classic festive life swap romcom blending the best of The Holiday, Nativity and Elf from double BBC Audio Drama Award Nominees, Crybabies. Written and performed by Michael Clarke, James Gault and Ed Jones Starring John Kearns and Natasha Hodgson Sound Design by Marc Willcox Production Co-ordinator - Laura Shaw Producer - Ben Sutton Executive Producer - Joe Nunnery A Boffola Pictures production",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvfmzm.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27456000",
+      "itunes_duration": "1716",
+      "speakers": [
+        "Crybabies Present"
+      ],
+      "topics": [
+        "crybaby",
+        "present",
+        "merry",
+        "switchma"
+      ]
+    },
     {
       "key": "2179a7e1cc46504f330725ba921843fcee84b53b",
       "title": "Grace Campbell: Neurotic Nepo",
@@ -988,24 +1009,6 @@
       ]
     },
     {
-      "key": "18f6bfada53a40217f9f55b77fdf709222929d6d",
-      "title": "I Don’t Do… with Julian Clary",
-      "published_at": "2025-12-22T05:00:00+00:00",
-      "link": "http://www.bbc.co.uk/programmes/p0mp3fd4",
-      "description": "I Don’t Do…Christmas! is a brand new, gloriously mischievous panel show for people who’d, well, rather not. Julian Clary hosts a yuletide celebration like no other, joined by comedians Jo Brand, Glenn Moore and Fatiha El-Ghorri, with special guest Gareth Malone. Hosted and Created by Julian Clary Featuring: Jo Brand, Fatiha El-Ghorri, Glenn Moore Special Guest: Gareth Malone Additional Material: Andrew White Sound: David Thomas Production Manager: Laura Shaw Producer: Charlie Dinkin Executive Producer: Benjamin Sutton A Daddy’s Superyacht production for BBC Radio 4",
-      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0m71cq2.jpg",
-      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0mp3czd.mp3",
-      "enclosure_type": "audio/mpeg",
-      "enclosure_length": "27296000",
-      "itunes_duration": "1706",
-      "speakers": [
-        "Julian Clary"
-      ],
-      "topics": [
-        "clary"
-      ]
-    },
-    {
       "key": "686f4b61a41fc0f4c64d509d2ad4e447407a0d7b",
       "title": "John Finnemore's Souvenir Programme: 2025 Special",
       "published_at": "2025-09-15T04:00:00+00:00",
@@ -1034,6 +1037,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Crybabies Present... A Very Merry Switchmas — speakers: Crybabies Present
 - 2026-12-21 — Grace Campbell: Neurotic Nepo — speakers: Grace Campbell
 - 2026-12-14 — One Person Found This Helpful — speakers: Frank Skinner, Christopher Macarthur-Boyd, Jo Caulfield, Garrett Millerick, Lucy Porter
 - 2026-12-07 — Not My Problem
@@ -1084,5 +1088,4 @@
 - 2026-01-26 — You Heard It Here First — speakers: Chris McCausland, Amy Gledhill, Luke McQueen, Angela Barnes, Kiell Smith-Bynoe
 - 2026-01-05 — Best of The News Quiz 2025
 - 2025-12-29 — Time of the Week — speakers: Week Chloe Slack, Anniversary Special
-- 2025-12-22 — I Don’t Do… with Julian Clary — speakers: Julian Clary
 - 2025-09-15 — John Finnemore's Souvenir Programme: 2025 Special — speakers: John Finnemore

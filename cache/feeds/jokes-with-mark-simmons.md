@@ -2,9 +2,9 @@
 
 - slug: `jokes-with-mark-simmons`
 - source: `https://feeds.acast.com/public/shows/0f386567-f3ee-4361-b55e-1c405f3af733`
-- fetched_at: `2026-12-11T05:51:12+00:00`
-- checked_at: `2026-12-11T05:51:12+00:00`
-- etag: `"djEuMi4wOjE3OTY5NjE2Mzk2MDE="`
+- fetched_at: `2026-12-28T11:26:29+00:00`
+- checked_at: `2026-12-28T11:26:29+00:00`
+- etag: `"djEuMi4wOjE3OTg0Mzc2Mzk3MTQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://play.acast.com/s/jokes",
   "description": "How do you make a joke funny?Every week Mark Simmons and a guest share jokes they've written that just haven't worked - because they're too long, too stupid, too clever, too groanworthy or just too rubbish.Follow Mark on Twitter | ...",
   "image_url": "https://assets.pippa.io/shows/611e9c2f06c05e8e4ef40b72/1664885315727-fcd4041dfa9b310e3cf9f7b252039b47.jpeg",
-  "fetched_at": "2026-12-11T05:51:12+00:00",
+  "fetched_at": "2026-12-28T11:26:29+00:00",
   "owners": [
     "Mark Simmons"
   ],
@@ -26,6 +26,27 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2989e99538c7388ccd0afb49109d4ddc3c8e0cd1",
+      "title": "Christmas Comedy Quiz",
+      "published_at": "2026-12-28T06:00:00+00:00",
+      "link": "https://shows.acast.com/jokes/episodes/christmas-comedy-quiz",
+      "description": "Comedy IQ's Tony Dunn joins us again, this time to host a comedy quiz where Mark and Danny go head to head. Who will win? Will it go down to the wire? (Yes) Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c2f06c05e8e4ef40b72/1664885315727-fcd4041dfa9b310e3cf9f7b252039b47.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/jokes/e/6b31c3366685b8be8dc219a9/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "70380894",
+      "itunes_duration": "48:50",
+      "speakers": [
+        "Tony Dunn",
+        "Mark Simmons"
+      ],
+      "topics": [
+        "christmas",
+        "comedy",
+        "quiz"
+      ]
+    },
     {
       "key": "0d1020a63f8408ce889be849d02b70f884ee442c",
       "title": "Jamie D'Souza",
@@ -7727,6 +7748,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Christmas Comedy Quiz — speakers: Tony Dunn, Mark Simmons
 - 2026-12-11 — Jamie D'Souza — speakers: Jamie D'Souza, Mark Simmons
 - 2026-11-29 — Tour Talk - New York Part 2 — speakers: Tour Talk New York, Mark Simmons
 - 2026-11-17 — Eli Mathewson — speakers: Mark Simmons
