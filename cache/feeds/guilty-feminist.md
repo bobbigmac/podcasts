@@ -2,9 +2,9 @@
 
 - slug: `guilty-feminist`
 - source: `https://feeds.megaphone.fm/APL9072247766`
-- fetched_at: `2026-12-21T15:14:19+00:00`
-- checked_at: `2026-12-21T15:14:19+00:00`
-- last_modified: `Mon, 21 Dec 2026 12:00:09 GMT`
+- fetched_at: `2026-12-28T22:26:21+00:00`
+- checked_at: `2026-12-28T22:26:21+00:00`
+- last_modified: `Mon, 28 Dec 2026 12:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://guiltyfeminist.com/",
   "description": "Ever felt like you should be better at feminism? Join comedian Deborah Frances-White and her guests for this comedy podcast, recorded in front of a live audience. Each week they discuss our noble goals as 21st century feminists and the hypocrisies and insecurities that undermine them. Deborah Frances-White is the 2016 Writers' Guild Award Winner for Best Radio Comedy for her hit BBC Radio 4 series Deborah Frances-White Rolls the Dice. She is an Edinburgh Fringe regular, a screenwriter and is in huge demand for her corporate seminars.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/d99cbb24-9ac2-11f0-9a78-e30d634a0ac3/image/5b3984a0fe4720bbd8ad817f2787f65d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-21T15:14:19+00:00",
+  "fetched_at": "2026-12-28T22:26:21+00:00",
   "owners": [
     "Deborah Frances-White"
   ],
@@ -27,6 +27,26 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "001f9612640aae52231f30ac9c8d173b28c1b9d7",
+      "title": "515. Camp as Christmas - part two",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "link": null,
+      "description": "Guilty Feminist 51 5 : Camp as Christmas Presented by Deborah Frances-White with special guests David Tennant, Bash Croft, Aloysius Ssali, Thelma Ndaula, Cody Dahler, Jen Brister, Syrus Lowe, Nathaniel Curtis and Asifa Lahore. Recorded 24 November 2026 at the Union Chapel in London. Released 28 December. All proceeds from this show went to The Say it Loud Club and All Our Relations . Donate now. https://sayitloudclub.org https://allourrelations.co.uk The Guilty Feminist theme composed by Mark Hodge. More about Deborah Frances-White https://deborahfrances-white.com https://www.instagram.com/dfdubz https://www.virago.co.uk/titles/deborah-frances-white/six-conversations-were-scared-to-have/9780349015811 https://www.virago.co.uk/titles/deborah-frances-white/the-guilty-feminist/9780349010120 More about our guests https://www.independenttalent.com/actors/david-tennant/ https://www.instagram.com/sebastiancroft/ https://sayitloudclub.org/ https://www.instagram.com/mrcodydahler/ https://www.instagram.com/jenbristercomedy/ https://www.instagram.com/syruslowedown/ https://www.instagram.com/nathaniel.curtis/ https://www.instagram.com/asifalahore/ For more information about this and other episodes… visit https://www.guiltyfeminist.com tweet us https://www.twitter.com/guiltfempod like our Facebook page https://www.facebook.com/guiltyfeminist check out our Instagram https://www.instagram.com/theguiltyfeminist or join our mailing list http://www.eepurl.com/bRfSPT The Storytelling Leadership Academy is an eight-week online course for leaders who need to find their voice and tell their story. For more information and to register, click here. https://www.the-spontaneity-shop.com/storytelling-academy/ Come to a live show Open Space, 23 January 2027 . https://www.eventbrite.co.uk/e/the-guilty-feminist-presents-road-to-gilead-open-space-tickets-2006407492822 Australia / NZ tour. https://guiltyfeminist.com/australia-new-zealand-2027 Royal Albert Hall . https://www.royalalberthall.com/tickets/events/2027/the-guilty-feminist Norwich, The Halls, 24 March 2027 . https://norwichartscentre.co.uk/event/the-guilty-feminist-live-the-road-to-gilead-at-the-halls/ Dublin, Vicar Street, 18 April 2027 . https://www.ticketmaster.ie/the-guilty-feminist-the-road-to-dublin-18-04-2027/event/1800658894CCBFC9 Thank you to our amazing Patreon supporters. To support the podcast yourself, go to https://www.patreon.com/guiltyfeminist You can also get an ad-free version of the podcast via Apple Podcasts. The Guilty Feminist is part of the AudioPlus Network. If you’d like to work with us, please get in touch at hello@weareaudioplus.com . Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/5cfe8760-fa65-11f1-a145-7f0ead710c03/image/75e5ff35f05e6bad8b8569dc20a96ec3.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pscrb.fm/rss/p/mgln.ai/e/p957/traffic.megaphone.fm/APL4702388917.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "4161",
+      "speakers": [
+        "Guilty Feminist",
+        "Deborah Frances-White"
+      ],
+      "topics": [
+        "camp",
+        "christmas"
+      ]
+    },
     {
       "key": "d26550c6113eeb3a6f188eeef58dc4a96925e206",
       "title": "514. Camp as Christmas - part one",
@@ -19003,6 +19023,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — 515. Camp as Christmas - part two — speakers: Guilty Feminist, Deborah Frances-White
 - 2026-12-21 — 514. Camp as Christmas - part one — speakers: Guilty Feminist, Deborah Frances-White, Daniel Foxx
 - 2026-12-14 — 513. Feminism for a World on Fire with Micky Overman and Natasha Walter — speakers: Micky Overman, Natasha Walter Guilty Feminist, Deborah Frances-White, Micky Overm
 - 2026-12-09 — MSI Reproductive Choices with Lena Headey and Dr Patricia Lledó Weber — speakers: Lena Headey, Patricia Lledó Weber, Deborah Frances-White

@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- last_modified: `Wed, 23 Dec 2026 00:00:00 GMT`
+- fetched_at: `2026-12-28T22:26:21+00:00`
+- checked_at: `2026-12-28T22:26:21+00:00`
+- last_modified: `Mon, 28 Dec 2026 19:32:17 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-28T22:26:21+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "8fd1f7b172a6472ea1baae3595ac462055dd88e4",
+      "title": "601. Trump Attacks Cuba: Rory and Alastair React",
+      "published_at": "2026-12-28T19:04:00+00:00",
+      "link": null,
+      "description": "With the US carrying out its first significant military action against Cuba since the Bay of Pigs in 1961, does anyone, including Trump, know what comes next? Does the speed with which America's closest allies criticised the strike show that the Middle Powers are finding the confidence to stand up to Washington? And what does Trump's disregard for international law mean for the world in 2027, including the lessons Putin and Xi might draw for the Baltics and Taiwan? Join Rory and Alastair as they answer these questions and more in this emergency episode reacting to Trump’s attack on Cuba. __________ Enjoy Rory and Alastair’s interview with Michael Palin by searching ‘Leading’ on Spotify, Apple, or YouTube. Join The Rest Is Politics Plus. Start your free trial at therestispolitics.com to unlock exclusive bonus content – including Rory and Alastair’s miniseries – plus ad-free listening, early access to episodes and live show tickets, exclusive newsletters, discounted book prices, and a private chatroom on Discord. Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! You know Goalhanger better than anyone, and we always love to hear from you. Tell us here how we can make it better in this audience survey. It only takes around 10 minutes.⁠ __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Harry Baldwin Video Editor: Adam Thornton Assistant Producer: Jake Preston, Daisy Alston-Horne Exec Producer: Bella Soames Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/79796904-02d6-11f2-be06-6f3dc13ad75f/image/e2cfb1a64c1b73ff7378596df2fb103b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT9406997124.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3300",
+      "speakers": [
+        "Trump Attacks Cuba",
+        "Alastair React"
+      ],
+      "topics": [
+        "trump",
+        "attacks",
+        "cuba",
+        "rory",
+        "alastair",
+        "react"
+      ]
+    },
     {
       "key": "642dacb69accdefa382025c5791fd32c69ccf5d3",
       "title": "600. Rory and Alastair’s Big Political Christmas Quiz",
@@ -13807,6 +13831,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — 601. Trump Attacks Cuba: Rory and Alastair React — speakers: Trump Attacks Cuba, Alastair React
 - 2026-12-23 — 600. Rory and Alastair’s Big Political Christmas Quiz — speakers: Christmas Quiz
 - 2026-12-19 — The AI Story: How Did We Get Here?
 - 2026-12-17 — 599. Rory and Alastair React to Burnham Abolishing the House of Lords — speakers: Alastair React
