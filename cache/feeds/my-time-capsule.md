@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-25T01:18:46+00:00`
-- checked_at: `2026-12-25T01:18:46+00:00`
-- etag: `"djEuMi4wOjE3OTgwNzA1NTk0NDI="`
+- fetched_at: `2026-12-28T01:03:48+00:00`
+- checked_at: `2026-12-28T01:03:48+00:00`
+- etag: `"djEuMi4wOjE3OTg0MTYxNTkyNzQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-25T01:18:46+00:00",
+  "fetched_at": "2026-12-28T01:03:48+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,32 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "16e231f226b4992ef95096ff09a740be2b83eba7",
+      "title": "Ep. 620 - Melvyn Hayes - Gloria in It Ain't Half Hot Mum & star of Summer Holiday with Cliff Richard",
+      "published_at": "2026-12-28T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/ep-620-melvyn-hayes-gloria-in-it-aint-half-hot-mum-star-of-s",
+      "description": "Much-loved actor Melvyn Hayes is a household name as Gunner (later Bombardier) \"Gloria\" Beaumont in the BBC sitcom It Ain't Half Hot Mum, appearing in all 56 episodes alongside Windsor Davies and Don Estelle. His career spans more than seven decades, from child performer to film star: he appeared opposite Cliff Richard in The Young Ones and Summer Holiday, with Peter Cushing in Hammer's The Curse of Frankenstein, and in Carry On England, before becoming a favourite with children as Albert in Here Come the Double Deckers!. He has since popped up in SuperTed and Benidorm, and was the subject of This Is Your Life. Melvyn has told the story of his remarkable life in his autobiography, It Ain't Half Late Mum, published in January 2026 after he first started writing it back in 1986, and this winter he heads out on his first nationwide theatre tour, An Evening with Melvyn Hayes, from 7th January 2027 in Beccles with around 25 dates through to September, full of behind-the-scenes stories, famous co-stars and a book signing . Melvyn Hayes is our guest in episode 620 of My Time Capsule and chats to Michael Fenton Stevens about the five things he'd like to put in a time capsule; four he'd like to preserve and one he'd like to bury and never have to think about again . Tickets and dates for An Evening with Melvyn Hayes, are available here - https://www.backlotappearanceagents.com . Visit our website! - https://mytimecapsulepodcast.com . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X & Facebook : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music . Original Artwork by matthewboxall.com . This podcast is proud to be associated with the charity Viva! Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b255676854d3b9f3461b03d/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "74184014",
+      "itunes_duration": "1:01:48",
+      "speakers": [
+        "Melvyn Hayes"
+      ],
+      "topics": [
+        "melvyn",
+        "hayes",
+        "gloria",
+        "half",
+        "star",
+        "summer",
+        "holiday",
+        "cliff",
+        "richard"
+      ]
+    },
     {
       "key": "5aa2222dffd2b41577f3d42b87040d50cb77f747",
       "title": "Christmas Stories by Charles Dickens - Read by Michael Fenton Stevens",
@@ -14237,6 +14263,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Ep. 620 - Melvyn Hayes - Gloria in It Ain't Half Hot Mum & star of Summer Holiday with Cliff Richard — speakers: Melvyn Hayes
 - 2026-12-24 — Christmas Stories by Charles Dickens - Read by Michael Fenton Stevens — speakers: Charles Dickens Read, Michael Fenton Stevens, Charles Dic
 - 2026-12-24 — My Christmas Time Capsule 2026 - Part 2 — speakers: Danny Robins, Johnny Ball
 - 2026-12-23 — My Christmas Time Capsule 2026 - Part 1 — speakers: Charlie Higson, David Arnold

@@ -2,9 +2,9 @@
 
 - slug: `the-romesh-ranganathan-show`
 - source: `https://feeds.megaphone.fm/romesh`
-- fetched_at: `2026-12-24T01:28:21+00:00`
-- checked_at: `2026-12-24T01:28:21+00:00`
-- last_modified: `Tue, 22 Dec 2026 18:44:22 GMT`
+- fetched_at: `2026-12-28T01:03:48+00:00`
+- checked_at: `2026-12-28T01:03:48+00:00`
+- last_modified: `Mon, 28 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://linktr.ee/theromeshshow",
   "description": "The world’s biggest stars join Romesh for candid conversations and loads of laughs. Every Monday, Romesh Ranganathan meets actors, musicians, comedians and icons who share stories you won’t hear anywhere else, combining humour, heart and genuine insight. Expect backstage anecdotes, untold tales from the spotlight, and extraordinary insight into what makes them tick. On Thursdays, Rom’s mum Shanthi joins the show to share family stories, answer audience questions, and offer her no-nonsense take on life, proving that the funniest and most relatable conversations often happen around the kitchen table. Leave a voice note for Romesh and Shanthi by messaging +447731623355, @theromeshshow on Instagram, or emailing podcast@rangabee.com. A Ranga Bee Production.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/68fe48f0-5752-11f0-9392-1796027863e1/image/d99779e912fb6c8ed3de21cfef6b58fb.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-24T01:28:21+00:00",
+  "fetched_at": "2026-12-28T01:03:48+00:00",
   "owners": [
     "Romesh Ranganathan"
   ],
@@ -26,6 +26,29 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "edcd0a99c73f481a502965c2bc6f6f3bad50d47e",
+      "title": "Shanthi's Best Bits 2026: Happy New Year!",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "link": null,
+      "description": "Happy New Year from The Romesh Ranganathan Show! Will Shanthi ever get to meet Idris Elba? In this special Best of Shanthi compilation, we look back at 2026 through the eyes of the podcast's true talent and our favourite mum, Shanthi. There's a gangster role play, where Shanthi hands out some very specific (and very questionable) torture instructions. Shanthi shares her secret to the perfect mutton rolls in Shanthi's Kitchen, plus there is a Nigella special of the show. She also looks back on some giggly experiences, tells cheeky stories from her time in Thailand, and gets into things a mother and son should never discuss, including the lingerie she bought for Leesa... The BAFTA beef with Idris Elba is revisited, the reading debacle comes up again and, as expected, so does THE LIST. Essentially it's Shanthi's hottest, funniest & spookiest moments. A Ranga Bee Production. Chapters: 00:00 Intro 00:34 Shanthi plays a London gangster 05:28 Shanthi's Kitchen 09:43 Introducing the show like an artist 12:08 Guess the artist 13:17 Shanthi and Romesh draw each other 18:50 Celebrity impressions: David Attenborough 23:40 Halloween special 27:08 Shanthi's rules about reading 30:39 True or false: who helped with the list? 32:45 Shanthi's celebrity crush 37:55 Shanthi's WhatsApp profile picture 39:24 Shanthi's holiday stories 44:09 The three wishes challenge 48:11 Party role play 53:05 Does Shanthi swear? 55:40 Outro Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/5cc76fe4-fad0-11f1-b317-07de5c21abcf/image/72ca88663c875217a881fd259610acdf.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://traffic.megaphone.fm/GLT6295606342.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3539",
+      "speakers": [
+        "Idris Elba",
+        "Romesh Ranganathan"
+      ],
+      "topics": [
+        "shanthi",
+        "best",
+        "bits",
+        "happy",
+        "year"
+      ]
+    },
     {
       "key": "0e96a11577d001181128e8d4989a8505966e6aee",
       "title": "Paddy Pimblett On Mental Health, Beef With Topuria & Being A Dad",
@@ -3053,6 +3076,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-28 — Shanthi's Best Bits 2026: Happy New Year! — speakers: Idris Elba, Romesh Ranganathan
 - 2026-12-21 — Paddy Pimblett On Mental Health, Beef With Topuria & Being A Dad — speakers: Mental Health, Ilia Topuria, Romesh Ranganathan
 - 2026-12-17 — The Ranganathan Christmas Special — speakers: Romesh Ranganathan
 - 2026-12-14 — Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum — speakers: Jimmy Carr, Romesh Ranganathan

@@ -2,9 +2,9 @@
 
 - slug: `have-a-word`
 - source: `https://feeds.acast.com/public/shows/660d348bf844f70016bf5fd1`
-- fetched_at: `2026-12-21T05:37:26+00:00`
-- checked_at: `2026-12-21T05:37:26+00:00`
-- etag: `"djEuMi4wOjE3OTc2NjAwMzk0MzE="`
+- fetched_at: `2026-12-28T01:03:48+00:00`
+- checked_at: `2026-12-28T01:03:48+00:00`
+- etag: `"djEuMi4wOjE3OTgyNjQ4Mzk1MjA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://haveawordpod.com",
   "description": "The funniest podcast in the UK with comedians Adam Rowe and Dan Nightingale Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/660d348bf844f70016bf5fd1/show-cover.jpg",
-  "fetched_at": "2026-12-21T05:37:26+00:00",
+  "fetched_at": "2026-12-28T01:03:48+00:00",
   "owners": [
     "Dan Nightingale",
     "Adam Rowe"
@@ -27,6 +27,29 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d298a163c42fa01e86efa87bccd37addebc389e3",
+      "title": "#413 with Gary Hyland - Have A Word w/Adam, Dan & Carl",
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "link": "https://shows.acast.com/have-a-word-with-adamrowe-and-dannightingale/episodes/413-with-gary-hyland-have-a-word-wadam-dan-carl",
+      "description": "OUR NEW MERCH SITE IS NOW LIVE! https://haveawordshop.com/ DAN & CARL'S HIP HOP NIGHT: https://www.skiddle.com/whats-on/Liverpool/Arts-Club-Loft/Carl--Dans-Hip-Hop-Party-2/43371736/ XMAS HAW YEE: https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/HAW-YEE-Christmas-Cabin/43242671/ BUY TICKETS TO HARRY'S WRESTLING DEBUT: https://www.skiddle.com/whats-on/Liverpool/Content/ATOMIC24--Hello-nasty---04022026/42724323/ (use code \"elhorno\" for 20% off) Tickets for Have A Word Live shows as well as Adam and Dan's tours and previews: Adam's Tickets: https://www.adamrowe.co.uk Dan's Tickets: https://dannightingale.com Carl's Stream: https://twitch.tv/senseicarl_ MAD THAT w/ Harry & Carl: madthat.com Finn's Music & Merch: https://finnlayk.bandcamp.com/merch As Adam and Dan said, don't miss out on all of our extra content, we've got one of the best value Patreons in the game. An extra 90+ minute episode every week plus loads of bonus content such as the now infamous Lockdown Lock-ins, the Nashville & Amsterdam specials and our Ghost Hunts! What are you waiting for? Sign up now at https://patreon.com/haveawordpod​ Get subscribed to Have A Word Highlights: https://youtube.com/haveawordhighlights Thanks to this week's sponsors: Lovehoney | https://lovehoney.co/word_podcast Love how you love and take 20% off sitewide to unlock sexual happiness and discover a happier you with promo code: AFF-WORD20 NordVPN | https://nordvpn.com/haveaword EXCLUSIVE NordVPN Deal ➼ https://nordvpn.com/haveaword Try it risk-free now with a 30-day money-back guarantee Saily | https://saily.com/haveaword Download SAILY in your app store and use our code HAVEAWORD at checkout to get an exclusive 15% off your first purchase or go to https://saily.com/haveaword 🌍 Hello Fresh | https://www.hellofresh.co.uk/50HAWPOD Click the link to enjoy an exclusive offer of 50% off your first box, along with a 20% discount for the next 4 boxes plus free treats for 2 months. Alternatively, you can use our code 50HAWPOD. This special offer is available for new customers as well as those who cancelled their subscription twelve months ago or more. ADAM ROWE and DAN NIGHTINGALE are two award winning comedians from Liverpool & Preston, respectively. They are two of the UK's most highly regarded stand-ups and have both performed all over the world. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/660d348bf844f70016bf5fd1/1798141264879-4e4678d6-9d3a-4faa-8f45-5d133d0d0f9f.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/660d348bf844f70016bf5fd1/e/6b2d7503ad8072ad72c52637/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "142767751",
+      "itunes_duration": "2:28:42",
+      "speakers": [
+        "Dan Nightingale",
+        "Adam Rowe"
+      ],
+      "topics": [
+        "gary",
+        "hyland",
+        "word",
+        "adam",
+        "carl"
+      ]
+    },
     {
       "key": "fdb3451f1385f97a576169024be2fa0cf5789338",
       "title": "#412 with Dylan Evans - Have A Word w/Adam, Dan & Carl",
@@ -9533,6 +9556,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-26 — #413 with Gary Hyland - Have A Word w/Adam, Dan & Carl — speakers: Dan Nightingale, Adam Rowe
 - 2026-12-19 — #412 with Dylan Evans - Have A Word w/Adam, Dan & Carl — speakers: Dylan Evans, Dan Nightingale, Adam Rowe
 - 2026-12-12 — #411 with Seann Walsh - Have A Word w/Adam, Dan & Carl — speakers: Dan Nightingale, Adam Rowe
 - 2026-12-05 — #410 with Barry Dodds - Have A Word w/Adam, Dan & Carl — speakers: Dan Nightingale, Adam Rowe
