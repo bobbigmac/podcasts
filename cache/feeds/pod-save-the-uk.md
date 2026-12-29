@@ -2,10 +2,10 @@
 
 - slug: `pod-save-the-uk`
 - source: `https://feeds.megaphone.fm/CROOKEDMEDIAINC1721577053`
-- fetched_at: `2026-12-24T10:18:28+00:00`
-- checked_at: `2026-12-24T10:18:28+00:00`
-- etag: `W/"01380c2b8dd2a2b29b25ed9583bb0ff0"`
-- last_modified: `Tue, 22 Dec 2026 05:04:55 GMT`
+- fetched_at: `2026-12-29T07:03:04+00:00`
+- checked_at: `2026-12-29T07:03:04+00:00`
+- etag: `W/"7ec310b7eea4ad6fdc614380aebe238b"`
+- last_modified: `Tue, 29 Dec 2026 05:04:39 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://crooked.com/podcast-series/pod-save-the-uk/",
   "description": "Pod Save the UK is your weekly fix of political news, big ideas and a shot of inspiration. Each week hosts, comedian Nish Kumar and journalist Coco Khan are joined by politicians, experts, and famous friends to unpick the latest news, look for solutions, and inspire action. From Crooked Media – the creators of Pod Save America – tune in to new episodes of Pod Save the UK every Thursday wherever you pod.",
   "image_url": "https://audioboom.com/i/43625311/s=1400x1400/el=1/rt=fill.png",
-  "fetched_at": "2026-12-24T10:18:28+00:00",
+  "fetched_at": "2026-12-29T07:03:04+00:00",
   "owners": [
     "Nish Kumar",
     "Coco Khan"
@@ -649,10 +649,10 @@
       "link": "https://audioboom.com/posts/8923079",
       "description": "“Are you ready for this?” Following Andy Burnham’s first big policy speech since becoming an MP, and with his sights set firmly on the top job, Coco & Nish dig into his promises of regeneration, reindustrialisation, and…a new pair of running shorts. From No10 North to nationalisation and the biggest council house building programme since the postwar period, they discuss their unanswered questions and first impressions of the Manchester man offering “growth in every postcode, and hope in every heart.” Plus, they’re joined by journalist and campaigner Adele Zeynep Walton who shares her first-hand experience of the consequences of online harms. We ask whether the proposed social media ban for under-16s really gets to the heart of the problem (spoiler alert: no), and how we can truly hold the tech industry to account. Content note: this discussion includes references to suicide. USEFUL LINKS Buy Adele’s book: “Logging Off: The Human Cost of our Digital World” https://www.waterstones.com/book/logging-off/adele-zeynep-walton/9781398722941 Write to your MP and support the call for a public inquiry into the scale of harm facilitated by online suicide forums: https://mollyrosefoundation.beaconforms.com/form/90ddb8e4 https://mollyrosefoundation.org/campaigns/campaign-against-pro-suicide-forums/ GUESTS Adele Zeynep Walton CHECK OUT THESE DEALS FROM OUR SPONSORS BT: Search ‘Why BT’ to find out more. HRF Power Plays: Search Power Plays wherever you get your podcasts. WISE: https://www.wise.com Pod Save the UK is an Intelligence Squared production for Crooked Media. We’ll be doing another mailbag episode soon so get in touch! Contact us via email: podsavetheuk@crooked.com if you want to share questions, thoughts, or general musings! Like and follow us on Youtube: https://www.youtube.com/@PodSavetheUK Instagram: https://instagram.com/podsavetheuk TikTok: https://www.tiktok.com/@podsavetheuk BlueSky: https://bsky.app/profile/podsavetheuk.crooked.com Facebook: https://facebook.com/podsavetheuk X: https://x.com/podsavetheuk",
       "image_url": "https://audioboom.com/i/43723864/s=1400x1400/el=1/rt=fill.jpg",
-      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8923079.mp3?modified=1783984569&sid=5166011&source=rss",
+      "enclosure_url": "https://clrtpod.com/m/pscrb.fm/rss/p/mgln.ai/e/284/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8923079.mp3?modified=1798520688&sid=5166011&source=rss",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
-      "itunes_duration": "4777",
+      "itunes_duration": "4555",
       "speakers": [
         "Andy Burnham",
         "Following Andy Burnham",

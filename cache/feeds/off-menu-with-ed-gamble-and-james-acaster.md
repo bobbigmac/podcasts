@@ -2,9 +2,9 @@
 
 - slug: `off-menu-with-ed-gamble-and-james-acaster`
 - source: `https://feeds.acast.com/public/shows/b19ac1f5-6adf-4c8b-aa1a-2af2160f99e4`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc4NDkwMjAzMDM="`
+- fetched_at: `2026-12-29T07:03:04+00:00`
+- checked_at: `2026-12-29T07:03:04+00:00`
+- etag: `"djEuMi4wOjE3OTg1MTY4NDAxOTk="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.offmenupodcast.co.uk",
   "description": "Comedians Ed Gamble and James Acaster invite special guests into their magical restaurant to each choose their favourite starter, main course, side dish, dessert and drink. Ever wanted to eat your dream meal? It's time to order Off Menu.",
   "image_url": "https://assets.pippa.io/shows/61ba04aa1a8cbee88a3cf0d8/1706014099620-22ed642c41b38c519da69bd0fe5a33e7.jpeg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-29T07:03:04+00:00",
   "owners": [
     "Ed Gamble",
     "James Acaster",
@@ -28,6 +28,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "6259b0a0a309790b1c933cf324e4eff8dd185f74",
+      "title": "Best of 2026: Part 1",
+      "published_at": "2026-12-29T04:00:00+00:00",
+      "link": "https://shows.acast.com/offmenu/episodes/best-of-2026-part-1",
+      "description": "We’re nearing the end of 2026, and we’re looking back at the last 12 months of Off Menu. Here’s Part 1 of our favourite clips of the year, featuring Will Arnett, John Mulaney, Bella Ramsey, Graham Norton, Guz Khan and many more. Watch the video version of this episode on the Off Menu YouTube . Off Menu is now on YouTube: @offmenupodcast Follow Off Menu on Instagram and TikTok : @offmenuofficial. And go to our website www.offmenupodcast.co.uk for a list of restaurants recommended on the show. Ed Gamble is on tour in 2027 with ‘Fresh Hell’. For dates and tickets go to edgamble.co.uk Watch Craig Simons’ (the UK’s number one James Acaster tribute act) new special on YouTube @craigsimonslive Head to theseatingplan.fun for a listener-made animation of all the guests who have ever appeared on Off Menu. Off Menu is a comedy podcast hosted by Ed Gamble and James Acaster. Produced, recorded and edited by Ben Williams for Plosive . Assistant producer is Amy Townsend-Lowcock. Video production by Ben Williams and Megan McCarthy for Plosive . Artwork by Paul Gilbey (photography and design). Chapters 00:00 Intro 01:18 Food Descriptions 01:50 Guz Khan: Falooda 05:44 Kaya Scodelario: Brazilian Rodizio 11:40 Phil Wang: Buffet technique 15:38 Laura Smyth: Ultimate cauliflower cheese 19:22 Sanjeev Bhaskar: Prawn Scotch eggs 24:30 Ixta Belfrage: Prawn lasagne 29:16 Andi Osho: Moi moi 33:00 Sean McLoughlin: Omelettes 43:02 Miranda Hart: Culinary overture 49:31 Montaigne: Liquid heavy toast 51:55 Ixta Belfrage: Liver lovers 59:03 Jon Richardson: Medley of crisps 1:11:06 Childhood 1:11:32 Bella Ramsey: Childhood lies 1:17:50 Harry Enfield: Watching Harry Enfield and Chums 1:22:38 Pierre Novellie: TMNT bubble bath 1:27:42 Rob Auton: Dad’s roast shavings 1:32:08 Ahir Shah: Connecting with grandad 1:36:58 Melvin Odoom: Cleaning rubbers 1:40:58 Religion 1:41:27 Paul F Tompkins: Communion wafers 1:46:18 Andi Osho: Burping pastors 1:49:15 Mark Gatiss: Jesus movies 1:54:15 Pets 1:54:41 Will Arnett: Bone for a dog 2:01:19 Amanda Seyfried: Her Farm 2:06:05 Showbiz 2:06:39 Graham Norton: The Graham Norton Show 2:11:45 Sara Cox: George Michael 2:16:04 Brian Cox: Wes Anderson 2:20:15 Will Arnett: Ratatouille 2:25:45 Montaigne: Beef with Feist 2:30:29 Bella Ramsey: The Last of Us Banana Boats 2:32:42 Kaya Scodelario: T4 on the Beach 2:37:16 Mark Gatiss: Anthony Hopkins 2:40:19 Tessa Coates x Paul Rudd 2:40:31 Tessa Coates: Meeting Paul Rudd 2:45:25 John the Mouse meets John the Mouse 2:45:44 John Mulaney: John the Mouse 2:58:09 Outro Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba04aa1a8cbee88a3cf0d8/1797599053198-68e41ea3-b60f-4d8b-9c28-54d3cee4b65e.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/offmenu/e/6b252f6bbe354ac235549ed4/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "171520417",
+      "itunes_duration": "2:58:39",
+      "speakers": [
+        "Off Menu",
+        "Ed Gamble",
+        "James Acaster",
+        "Ben Williams"
+      ],
+      "topics": []
+    },
     {
       "key": "d702605147e74a8a0f9ea239a8c1a517c613d2b3",
       "title": "Miranda Hart (Christmas Special)",
@@ -9237,6 +9256,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-29 — Best of 2026: Part 1 — speakers: Off Menu, Ed Gamble, James Acaster, Ben Williams
 - 2026-12-16 — Miranda Hart (Christmas Special) — speakers: Miranda Hart, Ed Gamble, James Acaster, Ben Williams
 - 2026-12-09 — Bill Bailey (Christmas Special) — speakers: Bill Bailey, Ed Gamble, James Acaster, Ben Williams
 - 2026-11-25 — Jon Richardson — speakers: Jon Richardson, Ed Gamble, James Acaster, Ben Williams

@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-entertainment`
 - source: `https://feeds-origin.megaphone.fm/GLT2052042801`
-- fetched_at: `2026-12-24T01:28:21+00:00`
-- checked_at: `2026-12-24T01:28:21+00:00`
-- last_modified: `Thu, 24 Dec 2026 00:05:00 GMT`
+- fetched_at: `2026-12-29T07:03:04+00:00`
+- checked_at: `2026-12-29T07:03:04+00:00`
+- last_modified: `Tue, 29 Dec 2026 00:15:08 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://feeds-origin.megaphone.fm/GLT2052042801",
   "description": "Richard Osman & Marina Hyde share insider knowledge on TV, movies, and pop culture. Stay up to date on what's hot and what's not in entertainment with behind-the-scenes insights from Richard and Marina. As two of the most connected voices in the business, they provide a unique perspective on the latest television series, film releases, and cultural trends. Their podcast explores everything from media gossip to industry secrets, giving listeners the inside track on the world of showbiz. Whether you're a fan of gritty dramas, blockbuster movies, or celebrity news, this podcast is your ultimate guide to entertainment. Richard and Marina offer fresh, expert analysis on the latest hits, star power, and cultural moments shaping the media landscape, making sure you’re always in the know about the entertainment world. The Rest Is Entertainment Plus: Become a member for exclusive bonus content, early access to our Q&A episodes, ad-free listening, access to our exclusive newsletter archive, discount book prices on selected titles with our partners at Coles, early ticket access to future live events, and our members’ chatroom on Discord. Just head to therestisentertainment.com to sign up, or start a free trial today on Apple Podcasts: apple.co/therestisentertainment. For more Goalhanger Podcasts, head to www.goalhanger.com.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/2d9ca178-74df-11ee-ad6a-4fdff40d06f0/image/ae2aaf3060b63e7d0d7c915c05fa4c4e.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-24T01:28:21+00:00",
+  "fetched_at": "2026-12-29T07:03:04+00:00",
   "owners": [
     "Richard Osman",
     "Marina Hyde"
@@ -28,12 +28,33 @@
   ],
   "episodes": [
     {
+      "key": "b5bea2b7d67478655b92bc01d3d84cf0c9c9d45a",
+      "title": "The Most Important End Of Year Awards...Ever",
+      "published_at": "2026-12-29T00:05:00+00:00",
+      "link": null,
+      "description": "Presenting the inaugural The Rest Is Entertainment Awards - the ONLY awards ceremony that has ever mattered in the history of anything, ever. From the Best Beckham to our movie of the year, Richard and Marina have you covered. The Rest Is Entertainment is sponsored by Octopus Energy. You know Goalhanger better than anyone, and we always love to hear from you. Tell us how we can make it better in this audience survey. It only takes around 10 minutes: https://www.questionpro.com/t/AXiH4ZBAVEv?custom3=TRIE Video Editor: Louis Mealing & Oli Ortega Smith Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/31d30242-fe24-11f1-aac8-8f9100927bb6/image/bbaf61edf9e40b856d3cbccaf9e47df7.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT8554620397.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3002",
+      "speakers": [
+        "Ever Presenting",
+        "Richard Osman",
+        "Marina Hyde"
+      ],
+      "topics": [
+        "year",
+        "awards"
+      ]
+    },
+    {
       "key": "514d3a9428746a9f28c21aa21838a74384513fd9",
       "title": "2026 BEST OF - Everything!",
       "published_at": "2026-12-24T00:05:00+00:00",
       "link": null,
       "description": "Merry Christmas! As we wrap up another brilliant year of The Rest Is Entertainment -Richard and Marina bring you some of their favourite moments of 2026. From Beckham to Bond and everywhere in between - this is our Christmas highlights reel. The Rest Is Entertainment is sponsored by Octopus Energy. You know Goalhanger better than anyone, and we always love to hear from you. Tell us how we can make it better in this audience survey. It only takes around 10 minutes: https://www.questionpro.com/t/AXiH4ZBAVEv?custom3=TRIE Give the gift of The Rest Is Entertainment membership this Christmas. Treat yourself or a fellow fan to bonus episodes, ad-free listening, a members' newsletter, and more. https://therestisentertainment.supportingcast.fm/gifts?utm_source=podcast&utm_medium=audio&utm_campaign=xmas_gift_2026&utm_content=trie-24dec-trie-post-roll-24th-dec-desc Video Editor: Joey McCarthy Assistant Producer: Imee Marriott & Orla Phelan Senior Producer: Joey McCarthy Social Producer: Emma Jackson Exec Producer: Ami Bennett Filmed at ⁠www.westdigitalstudios.com⁠ Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "image_url": null,
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/44ef5fea-fade-11f1-8d6f-73bab05432d0/image/1022e4a0a3e87c8adfcf8ec91bf74217.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1630279915.mp3",
       "enclosure_type": "audio/mpeg",
       "enclosure_length": "0",
@@ -7638,6 +7659,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-29 — The Most Important End Of Year Awards...Ever — speakers: Ever Presenting, Richard Osman, Marina Hyde
 - 2026-12-24 — 2026 BEST OF - Everything! — speakers: Richard Osman, Marina Hyde
 - 2026-12-22 — Has Avengers Doomsday Saved The Superhero? — speakers: Richard Osman, Marina Hyde
 - 2026-12-18 — Will New Evidence Lead To Epstein Convictions? | Emily Maitlis & Marina Hyde — speakers: Jeffrey Epstein, Richard Osman, Marina Hyde
