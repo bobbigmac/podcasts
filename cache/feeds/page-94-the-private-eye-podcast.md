@@ -2,10 +2,10 @@
 
 - slug: `page-94-the-private-eye-podcast`
 - source: `https://audioboom.com/channels/5112392.rss`
-- fetched_at: `2026-12-19T17:01:54+00:00`
-- checked_at: `2026-12-19T17:01:54+00:00`
-- etag: `W/"958113fb8180fe2cd054ac24bbf671cd"`
-- last_modified: `Wed, 09 Dec 2026 11:16:25 GMT`
+- fetched_at: `2026-12-29T17:15:04+00:00`
+- checked_at: `2026-12-29T17:15:04+00:00`
+- etag: `W/"1a60d1f809531d801260944446954019"`
+- last_modified: `Tue, 29 Dec 2026 08:30:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://www.private-eye.co.uk",
   "description": "Ian Hislop and Private Eye magazine venture into the world of audio with Page 94, hosted by Andrew Hunter Murray. Available from Private Eye at www.private-eye.co.uk as well as on Apple, YouTube, Spotify, Amazon and many other audio platforms.",
   "image_url": "https://audioboom.com/i/43072560.png",
-  "fetched_at": "2026-12-19T17:01:54+00:00",
+  "fetched_at": "2026-12-29T17:15:04+00:00",
   "owners": [
     "Andrew Hunter Murray",
     "Ian Hislop"
@@ -29,6 +29,48 @@
     "news"
   ],
   "episodes": [
+    {
+      "key": "c27502a67ce17fcd199e407f5ff1a71a88170fe1",
+      "title": "198: Private Eye In The West End",
+      "published_at": "2026-12-29T08:30:00+00:00",
+      "link": "https://audioboom.com/posts/8996383",
+      "description": "Join Ian Hislop, Harry Enfield, Jan Ravens and Lewis MacLeod as they bring the Private Eye Annual 2026 from page to stage. Including Burnham, Farage, Trump, Truss and many more!",
+      "image_url": "https://audioboom.com/i/44010365/s=1400x1400/el=1/rt=fill.png",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8996383.mp3?modified=1797845778&sid=5112392&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3095",
+      "speakers": [
+        "Ian Hislop",
+        "Harry Enfield",
+        "Jan Ravens",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "private",
+        "west"
+      ]
+    },
+    {
+      "key": "c0a46619a353e8138fd55eba74f7cd88708e42b4",
+      "title": "199: Private Eye's Quiz Of 2026",
+      "published_at": "2026-12-29T08:30:00+00:00",
+      "link": "https://audioboom.com/posts/8995940",
+      "description": "Andrew, Adam and Helen test each other’s Eye-Q, and do battle in the now legendary quiz of the year’s news. Can you remember 2026 better than they can?",
+      "image_url": "https://audioboom.com/i/44008932/s=1400x1400/el=1/rt=fill.png",
+      "enclosure_url": "https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8995940.mp3?modified=1797847000&sid=5112392&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "1783",
+      "speakers": [
+        "Andrew Hunter Murray",
+        "Ian Hislop"
+      ],
+      "topics": [
+        "private",
+        "quiz"
+      ]
+    },
     {
       "key": "400351b331ede25a8edc7741619d65517587eb67",
       "title": "197: The Huang Trousers",
@@ -4210,6 +4252,8 @@
 
 ## Episodes (newest first)
 
+- 2026-12-29 — 198: Private Eye In The West End — speakers: Ian Hislop, Harry Enfield, Jan Ravens, Andrew Hunter Murray
+- 2026-12-29 — 199: Private Eye's Quiz Of 2026 — speakers: Andrew Hunter Murray, Ian Hislop
 - 2026-12-08 — 197: The Huang Trousers — speakers: Richard Brooks, Saba Salman, Jensen Huang, Boris Jensen, Andrew Hunter Murray, Ian Hislop
 - 2026-11-24 — 196: Stephen Miller: The ICE Man Cometh — speakers: Stephen Miller, Andrew Hunter Murray, Ian Hislop
 - 2026-11-10 — 195: Branded — speakers: Justine Smith, Russell Brand, Andrew Hunter Murray, Ian Hislop
