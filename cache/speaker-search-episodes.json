@@ -46681,6 +46681,28 @@
     ],
     "david-mitchell": [
       {
+        "feed_slug": "external:apple:26a188c3b684",
+        "feed_title": "The Gill Athletics Track and Field Connections Podcast",
+        "source_rss_url": "https://anchor.fm/s/10ea86d8/podcast/rss",
+        "dedupe_key": "4a9594546790e168e54e34f4e5c56c6b9b07e6e2",
+        "episode_key": "4a9594546790e168e54e34f4e5c56c6b9b07e6e2",
+        "title": "#291: Gill1918 Presents David Mitchell “Why Try a Frosh-Soph Meet?” Powered by Coach O",
+        "published_at": "2026-12-29T06:00:00Z",
+        "episode_image_url": null,
+        "feed_image_url": null,
+        "description": "David is a Coach O Ambassador and nationally known T&F announcer. He also serves as the Director of Client Relations for ⁠CoachO.com⁠ \nLeaning on his personal experience as a high school T&F coach, David encourages coaches to attend or host a 9th/10th grade-only meet and shares his insights on how it helps the athletes",
+        "audio_url": "https://anchor.fm/s/10ea86d8/podcast/play/130943775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F7542ab65-210e-cf38-4703-be9bff59271b.m4a",
+        "link_url": "https://podcasts.apple.com/gb/podcast/291-gill1918-presents-david-mitchell-why-try-a/id1500782760?i=1000809908268&uo=4",
+        "duration_seconds": null,
+        "enclosure_bytes": null,
+        "enclosure_type": null,
+        "speakers": [
+          "David Mitchell"
+        ],
+        "topics": [],
+        "external": true
+      },
+      {
         "feed_slug": "external:apple:71ef7733a8cf",
         "feed_title": "Hugos There Podcast",
         "source_rss_url": "https://hugospodcast.com/feed/podcast/hugos",

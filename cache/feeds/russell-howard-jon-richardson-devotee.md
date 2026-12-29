@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2026-12-29T07:03:04+00:00`
-- checked_at: `2026-12-29T07:03:04+00:00`
-- etag: `W/"708ac-lffEI6VWCnO8RZP1Cyfdw03/UIk"`
+- fetched_at: `2026-12-29T23:35:46+00:00`
+- checked_at: `2026-12-29T23:35:46+00:00`
+- etag: `W/"70c53-JmsPPDgUp1z/NzrfUPPr4/GHdjY"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,36 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2026-12-29T07:03:04+00:00",
+  "fetched_at": "2026-12-29T23:35:46+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "827e0160bda73a8b47ad13048fb1b0a97f9a3890",
+      "title": "Russell Howard & Jon Richardson XMAS Special #4",
+      "published_at": "2026-12-29T18:20:45+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/Russell-Howard--Jon-Richardson-XMAS-Special-4-e3vbhkp",
+      "description": "ho ho ho",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1798567451814-aa98c4d6d7fb58.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO6820671266.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "68638502",
+      "itunes_duration": "01:10:44",
+      "speakers": [
+        "Richardson Xmas",
+        "ho ho"
+      ],
+      "topics": [
+        "russell",
+        "howard",
+        "richardson",
+        "xmas",
+        "special"
+      ]
+    },
     {
       "key": "661d555ffa8e63b543808d5c567f959f38a15571",
       "title": "Russell Howard & Jon Richardson XMAS Special #3",
@@ -6895,6 +6918,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-29 — Russell Howard & Jon Richardson XMAS Special #4 — speakers: Richardson Xmas, ho ho
 - 2026-12-28 — Russell Howard & Jon Richardson XMAS Special #3 — speakers: Richardson Xmas
 - 2026-12-28 — Russell Howard & Jon Richardson XMAS Special #12 — speakers: Richardson Xmas
 - 2026-12-27 — Russell Howard & Jon Richardson XMAS Special #1 — speakers: Richardson Xmas, Russell Howard, Jon Richardson
