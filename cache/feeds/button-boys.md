@@ -2,9 +2,9 @@
 
 - slug: `button-boys`
 - source: `https://feeds.megaphone.fm/buttonboys`
-- fetched_at: `2026-12-24T01:28:21+00:00`
-- checked_at: `2026-12-24T01:28:21+00:00`
-- last_modified: `Thu, 24 Dec 2026 00:09:03 GMT`
+- fetched_at: `2026-12-30T23:37:32+00:00`
+- checked_at: `2026-12-30T23:37:32+00:00`
+- last_modified: `Wed, 30 Dec 2026 21:51:27 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/buttonboyspod",
   "description": "Friends, comedians and avid gamers Glenn Moore, Sarah Keyworth and Pierre Novellie sit down each week to discuss gaming. Button Boys offers unheard of recommendations, their worst gripes, nostalgia and much more in each episode plus bonus content for their dedicated Patreon supporters. If you love gaming and comedy you've come to the right place.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-24T01:28:21+00:00",
+  "fetched_at": "2026-12-30T23:37:32+00:00",
   "owners": [
     "Glenn Moore",
     "Sarah Keyworth",
