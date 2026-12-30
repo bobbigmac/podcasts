@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-28T11:26:29+00:00`
-- checked_at: `2026-12-28T11:26:29+00:00`
-- etag: `"djEuMi4wOjE3OTg0Mzc2Mzk4OTM="`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"djEuMi4wOjE3OTg2MTA0Mzk2OTM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-28T11:26:29+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,26 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "a2a263fcac859815c155e7f8db190a8cfdd2bba2",
+      "title": "How porn changed the world",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/how-porn-changed-the-world",
+      "description": "Over the Christmas break we're taking a little break from our usual political programming, but we wanted to bring you three of our favourite episodes of The Exchange hosted by Oli Dugmore. If you'd like to listen to more episodes like this - just search from The Exchange wherever you get your podcasts and hit subscribe. In this episode Oli is joined by Patricia Nilsson, Financial Times reporter and author of Guilty Pleasure: The Pornification of the Internet, the Economy, and Everything Else. They discuss how we came to live in a world where as many people have instantaneous access to porn as to clean water, and what exactly this industry paved the way for. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797623669186-095a964b-ae64-434a-9b53-e6458ddecbec.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b258e13205ac698b97b91d8/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "89573500",
+      "itunes_duration": "1:02:11",
+      "speakers": [
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "porn",
+        "world"
+      ]
+    },
     {
       "key": "c0f13a871bb2dc19aca98b024c0b936f4440fe04",
       "title": "Every politician should read this children's book",
@@ -33390,6 +33410,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — How porn changed the world — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-28 — Every politician should read this children's book — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-23 — What to expect from politics in 2027 — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-21 — 2026: The year in politics — speakers: Anoosh Chakelian, Oli Dugmore

@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-28T11:26:29+00:00`
-- checked_at: `2026-12-28T11:26:29+00:00`
-- etag: `"djEuMi4wOjE3OTg0MzAyNTkyNzg="`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"djEuMi4wOjE3OTg2MDMwNTkzMzE="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-28T11:26:29+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "83d6efbf4826aa756ed5d9e55a70c04e2dd2f74f",
+      "title": "Best of RHLSTP 2026 - Part 5",
+      "published_at": "2026-12-30T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 5 - Uh oh! Looks like you've been visited by the Ghost of Christmas Past, and they are taking you on a mystical journey through September-October 2026. That is to say - here's another one of these RHLSTP compilations, featuring Isy Suttie discussing Peep Show and if she'd ever return for more, and Paddy Young on the worst jobs he's had to endure. SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806858430-399a4aef-0c0b-4354-b04a-1c9ff8a43156.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285b1d4dfb12bd95b32ff0/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "26410213",
+      "itunes_duration": "55:01",
+      "speakers": [
+        "Christmas Past",
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
     {
       "key": "181f72f150e245ccde0dc6cab74d01c70f3a0dbd",
       "title": "Best of RHLSTP 2026 - Part 4",
@@ -25180,6 +25199,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Best of RHLSTP 2026 - Part 5 — speakers: Christmas Past, Richard Herring
 - 2026-12-28 — Best of RHLSTP 2026 - Part 4 — speakers: Richard Herring
 - 2026-12-25 — Best of RHLSTP 2026 - Part 3 — speakers: Merry Christmas, Richard Herring
 - 2026-12-23 — Best of RHLSTP 2026 - Part 2 — speakers: Richard Herring

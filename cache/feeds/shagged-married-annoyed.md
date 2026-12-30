@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-25T10:28:29+00:00`
-- checked_at: `2026-12-25T10:28:29+00:00`
-- last_modified: `Fri, 25 Dec 2026 04:36:43 GMT`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- last_modified: `Wed, 30 Dec 2026 04:51:43 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-25T10:28:29+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "7599fc1a377061ee781ac070bb876620f03d7c62",
+      "title": "Please Keep Me Anonymous with Jason Cook",
+      "published_at": "2026-12-30T04:45:00+00:00",
+      "link": null,
+      "description": "Sync Clap! Chris and Rosie are joined by one of Chris’ oldest friends, comedian and TV writer Jason Cook. This is the kind of friendship where you will get all the hilarious inside stories from Chris' past. What did Rosie REALLY think about Chris’ penthouse? Plus, will Jason read the anonymous letter in a Dutch boy’s accent? You'll have to find out... Jason’s podcast, Things You Didn’t Know , with comedian (and Chris’ other dear mates!) Carl Hutchinson, is available wherever you get your podcasts. Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/a433c934-fcbc-11f1-bc67-d7e2ddb265a4/image/bb6a0dc877504f77efe65448b5d7cdd0.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR6486295259.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2502",
+      "speakers": [
+        "Jason Cook",
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "anonymous",
+        "jason",
+        "cook"
+      ]
+    },
     {
       "key": "ae4d27cf5f051e56526376e7f94b1e4ec48744d6",
       "title": "Please Keep Me Anonymous with Carl Hutchinson",
@@ -9797,6 +9819,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Please Keep Me Anonymous with Jason Cook — speakers: Jason Cook, Chris Ramsey, Rosie Ramsey
 - 2026-12-25 — Please Keep Me Anonymous with Carl Hutchinson — speakers: Carl Hutchinson, Chris Ramsey, Rosie Ramsey
 - 2026-12-23 — Please Keep Me Anonymous with Steph and Angela — speakers: Chris Ramsey, Rosie Ramsey
 - 2026-12-18 — It's the thought that counts... or is it? — speakers: Chris Ramsey, Rosie Ramsey

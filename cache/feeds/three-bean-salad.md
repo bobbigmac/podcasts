@@ -2,10 +2,10 @@
 
 - slug: `three-bean-salad`
 - source: `https://feeds.captivate.fm/three-bean-salad/`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"b3cc3-66342d23a860d"`
-- last_modified: `Wed, 23 Dec 2026 01:15:06 GMT`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"b4a6e-663cfa31e5be7"`
+- last_modified: `Wed, 30 Dec 2026 01:15:06 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://three-bean-salad.captivate.fm",
   "description": "A podcast from comedians Mike Wozniak, Henry Paker and Benjamin Partridge. Each week the three beans tackle a different theme, suggested by the listening audience.",
   "image_url": "https://artwork.captivate.fm/094ddcb6-a101-4950-9535-1fc0457a2f0c/d2ab872030e0f1f3a275b9a53574d8fc.jpg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Mike Wozniak",
     "Henry Paker",
@@ -29,6 +29,32 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "0b580a3410a1bd07d4025a9b36902756116eb23f",
+      "title": "Fifth Wednesday Emergency Transmission",
+      "published_at": "2026-12-30T01:15:00+00:00",
+      "link": "https://three-bean-salad.captivate.fm/episode/fifth-wednesday-emergency-transmission",
+      "description": "No normal episode of Three Bean Salad this week (it's a five Wednesday December and we only do four episodes a month because of magnetic forces we don't understand) Join our PATREON for ad-free episodes and bonus/video episodes: www.patreon.com/threebeansalad Merch now available here: www.threebeansaladshop.com Get in touch: threebeansaladpod@gmail.com insta: @beansaladpod To get the best discount off your NordVPN plan - go to nordvpn.com/threebeansalad . Our link will also give you 4 extra months on the 2-year plan and there's no risk with Nord’s 30 day money-back guarantee!",
+      "image_url": "https://artwork.captivate.fm/094ddcb6-a101-4950-9535-1fc0457a2f0c/d2ab872030e0f1f3a275b9a53574d8fc.jpg",
+      "enclosure_url": "https://episodes.captivate.fm/episode/01cba6f2-1a1a-42ba-b7b0-59db14296b75.mp3?aw_0_1st.showid=d4e9c531-fa7a-42f2-b2eb-1f9c4abc7ae9&aw_0_1st.episodeid=01cba6f2-1a1a-42ba-b7b0-59db14296b75",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "9144573",
+      "itunes_duration": "09:32",
+      "speakers": [
+        "Fifth Wednesday Emergency Transmission",
+        "Three Bean Salad",
+        "Wednesday December",
+        "Mike Wozniak",
+        "Henry Paker",
+        "Benjamin Partridge"
+      ],
+      "topics": [
+        "fifth",
+        "wednesday",
+        "emergency",
+        "transmission"
+      ]
+    },
     {
       "key": "d3b267a40e414485c53b0729138c08613c72c00e",
       "title": "Ratmas 2026",
@@ -4758,6 +4784,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Fifth Wednesday Emergency Transmission — speakers: Fifth Wednesday Emergency Transmission, Three Bean Salad, Wednesday December, Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-23 — Ratmas 2026 — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-16 — Humidity — speakers: Punta Gorda, Mike Wozniak, Henry Paker, Benjamin Partridge
 - 2026-12-09 — Dogs Again — speakers: Mike Wozniak, Henry Paker, Benjamin Partridge

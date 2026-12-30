@@ -2,9 +2,9 @@
 
 - slug: `the-rest-is-politics`
 - source: `https://feeds.acast.com/public/shows/the-rest-is-politics`
-- fetched_at: `2026-12-29T23:35:46+00:00`
-- checked_at: `2026-12-29T23:35:46+00:00`
-- last_modified: `Tue, 29 Dec 2026 15:22:19 GMT`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- last_modified: `Wed, 30 Dec 2026 00:00:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://therestispolitics.com/",
   "description": "Alastair Campbell and Rory Stewart break down current affairs in the UK and abroad. The Rest Is Politics analyses the latest international news, provides debate on global issues, and reveals secrets from Westminster, whilst bringing back the lost art of disagreeing agreeably. With insider perspectives and expert analysis, The Rest Is Politics is the go-to podcast for anyone seeking intelligent, engaging discussions on British and global politics. The Rest Is Politics Plus: Join with a FREE TRIAL at therestispolitics.com for exclusive bonus content including Rory and Alastair’s first ever miniseries, early access to episodes and live show tickets, ad free listening, our exclusive newsletter, discount book prices on titles mentioned on the pod, and our members chatroom. For more Goalhanger Podcasts, head to www.goalhanger.com. Social Producer: Celine Charles Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/ebd5041a-2425-11ee-9505-bbe771b4af3b/image/e65e7d3f7665fc8da759a53ed8b182b5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-29T23:35:46+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,26 @@
     "interviews"
   ],
   "episodes": [
+    {
+      "key": "9f996160bf7d722fb2b336910d946c2553d9b393",
+      "title": "602. Can We Beat Polarisation and Build Peace in 2027?",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "link": null,
+      "description": "How did an Israeli and a Palestinian come to see each other not as enemies, but as partners in the pursuit of peace? What can their stories teach us about what it takes to reject division and foster reconciliation in the face of unimaginable loss? What lessons can Israel and Palestine learn from the Northern Ireland peace process, and could peace in the region really be as close as two weeks away? Alastair and Rory are joined by Maoz Inon and Aziz Abu Sarah for a special episode recorded at The Rest Is Fest earlier this year. __________ Enjoy Rory and Alastair’s interview with Michael Palin by searching ‘Leading’ on Spotify, Apple, or YouTube. Discover more about Maoz Inon and Aziz Abu Sarah’s work at thefutureispeace.com . Join The Rest Is Politics Plus. Start your free trial at therestispolitics.com to unlock exclusive bonus content – including Rory and Alastair’s miniseries – plus ad-free listening, early access to episodes and live show tickets, exclusive newsletters, discounted book prices, and a private chatroom on Discord. You know Goalhanger better than anyone, and we always love to hear from you. Tell us here how we can make it better in this audience survey. It only takes around 10 minutes.⁠ Go deeper into the world of The Rest Is Politics by signing up for our free newsletter HERE , featuring exclusive interviews, analysis and weekend reads from Alastair and Rory. The Rest Is Politics is powered by Fuse Energy. Stop overpaying for energy. Switch at fuseenergy.com/politics and get a free TRIP+ subscription. 🌏 Upgrade your online protection with an all-in-one security app! Get an exclusive NordVPN deal + 4 months extra here ➼ nordvpn.com/restispolitics It’s risk free with NordVPN’s 30-day money-back guarantee! __________ Instagram: @restispolitics Twitter: @restispolitics Email: therestispolitics@goalhanger.com __________ Social Producer: Rebecca Tyrrell Video Editor: Gabriela Conroy-Gibbs Assistant Producer: Jake Preston Producer: Evan Green Exec Producer: Bella Soames Liveshow Producers: Nicole Maslen, Daisy Alston-Horne, Izzy Bougeard Liveshow Video Editors: Josh Smith, Kieron Leslie Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/8673b4be-fd38-11f1-a089-73c9f74d21ce/image/658daa85cb5ec2d8fad5704fa632bcd4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT1237576725.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "2654",
+      "speakers": [
+        "Build Peace"
+      ],
+      "topics": [
+        "polarisation",
+        "build",
+        "peace"
+      ]
+    },
     {
       "key": "8fd1f7b172a6472ea1baae3595ac462055dd88e4",
       "title": "601. Trump Attacks Cuba: Rory and Alastair React",
@@ -13831,6 +13851,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — 602. Can We Beat Polarisation and Build Peace in 2027? — speakers: Build Peace
 - 2026-12-28 — 601. Trump Attacks Cuba: Rory and Alastair React — speakers: Trump Attacks Cuba, Alastair React
 - 2026-12-23 — 600. Rory and Alastair’s Big Political Christmas Quiz — speakers: Christmas Quiz
 - 2026-12-19 — The AI Story: How Did We Get Here?

@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-27T05:42:22+00:00`
-- checked_at: `2026-12-27T05:42:22+00:00`
-- etag: `"djEuMi4wOjE3OTgzMzAwNTkzMjI="`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"djEuMi4wOjE3OTg1ODk2MTk0MjA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-27T05:42:22+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,30 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "33d1847e36d2b253228703361a8deb58d23bf543",
+      "title": "Elis, Can You Get Some Batteries When You’re Out Please?",
+      "published_at": "2026-12-30T00:13:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/elis-can-you-get-some-batteries-when-youre-out-please",
+      "description": "Welcome to that strange period between Christmas Day and New Year when nobody knows what day it is, everyone's eating cheese at inappropriate times, and The Socially Distant Sports Bar is still turning up in your podcast feed. Where are Mike Bubbins, Elis James and Steff Garrero? Well, we can probably guess. Mike's almost certainly attended a local pub carol-singing event, invited everyone back to his house for Christmas dinner, and is now dealing with a collection of stragglers and squatters while reassuring Kelly and the children that \"it'll be okay.\" Elis is undoubtedly watching old films on television, pausing every few minutes to examine the contents of somebody's living room or discuss the coats worn by members of the public in 1976. And Steff has probably received enough sports books for Christmas to keep @distantbookshelf going well into the new year. Which is fortunate, because he'll also need to provide Mike with something to discuss when his Audible tokens run out. The point is, we haven't recorded a new podcast this week . But don't worry. Unlike some podcasts, we don't really do seasons. And we're certainly not leaving you with nothing to listen to. Instead, we're diving deep into the Distant Pod archives. Back in the early 2020s, during lockdown, three fresh-faced, enthusiastic podcasters decided it would be an excellent idea to livestream The Socially Distant Sports Bar . Steff said it couldn't be done. Or perhaps he meant it shouldn't be done. Either way, they did it. And now, years later, we're bringing you the results. This is the first instalment of a special collection featuring material from two of our earliest lockdown livestreams , including recordings that many listeners will never have heard. Originally, some of this material was available to our £10 Patreon subscribers. We've also dug out our second-ever livestream, which has never previously been rebroadcast as a podcast. Across the three parts, there's more than three and a half hours of vintage Distant Pod to keep you entertained between Christmas and New Year. Enjoy the chaos, the early podcast technology and the strange atmosphere of three men trying to entertain people while the entire world was stuck indoors. Part 2 — A Sharp Temper… Like Henry VIII — will be out on Friday. And Part 3, Put Your Glasses On and Sing Snooker Loopy For Me , will be available to Distant Pod Bonus Club subscribers on Apple Podcasts. Thanks for listening, and we'll be back with brand-new episodes in 2027! 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b2579cd854d3b9f3477204a/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "61236871",
+      "itunes_duration": "1:03:47",
+      "speakers": [
+        "Out Please",
+        "Christmas Day",
+        "New Year",
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "elis",
+        "batteries"
+      ]
+    },
     {
       "key": "f70b511f547f1331ed433ebb49582849eb643fa0",
       "title": "Swimming In Fish Piss: Pint Size",
@@ -16944,6 +16968,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Elis, Can You Get Some Batteries When You’re Out Please? — speakers: Out Please, Christmas Day, New Year, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-27 — Swimming In Fish Piss: Pint Size — speakers: Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-25 — I Pity The Fools — speakers: Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-23 — Earnest, We're Freezing To Death — speakers: Elis James, Mike Bubbins, Steff Garrero

@@ -2,9 +2,9 @@
 
 - slug: `table-manners-with-jessie-and-lennie-ware`
 - source: `https://feeds.acast.com/public/shows/tablemanners`
-- fetched_at: `2026-12-23T05:58:56+00:00`
-- checked_at: `2026-12-23T05:58:56+00:00`
-- etag: `"djEuMi4wOjE3OTc5ODc2MzkzNDE="`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"djEuMi4wOjE3OTg1OTYwMzk4MjM="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.acast.com/tablemanners",
   "description": "Jessie Ware hosts a podcast about food, family, and everything in between, with a bit of help from her chef extraordinaire mum Lennie. Each week guests from music, culture and politics drop by for a bite and a bit of a natter.",
   "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1759243684460-725c2b42-a8c7-4e1c-9782-a4e2932242be.jpeg",
-  "fetched_at": "2026-12-23T05:58:56+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,25 @@
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "48f4ac10c33de5f40337e43753fdf1e6f3fd6b15",
+      "title": "Rosalind Eleazar",
+      "published_at": "2026-12-30T02:00:00+00:00",
+      "link": "https://shows.acast.com/tablemanners/episodes/rosalind-eleazar",
+      "description": "For the last episode of 2026, we have the fab Rosalind Eleazar joining us to take the year out with a bang! You may know her as Louisa Guy in Slow Horses, but she’s now taking on the leading role in Chris Rock’s new film Misty Green, alongside an incredible cast including Daniel Kaluuya, Anna Kendrick & Adam Driver. We chatted about how she landed the leading role, her upcoming West End play alongside John Malkovich, growing up between Ghana and Greece, the very competitive backgammon matches she has with her husband, and her plans for a big New Year celebration in Ghana! Such a lovely afternoon with you Ros - thank you for coming round. You can watch the truly fabulous Misty Green available on Netflix now. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/621f73504892fda0d424d63e/1798582331646-fa33dcf8-f6d4-47b7-a093-269edff29622.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/tablemanners/e/6b329f1bd61785a33b7dc730/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "48785031",
+      "itunes_duration": "50:49",
+      "speakers": [
+        "Rosalind Eleazar"
+      ],
+      "topics": [
+        "rosalind",
+        "eleazar"
+      ]
+    },
     {
       "key": "c28f9dd31ceb1f28a9d6376207fe5f2d3bd892ff",
       "title": "Prue Leith",
@@ -7689,6 +7708,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — Rosalind Eleazar — speakers: Rosalind Eleazar
 - 2026-12-23 — Prue Leith — speakers: Prue Leith
 - 2026-12-16 — Rosie Huntington-Whiteley — speakers: Rosie Huntington-Whiteley
 - 2026-12-09 — Jack Lowden — speakers: Jack Lowden

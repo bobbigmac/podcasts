@@ -2,9 +2,9 @@
 
 - slug: `budpod`
 - source: `https://feeds.acast.com/public/shows/3509b226-d1c6-482f-a3f0-dc31f304a183`
-- fetched_at: `2026-12-23T13:45:40+00:00`
-- checked_at: `2026-12-23T13:45:40+00:00`
-- etag: `"djEuMi4wOjE3OTgwMDU2OTk0ODU="`
+- fetched_at: `2026-12-30T06:20:37+00:00`
+- checked_at: `2026-12-30T06:20:37+00:00`
+- etag: `"djEuMi4wOjE3OTg2MTA0OTk0OTU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/budpodofficial/",
   "description": "Top stand ups and all-round great buds Glenn Moore and Pierre Novellie join forces to bring you hilarious conversation and funny little chunks they have found or made.",
   "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
-  "fetched_at": "2026-12-23T13:45:40+00:00",
+  "fetched_at": "2026-12-30T06:20:37+00:00",
   "owners": [
     "Phil Wang",
     "Pierre Novellie"
@@ -27,6 +27,26 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "2d6ce003c4d5254a80de65fb06dcbbc07856caa4",
+      "title": "S2E79 | Gooch of the Year",
+      "published_at": "2026-12-30T06:01:00+00:00",
+      "link": "https://shows.acast.com/budpod/episodes/s2e79-gooch-of-the-year",
+      "description": "This week the buds discuss the Forbes 30 under 30, new inventions, secret Santa, phantom traffic jams and medieval humour, Email or Dm us your correspondence to thebudpod@gmail.com or @budpodofficial on Instagram. KOJI! Pierre is on tour in 2027! Get your tickets here - https://www.pierrenovellie.com Vote here for BudPod for this year's Golden Lobes, Listeners' Lobe award! Thank you guys! KOJI Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e4f3e06c05eb271f40794/1751408235829-7a9c209e-67e6-427f-9bbf-892edaa18159.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/budpod/e/6b3449a58ebc77b21cfbe750/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "41296457",
+      "itunes_duration": "43:01",
+      "speakers": [
+        "Phil Wang",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "gooch",
+        "year"
+      ]
+    },
     {
       "key": "9e576db076593ee1fb6936504af5f63bec02aa1c",
       "title": "S2E78 | Elfcare",
@@ -8384,6 +8404,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — S2E79 | Gooch of the Year — speakers: Phil Wang, Pierre Novellie
 - 2026-12-23 — S2E78 | Elfcare — speakers: Phil Wang, Pierre Novellie
 - 2026-12-16 — S2E77 | Heaven FM — speakers: Phil Wang, Pierre Novellie
 - 2026-12-09 — S2E76 | Shed-Yun — speakers: Michael Cai, Phil Wang, Pierre Novellie
