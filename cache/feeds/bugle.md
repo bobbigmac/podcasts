@@ -2,9 +2,9 @@
 
 - slug: `bugle`
 - source: `https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607`
-- fetched_at: `2026-12-23T20:40:56+00:00`
-- checked_at: `2026-12-23T20:40:56+00:00`
-- etag: `"djEuMi4wOjE3OTgwNDU3MTM1MDc="`
+- fetched_at: `2026-12-30T16:59:45+00:00`
+- checked_at: `2026-12-30T16:59:45+00:00`
+- etag: `"djEuMi4wOjE3OTg2NDY0Mzk0NDU="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://thebuglepodcast.com/",
   "description": "Audio Newspaper for a Visual World",
   "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
-  "fetched_at": "2026-12-23T20:40:56+00:00",
+  "fetched_at": "2026-12-30T16:59:45+00:00",
   "owners": [
     "Andy Zaltzman"
   ],
@@ -27,6 +27,25 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "f99bb39b3b79914869ef357d2702e039b2e4f96f",
+      "title": "The Bugle's 2026 Highlights Part 2",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "link": "https://shows.acast.com/thebugle/episodes/the-bugles-2026-highlights-part-2",
+      "description": "We're back for The Bugle's 2026 Highlights Part 2, from July right up to the present day, Andy is joined by his private militia of co-hosts including Hari Kondabolu, Anuvab Pal, Alice Fraser, and Nish Kumar. As they discuss topics from Nigel Farage going head-to-head in the ballots with a bin, to a con job fake amphitheatre and Andy's beef with former cricketer David Warner! Thank you for listening, and we’ll be back next week for Part 2, and remember you can help us stay alive by donating at thebuglepodcast.com if you liked this why not check out The Bugle's sister podcast The Gargle. 🎧 Support The Bugle! Become a Team Bugle subscriber for bonus episodes, exclusive video editions, and the righteous satisfaction of funding satire: http://thebuglepodcast.com Produced by Chris Skinner, Laura Turner and Harry Gordon. Get Bugle merch, including mugs, Christmas T Shirts and our exclusive 12\" vinyl record NOW! https://www.thebuglepodcast.com/store Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/5e7b777ba085cbe7192b0607/1790614989559-b25d72a9-7a17-4c6a-9490-434b5f66f093.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/5e7b777ba085cbe7192b0607/e/6b2bf17443df548eba4e61a1/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "42086400",
+      "itunes_duration": "43:50",
+      "speakers": [
+        "Andy Zaltzman"
+      ],
+      "topics": [
+        "bugle",
+        "highlights"
+      ]
+    },
     {
       "key": "6d5ce94361cb777edb65eae971d86ea00d350465",
       "title": "The Bugle's 2026 Highlights Part 1",
@@ -14880,6 +14899,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — The Bugle's 2026 Highlights Part 2 — speakers: Andy Zaltzman
 - 2026-12-23 — The Bugle's 2026 Highlights Part 1 — speakers: Andy Zaltzman
 - 2026-12-17 — The Bugle Hot Potato 2026… — speakers: Andy Zaltzman
 - 2026-12-09 — Too Volcanically Unstoppable for our Regular Broadcast! — speakers: Too Volcanically Unstoppable, Regular Broadcast, Andy Zaltzman

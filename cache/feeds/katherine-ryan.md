@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-12-23T13:45:40+00:00`
-- checked_at: `2026-12-23T13:45:40+00:00`
-- etag: `"djEuMi4wOjE3OTc5NDUyMzUyMjg="`
+- fetched_at: `2026-12-30T16:59:45+00:00`
+- checked_at: `2026-12-30T16:59:45+00:00`
+- etag: `"djEuMi4wOjE3OTgzNzI2NzM3MTQ="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-12-23T13:45:40+00:00",
+  "fetched_at": "2026-12-30T16:59:45+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,60 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d78dfd7101b7dcfd7b92da1d2be06ac780ea6d40",
+      "title": "10pm Microneedling",
+      "published_at": "2026-12-27T11:57:53+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/10pm-microneedling",
+      "description": "This week, Katherine's Telling Everybody Everything about having zero space left for drinking and drunk people, even over the holidays. Is it her issue? Maybe, but our standards are never too high if we meet our own standards. We've got lots of holiday dilemmas today including what to do with a last embryo, an inappropriate man at the gym, distant mums, trying again at 43 with a man in a cult, a nightmare ex and his favourite child, drowning in bills, and a child-free wedding abroad. x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1798372461009-1204cfd9-7898-4e63-ab98-ed83e9a859b7.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b30fd415079f14a4fc798c2/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "75332045",
+      "itunes_duration": "52:18",
+      "speakers": [
+        "Telling Everybody Everything",
+        "Katherine Ryan"
+      ],
+      "topics": []
+    },
+    {
+      "key": "26b949022a0d87fc1294bfae137e4831a08d4b05",
+      "title": "Christmas Day",
+      "published_at": "2026-12-25T10:17:31+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/christmas-day",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. It's mostly dilemmas today x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1798193670846-68545b69-2c36-4c6c-ba2a-85ed406a94fd.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b2e42bc63a9c040e9039598/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55216087",
+      "itunes_duration": "38:20",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "christmas"
+      ]
+    },
+    {
+      "key": "5b426f7c0de1e8e94618b6b38eada6fb1fb08f4a",
+      "title": "Skate Schedule",
+      "published_at": "2026-12-23T20:35:18+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/skate-schedule",
+      "description": "This holiday season, Katherine's Telling Everybody Everything EVERYDAY in the lead up to Christmas. Violet bails out of ice skating after a timing misunderstanding but she's having a great week. MANY juicy dilemmas today - The tightrope marriage, he left me for the cat-sitter, my cousin has lost her spark, and is it too late to report him? x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1798057216639-5850ed70-2f9e-48e0-bbfa-56fe6aaad2ca.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b2c30879c7c2acf24b067d5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "44552485",
+      "itunes_duration": "30:56",
+      "speakers": [
+        "Katherine Ryan"
+      ],
+      "topics": [
+        "skate",
+        "schedule"
+      ]
+    },
     {
       "key": "430d7faf7fecfcf16da0215eb3c8b7dcafe695f4",
       "title": "Raising The Cannons",
@@ -6863,6 +6917,9 @@
 
 ## Episodes (newest first)
 
+- 2026-12-27 — 10pm Microneedling — speakers: Telling Everybody Everything, Katherine Ryan
+- 2026-12-25 — Christmas Day — speakers: Katherine Ryan
+- 2026-12-23 — Skate Schedule — speakers: Katherine Ryan
 - 2026-12-22 — Raising The Cannons — speakers: Telling Everybody Everything, Katherine Ryan
 - 2026-12-21 — London Today Had More Umbrellas Than People — speakers: Katherine Ryan
 - 2026-12-20 — Santa's Grotto — speakers: Katherine Ryan
