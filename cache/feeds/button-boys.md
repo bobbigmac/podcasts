@@ -2,9 +2,9 @@
 
 - slug: `button-boys`
 - source: `https://feeds.megaphone.fm/buttonboys`
-- fetched_at: `2026-12-30T23:37:32+00:00`
-- checked_at: `2026-12-30T23:37:32+00:00`
-- last_modified: `Wed, 30 Dec 2026 21:51:27 GMT`
+- fetched_at: `2026-12-31T06:16:33+00:00`
+- checked_at: `2026-12-31T06:16:33+00:00`
+- last_modified: `Thu, 31 Dec 2026 00:11:27 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.instagram.com/buttonboyspod",
   "description": "Friends, comedians and avid gamers Glenn Moore, Sarah Keyworth and Pierre Novellie sit down each week to discuss gaming. Button Boys offers unheard of recommendations, their worst gripes, nostalgia and much more in each episode plus bonus content for their dedicated Patreon supporters. If you love gaming and comedy you've come to the right place.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/dceddf0a-58fb-11f0-a3ff-9febf0329668/image/c1e3c33b225ca7a9660449027653e35b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-30T23:37:32+00:00",
+  "fetched_at": "2026-12-31T06:16:33+00:00",
   "owners": [
     "Glenn Moore",
     "Sarah Keyworth",
@@ -29,6 +29,27 @@
     "games/video-games"
   ],
   "episodes": [
+    {
+      "key": "b617a55b48e9bfd6edf1853874fbf398c618bbf9",
+      "title": "The Best of Buttons 2026",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "link": null,
+      "description": "It's the end of the year and, in honour of Pierre's garden shed, we've put together a compilation of some of the best bits from 2026. There are interviews with George Fouracres, Phil Wang, Christopher Macarthur-Boyd and Alasdair Beckett-King, Hitman highlights, Heavy Rain recollections and much, much more. So, while the Boys recover from their bacchanalian festivities, enjoy their best bits (so to speak). Thank you so much for supporting the podcast this year. It really is such a fun show to make and we love doing it. None of it would be possible without your support. Here's to a 2027 filled with games, gripes and big plates of hot salt. To follow along with the Button Boys outside the podcast: ⁠ ⁠⁠Pierre⁠⁠ ⁠ ⁠⁠Sarah⁠⁠ ⁠ ⁠⁠Glenn⁠ If you can't get enough Button Boys content, head over to ⁠⁠⁠⁠⁠⁠⁠⁠Patreon⁠⁠⁠⁠⁠⁠⁠⁠, where you can find our weekly Hidden Cache bonus episode featuring more gripes, game recommendations and our Heavy Rain playthrough, and Player 4, where we interview a different comedian every month about their gaming lives. Follow along with the Button Boys on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ or ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for highlights, behind-the-scenes content and future podcast announcements. Produced and edited by Ben Drayton Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": null,
+      "enclosure_url": "https://traffic.megaphone.fm/NSR6510199968.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3661",
+      "speakers": [
+        "Glenn Moore",
+        "Sarah Keyworth",
+        "Pierre Novellie"
+      ],
+      "topics": [
+        "best",
+        "buttons"
+      ]
+    },
     {
       "key": "b66c3fc5a7a391f96816a8a8c15390dcb0154303",
       "title": "The Butties 2026",
@@ -1800,6 +1821,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-31 — The Best of Buttons 2026 — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-24 — The Butties 2026 — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-17 — Christmas with the Button Boys — speakers: Ho ho ho, Glenn Moore, Sarah Keyworth, Pierre Novellie
 - 2026-12-10 — Friends With Benefits: The Games We Loved But Never Owned — speakers: Glenn Moore, Sarah Keyworth, Pierre Novellie
