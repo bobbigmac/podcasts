@@ -2,10 +2,10 @@
 
 - slug: `the-conversation-weekly`
 - source: `https://feeds.captivate.fm/the-conversation-weekly/`
-- fetched_at: `2026-12-24T18:43:46+00:00`
-- checked_at: `2026-12-24T18:43:46+00:00`
-- etag: `"2778f2-6634f2f95f521"`
-- last_modified: `Wed, 23 Dec 2026 16:00:12 GMT`
+- fetched_at: `2026-12-31T14:38:51+00:00`
+- checked_at: `2026-12-31T14:38:51+00:00`
+- etag: `"278d92-663d2ce12a818"`
+- last_modified: `Wed, 30 Dec 2026 05:01:51 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
   "description": "A show for curious minds, from The Conversation. Each week, host Gemma Ware speaks to an academic expert about a topic in the news to understand how we got here.",
   "image_url": "https://artwork.captivate.fm/61904e1d-6692-498c-8a58-277a7cfdae55/1611166542483-58b6f7d3c94d8860121628183369a447.jpeg",
-  "fetched_at": "2026-12-24T18:43:46+00:00",
+  "fetched_at": "2026-12-31T14:38:51+00:00",
   "owners": [
     "Gemma Ware"
   ],
@@ -27,6 +27,26 @@
     "education"
   ],
   "episodes": [
+    {
+      "key": "e84d9f6beff2ef5dce0f37d7aede25f17bfbe347",
+      "title": "1 | The Making of the Manosphere: playing “the game”",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "link": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
+      "description": "In The Making of the Manosphere, we trace how an online scene built around pickup advice helped give rise to a powerful network of influencers, content creators and online communities. Who built the manosphere? Why are so many young men drawn to it? And what happens when its ideas spill into everyday life? In the first episode, we look at how a scene built around pickup advice got started. In the late 1990s and early 2000s, self-styled pickup artists used online forums to swap techniques they’d tried in bars and clubs. Some began charging men to learn their techniques – and Neil Strauss’s 2005 bestseller The Game brought this scene, known as the “seduction community”, to a wider audience. In the first episode of the Making of the Manosphere, we speak to Debbie Ging, Professor of Digital Media and Gender at Dublin City University about the about how the seduction community got started, from Usenet groups to paid nightclub bootcamps. She explains why its promise of simple rules appealed to insecure men, and why she sees the early pickup artists as the first masculinity influencers. This episode was hosted by Erin Cooper-Douglas. It was written and produced by Isabella Podwinski and Grace Jennings-Edquist, who is also our Executive Producer of Podcasts. Sound mixing is by Michelle Macklem and our theme music is by Marten Moses. Ashlynne McGhee is our Head of Editorial Innovation, and Misha Ketchell is our Editor-in-Chief. The Conversation is a nonprofit news outlet dedicated to sharing the work of academic experts with a wider audience. If you are enjoying the series, please consider donating . You can also subscribe to The Conversation's free newsletters . News clips in this episode are from The View and The Pickup Artist (VH1, 2007).",
+      "image_url": "https://artwork.captivate.fm/16e35a4d-d89d-4db5-b30b-35e7094885d7/TMOTM-series-image-3000-x-3000-px-2.png",
+      "enclosure_url": "https://episodes.captivate.fm/episode/09f4d955-787c-4fe7-9276-10c491f817a9.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "36187575",
+      "itunes_duration": "25:08",
+      "speakers": [
+        "Gemma Ware"
+      ],
+      "topics": [
+        "making",
+        "manosphere",
+        "game"
+      ]
+    },
     {
       "key": "fb783d58771062ca5bdde531210f3f3360a1fd1d",
       "title": "Why we're all obsessed with dystopias",
@@ -6610,6 +6630,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-30 — 1 | The Making of the Manosphere: playing “the game” — speakers: Gemma Ware
 - 2026-12-23 — Why we're all obsessed with dystopias — speakers: Gemma Ware
 - 2026-12-17 — Can we power AI data centres without burning more fossil fuels? — speakers: Gemma Ware
 - 2026-12-10 — Nobel laureate Francis Halzen on turning Antarctic ice into a telescope — speakers: Francis Halzen, Gemma Ware

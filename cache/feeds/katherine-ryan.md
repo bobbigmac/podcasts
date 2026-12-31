@@ -2,9 +2,9 @@
 
 - slug: `katherine-ryan`
 - source: `https://feeds.acast.com/public/shows/95d45324-d4df-5d91-badb-bb10420ad9b4`
-- fetched_at: `2026-12-30T16:59:45+00:00`
-- checked_at: `2026-12-30T16:59:45+00:00`
-- etag: `"djEuMi4wOjE3OTgzNzI2NzM3MTQ="`
+- fetched_at: `2026-12-31T14:38:51+00:00`
+- checked_at: `2026-12-31T14:38:51+00:00`
+- etag: `"djEuMi4wOjE3OTg3MjU2MTY3NTA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything",
   "description": "Comedian Katherine Ryan can’t help telling everybody everything. Candid chat, pettiness, phone calls, and some serious stuff too - straight from the nation’s sweetheart.",
   "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1713393546296-0aa799e7a91828b89786cad652d4ff28.jpeg",
-  "fetched_at": "2026-12-30T16:59:45+00:00",
+  "fetched_at": "2026-12-31T14:38:51+00:00",
   "owners": [
     "Katherine Ryan"
   ],
@@ -26,6 +26,24 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "47142574ca133e594479b6d98d214081236d612a",
+      "title": "Decentring Men in 2027",
+      "published_at": "2026-12-31T14:00:16+00:00",
+      "link": "https://shows.acast.com/katherine-ryan-telling-everybody-everything/episodes/decentring-men-in-2027",
+      "description": "This week, Katherine's Telling Everybody Everything about how we all need to decentre men, arguments, and toxicity in general to live a happier 2027. The children were taken to Disney On Ice this week and happily, everyone also made it to Katherine's posh Christmas dinner in Mayfair after last week's episode. Katherine feels badly for a middle-class man who had the audacity to complain about Waitrose on LBC and answers a host of holiday dilemmas this week: Mum's a menace on the motorway, My family fallout became content, Right time - wrong man?, Pregnant, grateful & in agony, country money pit or city flat, waiting for permission to be a writer, My ex wants back in, He doesn't desire me anymore, I'm finally free so why can't I let go?, Supporting him or abandoning myself, banishing the in-laws, Mum won't say sorry, Cranberry cheese-gate and more! x Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9b44742e8563aab985772/1798724966027-f17bf73d-49e8-4d0f-88bd-f561cee49ccc.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/katherine-ryan-telling-everybody-everything/e/6b365ff05abfbe67934d7b72/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "108570458",
+      "itunes_duration": "1:15:23",
+      "speakers": [
+        "Decentring Men",
+        "Telling Everybody Everything",
+        "Katherine Ryan"
+      ],
+      "topics": []
+    },
     {
       "key": "d78dfd7101b7dcfd7b92da1d2be06ac780ea6d40",
       "title": "10pm Microneedling",
@@ -6917,6 +6935,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-31 — Decentring Men in 2027 — speakers: Decentring Men, Telling Everybody Everything, Katherine Ryan
 - 2026-12-27 — 10pm Microneedling — speakers: Telling Everybody Everything, Katherine Ryan
 - 2026-12-25 — Christmas Day — speakers: Katherine Ryan
 - 2026-12-23 — Skate Schedule — speakers: Katherine Ryan
