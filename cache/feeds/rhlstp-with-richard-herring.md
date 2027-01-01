@@ -2,9 +2,9 @@
 
 - slug: `rhlstp-with-richard-herring`
 - source: `https://feeds.acast.com/public/shows/aacb15fc-f2a9-43e6-9d0f-521463063cef`
-- fetched_at: `2026-12-30T06:20:37+00:00`
-- checked_at: `2026-12-30T06:20:37+00:00`
-- etag: `"djEuMi4wOjE3OTg2MDMwNTkzMzE="`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"djEuMi4wOjE3OTg3NzU4NTk0NTA="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.rhlstp.co.uk",
   "description": "Richard Herring chats with some of the biggest names in comedy and entertainment.",
   "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1660559822500-0afbc2a3890abde2bcd2abf34a384a56.jpeg",
-  "fetched_at": "2026-12-30T06:20:37+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [
     "Richard Herring"
   ],
@@ -26,6 +26,24 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "63cb7131c1cc6f26149c140cd99791f22aaa2b9b",
+      "title": "Best of RHLSTP 2026 - Part 6",
+      "published_at": "2027-01-01T03:57:00+00:00",
+      "link": "https://rhlstp.co.uk",
+      "description": "Best of 2026 - Part 6 - And just like that, another year is in the bag. But don't worry! You're holding that bag, so if you want to take the year out and reexamine it, feel free to do so. Oh, look! It's some more clips of RHLSTP, mostly from November-December of 2026 (although if you examine the year from different angles/revisit the other Best of 2026 episodes, you can also probably make out some clips from other segments of the year). You can just about make out Mathew Baynton and Jim Howick discussing which animal they would transform into to make love (if they had to), and Brian Blessed's memories of Blackadder... SUPPORT THE SHOW! See details of the RHLSTP LIVE DATES Watch our TWITCH CHANNEL Become a badger and see extra content at our WEBSITE Buy DVDs and books from GO FASTER STRIPE Edited by Ben Evans (NTO) Thanks to Chris Evans (NTO) and Ben Walker Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0fda1a8cbe093a3cf14b/1797806903437-c0b62473-7040-4c9a-bfe4-573d34ac2856.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/rhlstp/e/6b285b423ba1e1e9cd1e4eb8/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "23609678",
+      "itunes_duration": "49:11",
+      "speakers": [
+        "Richard Herring"
+      ],
+      "topics": [
+        "rhlstp"
+      ]
+    },
     {
       "key": "83d6efbf4826aa756ed5d9e55a70c04e2dd2f74f",
       "title": "Best of RHLSTP 2026 - Part 5",
@@ -25199,6 +25217,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — Best of RHLSTP 2026 - Part 6 — speakers: Richard Herring
 - 2026-12-30 — Best of RHLSTP 2026 - Part 5 — speakers: Christmas Past, Richard Herring
 - 2026-12-28 — Best of RHLSTP 2026 - Part 4 — speakers: Richard Herring
 - 2026-12-25 — Best of RHLSTP 2026 - Part 3 — speakers: Merry Christmas, Richard Herring

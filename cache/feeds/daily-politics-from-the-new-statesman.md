@@ -2,9 +2,9 @@
 
 - slug: `daily-politics-from-the-new-statesman`
 - source: `https://feeds.acast.com/public/shows/6b2fc9ba-b9b7-4b7a-b980-e0024facd926`
-- fetched_at: `2026-12-30T06:20:37+00:00`
-- checked_at: `2026-12-30T06:20:37+00:00`
-- etag: `"djEuMi4wOjE3OTg2MTA0Mzk2OTM="`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"djEuMi4wOjE3OTg3ODMyMzk0ODc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.newstatesman.com/podcasts",
   "description": "Politics, news and analysis from Anoosh Chakelian, Ailbhe Rea and Tom McTague",
   "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1777285250805-24d1a7a3-d322-4f3f-aa75-6549e8c494e7.jpeg",
-  "fetched_at": "2026-12-30T06:20:37+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [
     "Anoosh Chakelian",
     "Oli Dugmore"
@@ -27,6 +27,27 @@
     "politics"
   ],
   "episodes": [
+    {
+      "key": "3f1f835fd2a66a1b79046caa267543dfbf03598a",
+      "title": "The Russian state has been courting Trump for decades",
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "link": "https://shows.acast.com/newstatesman/episodes/the-russian-state-has-been-courting-trump-for-decades",
+      "description": "Over the Christmas break we're taking a little break from our usual political programming, but we wanted to bring you three of our favourite episodes of The Exchange hosted by Oli Dugmore. If you'd like to listen to more episodes like this - just search from The Exchange wherever you get your podcasts and hit subscribe. In this episode Oli is joined by the Guardian's senior foreign correspondent, Luke Harding, to discuss his expulsion from Moscow, Trump's dance with Putin, and what it's like to be tracked by the FSB. LISTEN AD-FREE: 📱 Download the New Statesman app MORE FROM THE NEW STATESMAN: ❓ Ask a question – we answer them every Friday ⏰ Get our daily politics newsletter every morning ✍️ Enjoy the best of our writing via email every Saturday Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61b9f75c1a8cbe0c083cee79/1797624322919-d8134f26-dd39-470b-80b2-1f67f9f32c34.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/newstatesman/e/6b25907d205ac698b97b91d9/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "82219708",
+      "itunes_duration": "57:05",
+      "speakers": [
+        "Anoosh Chakelian",
+        "Oli Dugmore"
+      ],
+      "topics": [
+        "state",
+        "trump",
+        "decade"
+      ]
+    },
     {
       "key": "a2a263fcac859815c155e7f8db190a8cfdd2bba2",
       "title": "How porn changed the world",
@@ -33410,6 +33431,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — The Russian state has been courting Trump for decades — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-30 — How porn changed the world — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-28 — Every politician should read this children's book — speakers: Anoosh Chakelian, Oli Dugmore
 - 2026-12-23 — What to expect from politics in 2027 — speakers: Anoosh Chakelian, Oli Dugmore

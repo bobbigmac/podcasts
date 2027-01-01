@@ -2,9 +2,9 @@
 
 - slug: `shagged-married-annoyed`
 - source: `https://feeds.megaphone.fm/sma`
-- fetched_at: `2026-12-30T06:20:37+00:00`
-- checked_at: `2026-12-30T06:20:37+00:00`
-- last_modified: `Wed, 30 Dec 2026 04:51:43 GMT`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- last_modified: `Fri, 01 Jan 2027 04:52:16 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://soundcloud.com/user-171851892",
   "description": "The only way Rosie and Chris Ramsey can have a conversation without being interrupted by a toddler or ending up staring at their phones is by doing a podcast. They’ll be chatting all about life, relationships, arguments, annoyances, parenting, growing up and everything in between. Each week they will answer questions from the public and a secret celebrity.",
   "image_url": "https://megaphone-images.spotifycdn.com/podcasts/1626eee6-e21f-11ef-9872-dbdcb48a71b5/image/5ccc62d03ebf7d95593bec30a3fbb03a.jpeg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-  "fetched_at": "2026-12-30T06:20:37+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [
     "Chris Ramsey",
     "Rosie Ramsey"
@@ -27,6 +27,28 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "bac043004a8ee81c6b059032e3be4e8b04091810",
+      "title": "Bumper Christmas Best Of",
+      "published_at": "2027-01-01T04:45:00+00:00",
+      "link": null,
+      "description": "Happy New Year Smas and Das! This week we have a little festive treat until some normality resumes! It’s time to take a trip down memory lane and relive some of the funniest SMA moments of 2026! Take a look back at a year of questionable stories and plenty of chaos, including some hilarious moments from Keep Me Anonymous with Chloe Petts, Asim Chaudhry, Mathew Baynton, Lee Mack and Sally Bretton. This is soulmate material (Steph included). The Podcast returns on January 6th with a fantastic episode with the one and only, Rhod Gilbert! Want to get involved and have your stories or voice notes featured on the podcast? Get in touch! 📧 shaggedmarriedannoyed@gmail.com 📱 07874 406650 You can also watch the podcast on the Shagged Married Annoyed YouTube channel : youtube.com/@shagged.married.annoyed Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/bc2812be-fcbe-11f1-9adc-2fac0357f337/image/97b68451fdc451ab09b18a69e98311e9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "enclosure_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR1564109287.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3846",
+      "speakers": [
+        "Happy New Year Smas",
+        "Chris Ramsey",
+        "Rosie Ramsey"
+      ],
+      "topics": [
+        "bumper",
+        "christmas",
+        "best"
+      ]
+    },
     {
       "key": "7599fc1a377061ee781ac070bb876620f03d7c62",
       "title": "Please Keep Me Anonymous with Jason Cook",
@@ -9819,6 +9841,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — Bumper Christmas Best Of — speakers: Happy New Year Smas, Chris Ramsey, Rosie Ramsey
 - 2026-12-30 — Please Keep Me Anonymous with Jason Cook — speakers: Jason Cook, Chris Ramsey, Rosie Ramsey
 - 2026-12-25 — Please Keep Me Anonymous with Carl Hutchinson — speakers: Carl Hutchinson, Chris Ramsey, Rosie Ramsey
 - 2026-12-23 — Please Keep Me Anonymous with Steph and Angela — speakers: Chris Ramsey, Rosie Ramsey

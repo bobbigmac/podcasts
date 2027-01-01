@@ -2,10 +2,10 @@
 
 - slug: `youre-dead-to-me`
 - source: `https://podcasts.files.bbci.co.uk/p07mdbhg.rss`
-- fetched_at: `2026-12-25T10:28:29+00:00`
-- checked_at: `2026-12-25T10:28:29+00:00`
-- etag: `"3f92ad910a024224635d39e1c0291182"`
-- last_modified: `Fri, 25 Dec 2026 06:00:07 GMT`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"3ea45e34ba6fb6c843a1391be9701908"`
+- last_modified: `Fri, 01 Jan 2027 06:00:04 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://www.bbc.co.uk/programmes/p07mdbhg",
   "description": "The comedy podcast that takes history seriously. In each episode of You’re Dead to Me from BBC Radio 4, Greg Jenner is joined by a comedian and an expert historian to learn and laugh about the past. History isn’t just about dates and textbooks – it’s about extraordinary characters, amazing stories, and some very questionable fashion choices. How long did it take to build an Egyptian pyramid? What does the Bayeux Tapestry reveal about medieval life? Why did it take nearly half a millennium for Joan of Arc to become a saint? And was Catherine the Great really all that great? Whether you want to explore ancient landmarks like Stonehenge and Machu Picchu, dance through the history of Broadway and Bollywood, or find out how the Tudors rose to power, Greg and his guests promise to teach you something new that you won’t have heard in history lessons. Previous episodes of You’re Dead To Me have covered everything from royals to revolutionaries, actors to activists and divas to dictators. Take a stroll through the history of high-heeled shoes or get the scoop on the history of ice cream. Maybe you’d like to paint like the cave artists of the Palaeolithic era, work out like a Victorian bodybuilder, or fight like a Spartan? We’ve even hosted a special, live episode with the BBC Concert Orchestra to explore the dramatic life of Wolfgang Amadeus Mozart. Whatever your historical interests, Greg and his guests make even the trickiest topics easy to follow. Join them for a history lesson that’s as entertaining as it is enlightening - with no homework required.",
   "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0nr577g.jpg",
-  "fetched_at": "2026-12-25T10:28:29+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -27,6 +27,47 @@
     "bbc"
   ],
   "episodes": [
+    {
+      "key": "c6d5cf5b3ad1d456e6d7c1dcf219ae41a7904804",
+      "title": "1066 and the Battle of Hastings (Radio Edit)",
+      "published_at": "2027-01-01T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pr2x99",
+      "description": "Greg Jenner is joined in medieval England by Dr Erin Goeres and comedian Alison Spittle to learn all about the tumultuous events of 1066, famously depicted on the Bayeux Tapestry, to celebrate its arrival in London. The death of Edward the Confessor without an heir in January 1066 kicked off a three-way battle for the English throne. The contenders? His brother-in-law, Harold Godwinson, who had himself crowned before Edward’s body was cold. His cousin William, already duke of Normandy. And the Norwegian king and famed warrior, Harald. Over the course of just a few short weeks in early autumn, the fight between these three decided the fate of a nation. This episode explores the personalities of these men, taking in Harald’s dramatic life of exile in Constantinople, William’s illegitimacy, and Godwinson’s political credentials – and troublesome little brother, Tostig. And it tells the story of the battles they fought for the throne, at Fulford, Stamford Bridge, and most famously Hastings. And it asks, how accurate is the Bayeux Tapestry, and did Harold really get an arrow in the eye? This is a radio edit of the original podcast episode. For the full-length version, please look further back in the feed. Hosted by: Greg Jenner Research by: Dr Jon Norman Mason Written by: Dr Emmie Rose Price-Goodfellow, Dr Emma Nagouse, and Greg Jenner Produced by: Dr Emmie Rose Price-Goodfellow and Greg Jenner Studio and Edit Producer: Steve Hankey Production Coordinator: Gill Huggett Senior Producer: Dr Emma Nagouse Executive Editor: Philip Sellars",
+      "image_url": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p4ldcd.jpg",
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk9hkt.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "27328000",
+      "itunes_duration": "1708",
+      "speakers": [
+        "Greg Jenner",
+        "Erin Goeres",
+        "Alison Spittle"
+      ],
+      "topics": [
+        "battle",
+        "hastings",
+        "radio",
+        "edit"
+      ]
+    },
+    {
+      "key": "3d67f424127cfdd86e6a3090aae27b7a2fa254ce",
+      "title": "Announcing Series 13",
+      "published_at": "2026-12-28T06:00:00+00:00",
+      "link": "http://www.bbc.co.uk/programmes/p0pvdv18",
+      "description": "Greg Jenner looks ahead to the new series of You're Dead to Me. If you’re in the UK, listen first on BBC Sounds, or watch on iPlayer from Friday 1 January. If you’re outside the UK, you can hear the show on BBC.com or wherever you get your podcasts, with the new series starting on Friday 29 January.",
+      "image_url": null,
+      "enclosure_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pvd4wg.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "1392000",
+      "itunes_duration": "87",
+      "speakers": [
+        "Greg Jenner"
+      ],
+      "topics": [
+        "series"
+      ]
+    },
     {
       "key": "9cf614359230cea2ac39b1dbca24563573bf0b35",
       "title": "Medieval Korea (Radio Edit)",
@@ -6554,6 +6595,8 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — 1066 and the Battle of Hastings (Radio Edit) — speakers: Greg Jenner, Erin Goeres, Alison Spittle
+- 2026-12-28 — Announcing Series 13 — speakers: Greg Jenner
 - 2026-12-25 — Medieval Korea (Radio Edit) — speakers: Medieval Korea, Greg Jenner, John Lee, Erika Ehler
 - 2026-12-18 — Henry Cyril Paget (Radio Edit) — speakers: Henry Cyril, Greg Jenner, Viv Gardner
 - 2026-12-11 — History of Tea (Radio Edit) — speakers: Greg Jenner, Yangwen Zheng, Hugh Dennis

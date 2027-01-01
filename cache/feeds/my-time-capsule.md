@@ -2,9 +2,9 @@
 
 - slug: `my-time-capsule`
 - source: `https://feeds.acast.com/public/shows/mytimecapsule`
-- fetched_at: `2026-12-28T01:03:48+00:00`
-- checked_at: `2026-12-28T01:03:48+00:00`
-- etag: `"djEuMi4wOjE3OTg0MTYxNTkyNzQ="`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"djEuMi4wOjE3OTg3NjE3NTk0Mjg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "http://www.twitter.com/MyTCpod",
   "description": "We ask our guests for 5 things they’d like to put in a time capsule. 4 they want to preserve and 1 they’re happy to bury and forget about.",
   "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/show-cover.png",
-  "fetched_at": "2026-12-28T01:03:48+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,30 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "a9529a907301561f7775caf54001f62d350bc4f6",
+      "title": "My Time Capsule The Dig - Ep. 32 - With Scott Bennett (Live at the Apollo, The News Quiz, The Now Show)",
+      "published_at": "2027-01-01T00:02:00+00:00",
+      "link": "https://shows.acast.com/mytimecapsule/episodes/my-time-capsule-the-dig-ep-32-with-scott-bennett-live-at-the",
+      "description": "It's a New Year's Day Dig! Scott Bennett was our guest in episode 507 and he returns to have a chat about his old time capsule and let us know where he wants it buried! Scott Bennett can be seen on Live at the Apollo and heard on BBC Radio 4's The News Quiz and The Now Show, and co-hosts the podcast Brew With the Bennetts with his wife Jemma . We also play exclusive unheard clips from Eli Hart and Lewis Macleod, from our My Christmas Time Capsule episode. Also, Mike and his producer and son John discuss the Melvyn Hayes episode and interact with listeners via email and voice memos . For everything Scott Bennett, visit - https://scottbennettcomedy.co.uk . Listen to Scott's original episode - https://mytimecapsulepodcast.com/episodes?q=507 . Follow Scott Bennett on Instagram & Twitter/X: @scottbcomedyuk . Get involved! Send The Dig an email or voice memo via https://mytimecapsulepodcast.com/dig . Follow My Time Capsule on Instagram: @mytimecapsulepodcast & Twitter/X https://x.com/mytcpod & Facebook https://www.facebook.com/MyTCpod : @MyTCpod . Follow Michael Fenton Stevens on Twitter/X https://x.com/fentonstevens : @fentonstevens & Instagram @mikefentonstevens . Produced and edited by John Fenton-Stevens for Cast Off Productions . Music by Pass The Peas Music http://www.passthepeasmusic.com/ . Original Artwork by matthewboxall.com https://matthewboxall.com/ . This podcast is proud to be associated with the charity Viva! https://www.viva-group.org.uk/ Providing theatrical opportunities for hundreds of young people. To support this podcast and get all episodes ad-free, please sign up here - https://mytimecapsule.supercast.com . All money goes straight into the making of the podcast. Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/611e9c5f06c05e11e9f40b76/1798727356619-8d8e5d2c-f7e2-4513-9801-5bd2e0eb0120.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/mytimecapsule/e/6b3667ae1d59ab952f94e850/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "59723148",
+      "itunes_duration": "49:45",
+      "speakers": [
+        "Scott Bennett"
+      ],
+      "topics": [
+        "time",
+        "capsule",
+        "scott",
+        "bennett",
+        "apollo",
+        "news",
+        "quiz"
+      ]
+    },
     {
       "key": "16e231f226b4992ef95096ff09a740be2b83eba7",
       "title": "Ep. 620 - Melvyn Hayes - Gloria in It Ain't Half Hot Mum & star of Summer Holiday with Cliff Richard",
@@ -14263,6 +14287,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — My Time Capsule The Dig - Ep. 32 - With Scott Bennett (Live at the Apollo, The News Quiz, The Now Show) — speakers: Scott Bennett
 - 2026-12-28 — Ep. 620 - Melvyn Hayes - Gloria in It Ain't Half Hot Mum & star of Summer Holiday with Cliff Richard — speakers: Melvyn Hayes
 - 2026-12-24 — Christmas Stories by Charles Dickens - Read by Michael Fenton Stevens — speakers: Charles Dickens Read, Michael Fenton Stevens, Charles Dic
 - 2026-12-24 — My Christmas Time Capsule 2026 - Part 2 — speakers: Danny Robins, Johnny Ball

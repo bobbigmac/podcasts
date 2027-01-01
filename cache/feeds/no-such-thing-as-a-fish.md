@@ -2,10 +2,10 @@
 
 - slug: `no-such-thing-as-a-fish`
 - source: `https://audioboom.com/channels/2399216.rss`
-- fetched_at: `2026-12-28T01:03:48+00:00`
-- checked_at: `2026-12-28T01:03:48+00:00`
-- etag: `W/"0ef9fdb02f1717d5717772fe66a93e2c"`
-- last_modified: `Sun, 27 Dec 2026 23:58:00 GMT`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `W/"44f595d8cdc0d21c403577ca51ff353a"`
+- last_modified: `Thu, 31 Dec 2026 23:55:00 GMT`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -18,7 +18,7 @@
   "link": "http://nosuchthingasafish.com",
   "description": "The official channel for the show about everything: four dorks discuss the most amazing facts they’ve learned over the last seven days. The multi award-winning, globe-travelling, 600-million-download phenomenon. Hosted by Dan Schreiber, James Harkin, Andrew Hunter Murray and Anna Ptaszynski.",
   "image_url": "https://audioboom.com/i/41239450.png",
-  "fetched_at": "2026-12-28T01:03:48+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [
     "Dan Schreiber",
     "James Harkin",
@@ -31,6 +31,28 @@
     "science"
   ],
   "episodes": [
+    {
+      "key": "7db3f63fe9a8443fd3f916ac4d546e81421424a2",
+      "title": "No Such Thing As Helpers In Your Bod",
+      "published_at": "2026-12-31T23:55:00+00:00",
+      "link": "https://audioboom.com/posts/8994801",
+      "description": "Happy New Year from Dan, James, Anna and Andy. Ring in 2027 with this episode about Hawaii, hair dye and health services. And why not make it a resolution to listen to our entire back catalogue! The Fact of the Year 2026, our round-up of the funniest, weirdest and best news from the last 52 weeks, is out now! Listen on Amazon Music Join Club Fish for ad-free episodes and exclusive bonus content. Visit nosuchthingasafish.com for news about live shows, merchandise and more episodes. Edited by James Harkin Produced by Leying Lee Team includes Tara Dorrell, Joe Mayo and Ethan Ruparelia",
+      "image_url": "https://audioboom.com/i/44004623.jpg",
+      "enclosure_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8994801.mp3?modified=1797507854&sid=2399216&source=rss",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "0",
+      "itunes_duration": "3238",
+      "speakers": [
+        "Dan Schreiber",
+        "James Harkin",
+        "Anna Ptaszynski",
+        "Andrew Hunter Murray"
+      ],
+      "topics": [
+        "thing",
+        "helper"
+      ]
+    },
     {
       "key": "a926f506dd674c61ee02ff5515f32ef1b8cc3c38",
       "title": "Little Fish: Whee, Madam, Whee",
@@ -17798,6 +17820,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-31 — No Such Thing As Helpers In Your Bod — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-12-27 — Little Fish: Whee, Madam, Whee — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-12-24 — No Such Thing As Pumpkin Slippers — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray
 - 2026-12-20 — Little Fish: The Skittles-Packet-Eating Anna — speakers: Dan Schreiber, James Harkin, Anna Ptaszynski, Andrew Hunter Murray

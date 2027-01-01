@@ -2,9 +2,9 @@
 
 - slug: `distraction-pieces`
 - source: `https://feeds.acast.com/public/shows/distractionpieces`
-- fetched_at: `2026-12-30T06:20:37+00:00`
-- checked_at: `2026-12-30T06:20:37+00:00`
-- etag: `"djEuMi4wOjE3OTg2MDQ0MzkzNjE="`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"djEuMi4wOjE3OTg2OTA4MzkzMDg="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://www.distractionpiecespodcast.com",
   "description": "Hosted by Scroobius Pip, with new episodes every Wednesday.",
   "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1719570546459-44b9f1a748ab4667378b6ee5c0b4d40d.jpeg",
-  "fetched_at": "2026-12-30T06:20:37+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
@@ -25,6 +25,25 @@
     "comedy"
   ],
   "episodes": [
+    {
+      "key": "d3a6a18d79ebcee80f8340c33e2f2c2181155914",
+      "title": "DRUNKCAST 2026 • Part 4 with Chris & Stu! #701",
+      "published_at": "2026-12-31T04:20:00+00:00",
+      "link": "https://www.patreon.com/scroobiuspip",
+      "description": "Welcome, welcome, welcome to the Distraction Pieces Podcast with Scroobius Pip! IT'S DRUNKCAST SEASON, FOLKS... You will likely know the drill. Now, for those who are unfamiliar... Every year (apart from last year - long story which is actually unveiled in the course of these episodes), Pip gets together with close homies and fellow podcasters Stu Whiffen and Chris Glassen and drink a bartender's ransom in booze while recording hour upon hour of podcast gold. This year the team is back together for a marathon session, and while there is structure and a core to the proceedings, expect tangents, side-quests, side-trips, distractions, and frequent coarse language. But again, for those who are unfamiliar - please know, you're in the presence of good decent people and no ill will is intended. If you feel you are of a slightly more sensitive persuasion, bless you and please feel free to sit these ones out. Absolutely no shame in that. But if you've listened before and you know what's involved, you're welcome and in for a bunch of fun. So enjoy as Pip and the gang take you through a ton of all sorts and bits and pieces! Presented with love and your assumed patience ❤️. PIP'S PATREON PAGE if you're of a supporting nature HARDCORE LISTING SPEECH DEVELOPMENT WEBSTORE PIP TWITCH • (music stuff) PIP INSTAGRAM PIP TWITTER PIP PATREON PIP IMDB Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/61ba0ec11a8cbef6523cf147/1798660970952-a6d65414-10f7-48e1-824d-daaf27ec11d2.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/acast/s/distractionpieces/e/6b3563ee7dde167e0bd789a7/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "143278023",
+      "itunes_duration": "59:36",
+      "speakers": [
+        "Scroobius Pip"
+      ],
+      "topics": [
+        "drunkcast",
+        "chris"
+      ]
+    },
     {
       "key": "6cbd6bd77e99ed995491c281da47087222d89efc",
       "title": "DRUNKCAST 2026 • Part 3 with Chris & Stu! #701",
@@ -20253,6 +20272,7 @@
 
 ## Episodes (newest first)
 
+- 2026-12-31 — DRUNKCAST 2026 • Part 4 with Chris & Stu! #701 — speakers: Scroobius Pip
 - 2026-12-30 — DRUNKCAST 2026 • Part 3 with Chris & Stu! #701 — speakers: Scroobius Pip
 - 2026-12-24 — DRUNKCAST 2026 • Part 2 with Chris & Stu! #701 — speakers: Scroobius Pip
 - 2026-12-23 — DRUNKCAST 2026 • Part 1 with Chris & Stu! #701 — speakers: Scroobius Pip

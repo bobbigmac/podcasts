@@ -2,9 +2,9 @@
 
 - slug: `socially-distant-sports-bar`
 - source: `https://feeds.acast.com/public/shows/the-socially-distant-sports-bar`
-- fetched_at: `2026-12-30T06:20:37+00:00`
-- checked_at: `2026-12-30T06:20:37+00:00`
-- etag: `"djEuMi4wOjE3OTg1ODk2MTk0MjA="`
+- fetched_at: `2027-01-01T06:51:00+00:00`
+- checked_at: `2027-01-01T06:51:00+00:00`
+- etag: `"djEuMi4wOjE3OTg3NjE3NTk0Mzc="`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,7 +17,7 @@
   "link": "https://shows.acast.com/the-socially-distant-sports-bar",
   "description": "The Socially Distant Sports Bar is an award-winning comedy podcast hosted by Elis James, Mike Bubbins and Steff Garrero — and you don’t need to like sport to be completely hooked. Elis is the king of Welsh podcasting & Mike Bubbins is TV’s Tony Mammoth. Each week you get two episodes Part 1 is fast, funny and chaotic — a stream of clips, sporting moments and internet oddities pulled apart with strong opinions and zero expertise. Part 2 slows things down with a documentary and book recommendation , diving into the stories that make sport so compelling. “Elis James and Mike Bubbins are unreasonably hilarious.” — The Telegraph “A haven where they ramble on about classic clips and random recollections.” — The Guardian Better known as Distant Pod , the show is a multi-award winner, created and produced by ARIA Gold Award winner Steff Garrero Hosted on Acast. See acast.com/privacy for more information.",
   "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
-  "fetched_at": "2026-12-30T06:20:37+00:00",
+  "fetched_at": "2027-01-01T06:51:00+00:00",
   "owners": [
     "Elis James",
     "Mike Bubbins",
@@ -29,6 +29,51 @@
     "sports"
   ],
   "episodes": [
+    {
+      "key": "4c960cbd106646701eb0f3bafa99a1ec213974f9",
+      "title": "A Sharp Temper… Like Henry VIII",
+      "published_at": "2027-01-01T00:02:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/a-sharp-temper-like-henry-viii",
+      "description": "Welcome back to The Socially Distant Sports Bar , where Mike Bubbins, Elis James and Steff Garrero are taking a short Christmas break from recording but have left you something rather special from the archives. And when we say archives, we really mean it. We're going back to lockdown. A time when nobody could leave the house, everyone suddenly became an expert in video calling, and three Welshmen decided that the obvious way to spend their evenings was to broadcast themselves talking nonsense to people on the internet. What could possibly go wrong? This week's episodes bring together material from two of our earliest Distant Pod livestreams. The first was originally available to our higher-tier Patreon subscribers. The second, which we've also brought out of the archives, has never previously been rebroadcast as a podcast . So if you've joined us in the years since lockdown, there's a very good chance this will all be entirely new to you. And even if you were there at the time, can you honestly remember what you were doing during lockdown? Exactly. Expect the usual combination of sport, nostalgia, ridiculous arguments and conversations that begin in one place and end somewhere nobody could possibly have predicted. Including, apparently, someone having a sharp temper like Henry VIII . As ever, we don't really do seasons at Distant Pod. We might take a break from recording, but we like making sure there's something new in your feed every week. Across these three special releases, we're bringing you over three and a half hours of Distant Pod history . And if you'd like even more from the archives, including Michael Owen's Movie Club, Hoffi Pod and plenty of other subscriber content, you can join us at: https://www.patreon.com/distantpod There's also a third instalment, Put Your Glasses On and Sing Snooker Loopy For Me , available through Distant Pod Bonus Club on Apple Podcasts. Thanks for listening, have a lovely New Year, and we'll be back to our usual nonsense in 2027. 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1788194660232-fd9032a3-dbc9-4f6f-8ede-503fffce906c.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b257a155407415f732f441f/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55321077",
+      "itunes_duration": "57:37",
+      "speakers": [
+        "Henry Viii Welcome",
+        "Mike Bubbins",
+        "Elis James",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "sharp",
+        "temper",
+        "henry",
+        "viii"
+      ]
+    },
+    {
+      "key": "a578d53426d131fc81d05d487dceae9976314b65",
+      "title": "Significantly The Best!",
+      "published_at": "2026-12-31T10:06:00+00:00",
+      "link": "https://shows.acast.com/the-socially-distant-sports-bar/episodes/significantly-the-best",
+      "description": "Distant Pod fans… welcome to Significantly The Best! A collection of choice cuts from across the Significant Productions stable. Yer Skinwigs… yer Distant Pods… yer Elis and Johns. So whichever show you’re listening to, please enjoy some highlights from the podcast you already know and love, whilst getting to know a bit more about some of the other stuff we make. It’s a bit like when U2 put their new album on everyone’s iPhones, but hopefully without the cripplingly negative backlash. Enjoy the laughs, and we’ll see you in 2027. Elis James and John Robins Watch, listen and support: elisandjohn.com Skinwigs with Ash Tyson and Sam O’Leary Watch, listen and support: https://linktr.ee/skinwigs The Socially Distant Sports Bar Watch, listen and support: https://linktr.ee/distantpod 🛍️ NEW MERCH ALERT We’ve launched a brand new merch store — mugs, hoodies, prints and more! If you fancy supporting the pod that way, head here 👇 🛒 sdsb2025.myshopify.com Hosted on Acast. See acast.com/privacy for more information.",
+      "image_url": "https://assets.pippa.io/shows/68e81932d798804c9ef004e3/1798649546463-1a6934f1-9114-4d41-ae05-9fb8c08f3845.jpeg",
+      "enclosure_url": "https://sphinx.acast.com/p/open/s/68e81932d798804c9ef004e3/e/6b33acd226b615e6820189f5/media.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "55804238",
+      "itunes_duration": "58:07",
+      "speakers": [
+        "Distant Pod",
+        "Elis James",
+        "Mike Bubbins",
+        "Steff Garrero"
+      ],
+      "topics": [
+        "best"
+      ]
+    },
     {
       "key": "33d1847e36d2b253228703361a8deb58d23bf543",
       "title": "Elis, Can You Get Some Batteries When You’re Out Please?",
@@ -16968,6 +17013,8 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — A Sharp Temper… Like Henry VIII — speakers: Henry Viii Welcome, Mike Bubbins, Elis James, Steff Garrero
+- 2026-12-31 — Significantly The Best! — speakers: Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-30 — Elis, Can You Get Some Batteries When You’re Out Please? — speakers: Out Please, Christmas Day, New Year, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-27 — Swimming In Fish Piss: Pint Size — speakers: Pint Size Welcome, Sized Distant Pod, Elis James, Mike Bubbins, Steff Garrero
 - 2026-12-25 — I Pity The Fools — speakers: Elis James, Mike Bubbins, Steff Garrero
