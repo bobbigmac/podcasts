@@ -2,9 +2,9 @@
 
 - slug: `russell-howard-jon-richardson-devotee`
 - source: `https://anchor.fm/s/10d6f1db0/podcast/rss`
-- fetched_at: `2027-01-01T17:22:47+00:00`
-- checked_at: `2027-01-01T17:22:47+00:00`
-- etag: `W/"7039d-9nRdwdJKgyW9i7+DIYzmIPFa5+w"`
+- fetched_at: `2027-01-01T23:35:30+00:00`
+- checked_at: `2027-01-01T23:35:30+00:00`
+- etag: `W/"70c53-XMKTdVkHne039VX8HydgeTzFQDw"`
 - max_episodes_per_feed: `2000`
 
 <!-- FEED_JSON -->
@@ -17,13 +17,33 @@
   "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa",
   "description": "Welcome to The Rugged & The Right, the ultimate fan-powered podcast celebrating the brilliant comedy, unique personalities, and unforgettable moments of Russell Howard and Jon Richardson! If you’re obsessed with Russell’s boundless energy and joyful storytelling, or Jon’s delightfully logical, delightfully nerdy worldview — you’re in the right place. Each episode, we dive into: Classic routines & iconic bits — from Russell’s lightning-fast riffs to Jon’s brilliantly obsessive observations. Deep fan discussions — dissecting favourite jokes, tours, TV appearances, and those hilarious contrast",
   "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45103532/45103532-1767533990600-bfc3c9ee2af1b.jpg",
-  "fetched_at": "2027-01-01T17:22:47+00:00",
+  "fetched_at": "2027-01-01T23:35:30+00:00",
   "owners": [],
   "common_speakers": [],
   "categories": [
     "entertainment"
   ],
   "episodes": [
+    {
+      "key": "44a84d6b533dbb5e485b461145953e0706fa1a3c",
+      "title": "#3 Stephen Merchant BBC 6 MUSIC Show - 28.01.07",
+      "published_at": "2027-01-01T19:00:00+00:00",
+      "link": "https://podcasters.spotify.com/pod/show/russell-howard--jon-richa/episodes/3-Stephen-Merchant-BBC-6-MUSIC-Show---28-01-07-e3vh6nq",
+      "description": "The Steve Show – BBC 6 Music Stephen Merchant brings his unmistakable wit, awkward humour and offbeat personality to BBC 6 Music. A mix of alternative music, hilarious conversations, eccentric observations and unexpected comedy, the show captures Merchant's unique ability to find humour in the most ordinary situations. Expect dry wit, surreal tangents, amusing characters and plenty of laughs, all wrapped around a genuinely eclectic musical selection. A cult slice of British radio that showcases Merchant's personality beyond his work with Ricky Gervais and Karl Pilkington.",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45103532/45103532-1798744460278-d2c2eb8a4cfc28.jpg",
+      "enclosure_url": "https://traffic.megaphone.fm/APO9134910091.mp3",
+      "enclosure_type": "audio/mpeg",
+      "enclosure_length": "47960279",
+      "itunes_duration": "00:48:08",
+      "speakers": [
+        "Stephen Merchant"
+      ],
+      "topics": [
+        "stephen",
+        "merchant",
+        "music"
+      ]
+    },
     {
       "key": "827e0160bda73a8b47ad13048fb1b0a97f9a3890",
       "title": "Russell Howard & Jon Richardson XMAS Special #4",
@@ -6873,6 +6893,7 @@
 
 ## Episodes (newest first)
 
+- 2027-01-01 — #3 Stephen Merchant BBC 6 MUSIC Show - 28.01.07 — speakers: Stephen Merchant
 - 2026-12-29 — Russell Howard & Jon Richardson XMAS Special #4 — speakers: Richardson Xmas, ho ho
 - 2026-12-28 — Russell Howard & Jon Richardson XMAS Special #12 — speakers: Richardson Xmas
 - 2026-12-27 — Russell Howard & Jon Richardson XMAS Special #1 — speakers: Richardson Xmas, Russell Howard, Jon Richardson
